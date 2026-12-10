@@ -101,3 +101,4 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - [x] Lezioni Calisthenics endurance (nuova materia `sport`), Fryderyk Chopin (nuova materia `musica`),
   Claude Code e S&P 500, in parallelo con 4 sotto-agenti (2026-12-10)
 - [x] Lezione Pusheen (nuova materia `cultura-pop`) (2026-12-10)
+- [x] Lezione Civiltà greca, quadro d'insieme (nuova materia `storia`) (2026-12-10)

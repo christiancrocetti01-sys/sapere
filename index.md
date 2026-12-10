@@ -49,3 +49,7 @@ Usa la **ricerca** in alto, l'**esplora** a sinistra o il **grafo** per muoverti
 ### Sport
 
 - [[calisthenics-endurance|Calisthenics endurance]]: resistenza a corpo libero. Resistenza muscolare locale assoluta e relativa, peso corporeo e intensità relativa, fisiologia della fatica, come si allena secondo la ricerca (dall'ACSM 2009 all'ACSM 2026), test militari, gare e record, metodi (piramidi, EMOM, AMRAP, circuiti, grease the groove), infortuni e rabdomiolisi.
+
+### Storia
+
+- [[civilta-greca|Civiltà greca]]: quadro d'insieme dall'età del bronzo alla conquista romana. Minoici e Micenei (Lineare B), secoli bui e Lefkandi, polis, alfabeto e colonizzazione, Sparta e Atene (Solone, Clistene), guerre persiane, impero e democrazia ateniese, guerra del Peloponneso, Filippo II e Alessandro, regni ellenistici, società (donne, schiavi), religione, teatro, storiografia, filosofia, arte e policromia.
