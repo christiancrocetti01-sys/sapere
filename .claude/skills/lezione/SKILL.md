@@ -1,0 +1,128 @@
+---
+name: lezione
+description: Crea una lezione accademica completa, da libro di testo, su un argomento richiesto dall'utente, dopo una ricerca approfondita e verificata su fonti autorevoli, e la salva nel database "sapere". Usala quando l'utente chiede di creare, scrivere o preparare una lezione, un capitolo o una spiegazione da conservare su un argomento (es. "/lezione entropia", "fammi una lezione sulla Guerra dei Trent'anni").
+argument-hint: <argomento>
+---
+
+# Skill: creare una lezione
+
+Obiettivo: produrre una lezione che l'utente possa studiare **come un capitolo di un buon manuale
+universitario**: completa, rigorosa, chiara, verificata. La qualità della lezione dipende soprattutto
+dalla **qualità della ricerca**: non scrivere mai a memoria ciò che puoi verificare.
+
+Leggi prima `CLAUDE.md` (convenzioni del progetto) e usa `modello.md` (in questa cartella) come struttura.
+
+---
+
+## Fase 0 — Inquadramento
+
+1. Leggi `INDICE.md`: esiste già una lezione sull'argomento o su argomenti vicini?
+   - Se esiste già, chiedi all'utente se vuole aggiornarla/ampliarla o farne una nuova più specifica.
+   - Annota le lezioni esistenti collegabili (prerequisiti, correlate): le citerai con wikilink.
+2. Definisci con precisione **cosa copre e cosa non copre** la lezione. Se l'argomento è troppo
+   vasto per una sola lezione (es. "la fisica quantistica"), proponi all'utente di dividerlo in più
+   lezioni e partire dalla prima.
+3. Scegli la **materia** (cartella) e lo **slug** del file secondo le convenzioni di `CLAUDE.md`.
+
+## Fase 1 — Mappatura dell'argomento (ricerca esplorativa)
+
+Prima di scrivere l'indice, capisci com'è fatto il campo:
+
+- Cerca come l'argomento è organizzato nelle fonti di riferimento: indici di manuali universitari,
+  programmi di corsi (syllabus), voci di enciclopedie specialistiche, articoli di rassegna (*review*).
+- Individua: concetti fondamentali, sviluppo storico, figure chiave, formalizzazione (se esiste),
+  applicazioni, dibattiti aperti, fraintendimenti diffusi, collegamenti con altre discipline.
+- Fai ricerche **sia in italiano sia in inglese** (in inglese le fonti accademiche sono molto più
+  numerose).
+
+## Fase 2 — Indice da approvare
+
+Proponi all'utente l'**indice dei capitoli** (con 1 riga di descrizione per capitolo) e il perimetro.
+**Aspetta la sua approvazione** o le sue modifiche prima di proseguire. È l'unico momento in cui
+fermarsi: dopo l'approvazione procedi fino alla fine senza chiedere altro.
+
+## Fase 3 — Ricerca approfondita
+
+Questa è la fase più importante. Regole:
+
+### Strategia
+- Per **ogni capitolo** dell'indice fai ricerche dedicate, con più query diverse (sinonimi,
+  termine inglese, nomi degli autori chiave, "lecture notes", "introduction to", "review").
+- Usa la ricerca web nella modalità più approfondita disponibile (es. WebSearch `extended`) per
+  argomenti di nicchia, recenti o tecnici.
+- **Leggi le pagine per intero** (WebFetch / agente web-fetch), non accontentarti degli snippet
+  dei risultati di ricerca.
+- Se hai a disposizione dei sotto-agenti (*subagent*), **parallelizza**: assegna uno o più capitoli
+  a ciascun agente, chiedendo di restituire fatti verificati + URL delle fonti. Poi unisci tu i
+  risultati e risolvi le contraddizioni.
+
+### Gerarchia delle fonti (dalla più alla meno affidabile)
+1. Fonti primarie e accademiche: manuali universitari, articoli peer-reviewed, articoli di rassegna,
+   dispense e corsi universitari (es. MIT OpenCourseWare), monografie.
+2. Opere di riferimento specialistiche: Stanford Encyclopedia of Philosophy, Enciclopedia Treccani,
+   Encyclopaedia Britannica, Oxford Reference, Scholarpedia, siti di enti ufficiali (ISTAT, NASA,
+   CERN, OMS, musei, archivi).
+3. Divulgazione di qualità: riviste scientifiche divulgative, libri divulgativi di esperti.
+4. Wikipedia: **solo come punto di partenza** per orientarsi e trovare fonti migliori nelle note;
+   non deve essere la fonte unica di nessun fatto importante.
+5. Da evitare: blog anonimi, siti di contenuti generati in massa, forum, siti commerciali.
+
+### Verifica dei fatti
+- Ogni **dato puntuale** (date, numeri, nomi, citazioni, formule, attribuzioni di scoperte) va
+  confermato da **almeno due fonti indipendenti** affidabili.
+- Se le fonti sono in disaccordo, riportalo nella lezione ("le stime variano tra X e Y"; "secondo
+  alcuni storici… secondo altri…").
+- Distingui sempre **fatti consolidati**, **interpretazioni prevalenti** e **questioni dibattute**.
+- Se qualcosa non sei riuscito a verificarlo, o lo togli o lo segnali esplicitamente con un
+  riquadro `> [!warning] Da verificare`.
+- Attenzione ai miti e alle attribuzioni false molto diffuse (aneddoti apocrifi, citazioni
+  inventate): cercali attivamente e, se pertinenti, smontali nella sezione sui fraintendimenti.
+
+### Durante la ricerca tieni un elenco delle fonti
+Per ogni fonte effettivamente usata annota: autore/ente, titolo, editore o sito, anno, URL.
+Non elencare fonti che non hai letto.
+
+## Fase 4 — Scrittura
+
+Segui `modello.md`. Principi didattici:
+
+- **Dall'intuizione al rigore**: prima l'idea con un esempio concreto o un'analogia, poi la
+  definizione precisa, poi la formalizzazione (formule, modelli, teoremi) se pertinente.
+- **Perché prima del cosa**: spiega quale problema ha motivato un concetto e come ci si è arrivati.
+- **Una cosa alla volta**: ogni concetto nuovo si appoggia solo su concetti già spiegati
+  (nella lezione o in prerequisiti dichiarati).
+- **Esempi svolti** e casi concreti in ogni capitolo, non solo teoria astratta.
+- Termini tecnici: alla prima occorrenza in **grassetto**, con l'inglese tra parentesi in corsivo,
+  es. **entropia** (*entropy*); poi vanno nel glossario.
+- Formule in LaTeX, sempre seguite dal significato di ogni simbolo e da una lettura "a parole".
+- Diagrammi Mermaid quando una struttura, un processo o una cronologia si capiscono meglio visivamente.
+- Riquadri callout per definizioni (`> [!definition]` o `> [!note]`), esempi (`> [!example]`),
+  avvertenze (`> [!warning]`), curiosità (`> [!tip]`).
+- **Nessun richiamo alle fonti nel testo** (niente note a piè di pagina, niente "[1]"): le fonti
+  stanno tutte nella sezione finale. Fanno eccezione solo le citazioni testuali, che vanno attribuite.
+- **Niente esercizi né domande di verifica.**
+- Prosa scorrevole e ragionata, non un elenco di punti: gli elenchi solo dove servono davvero.
+- Nessun limite di lunghezza: la lezione deve essere completa. Ma niente riempitivi né ripetizioni.
+
+## Fase 5 — Revisione
+
+Prima di salvare, rileggi tutta la lezione come un revisore severo:
+- Ogni affermazione fattuale è supportata dalla ricerca? Ci sono dati scritti "a memoria" non verificati?
+- La sequenza è logica? Ci sono concetti usati prima di essere spiegati?
+- Le formule sono corrette e i simboli spiegati? Il Mermaid ha una sintassi valida?
+- Ci sono contraddizioni interne? Ripetizioni? Parti troppo sbrigative rispetto all'indice approvato?
+- Le fonti in fondo sono complete e corrispondono a ciò che hai effettivamente usato?
+
+Correggi tutto ciò che trovi.
+
+## Fase 6 — Salvataggio
+
+1. Salva in `lezioni/<materia>/<slug>.md`.
+2. Aggiungi la lezione a `INDICE.md` sotto la materia giusta (crea la sezione se manca), con
+   una riga di descrizione.
+3. Se esistono lezioni correlate, aggiungi in esse un wikilink verso la nuova lezione nella
+   sezione "Lezioni correlate" (così il grafo resta connesso).
+4. Aggiorna la sezione "Stato dei lavori" di `CLAUDE.md` se pertinente.
+5. Commit git: `git add -A && git commit -m "Lezione: <titolo>"`. Se esiste un remote, fai anche `git push`.
+6. Riferisci all'utente: percorso del file, indice finale dei capitoli, numero di fonti usate,
+   eventuali punti segnalati "da verificare".

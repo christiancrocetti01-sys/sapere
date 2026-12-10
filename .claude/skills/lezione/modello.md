@@ -1,0 +1,76 @@
+---
+title: "<Titolo della lezione>"
+materia: <materia>
+tags: [<tag1>, <tag2>, <tag3>]
+livello: <introduttivo | intermedio | avanzato>
+creata: <AAAA-MM-GG>
+aggiornata: <AAAA-MM-GG>
+prerequisiti: ["[[<slug-lezione>]]"]
+---
+
+# <Titolo della lezione>
+
+> [!abstract] In sintesi
+> 3–5 righe: di cosa parla la lezione, l'idea centrale, perché è importante.
+
+## Perché è importante
+
+Il problema o la domanda da cui nasce l'argomento, il contesto, a cosa serve capirlo oggi.
+
+## Prerequisiti
+
+Cosa bisogna già sapere, con wikilink alle lezioni esistenti (es. [[<slug>]]) o una breve
+spiegazione se la lezione non esiste ancora.
+
+## 1. <Primo capitolo>
+
+### 1.1 <Sottocapitolo>
+
+Intuizione → esempio → definizione precisa → formalizzazione.
+
+> [!note] Definizione
+> **Termine** (*English term*): definizione rigorosa.
+
+> [!example] Esempio
+> Un esempio concreto svolto passo per passo.
+
+## 2. <Secondo capitolo>
+
+…
+
+## N. <Ultimo capitolo: applicazioni, sviluppi, questioni aperte>
+
+…
+
+## Fraintendimenti comuni
+
+Errori, miti e semplificazioni sbagliate diffuse sull'argomento, e perché sono sbagliati.
+
+## Riepilogo
+
+I punti chiave della lezione, in ordine, in forma compatta.
+
+## Glossario
+
+- **Termine** (*English term*): definizione breve.
+
+## Lezioni correlate
+
+- [[<slug>]]: perché è collegata.
+
+## Per approfondire
+
+Libri, corsi, articoli consigliati per andare oltre, con una riga su cosa offre ciascuno.
+
+## Fonti
+
+Elenco delle fonti effettivamente consultate, raggruppate per tipo:
+
+**Testi e articoli accademici**
+- Autore, *Titolo*, Editore, Anno. URL (se disponibile)
+
+**Opere di riferimento**
+- Ente/Autore, "Voce", *Opera*, Anno. URL
+
+**Altre fonti**
+- …
