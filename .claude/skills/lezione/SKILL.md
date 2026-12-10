@@ -57,9 +57,9 @@ Questa è la fase più importante. Regole:
   argomenti di nicchia, recenti o tecnici.
 - **Leggi le pagine per intero** (WebFetch / agente web-fetch), non accontentarti degli snippet
   dei risultati di ricerca.
-- Se hai a disposizione dei sotto-agenti (*subagent*), **parallelizza**: assegna uno o più capitoli
-  a ciascun agente, chiedendo di restituire fatti verificati + URL delle fonti. Poi unisci tu i
-  risultati e risolvi le contraddizioni.
+- La ricerca di una lezione la fa **un solo agente**, capitolo per capitolo: **non** lanciare
+  sotto-agenti per dividersi i capitoli dello stesso argomento. I sotto-agenti servono solo per
+  lavorare su **argomenti diversi** in parallelo (vedi "Esecuzione in parallelo").
 
 ### Gerarchia delle fonti (dalla più alla meno affidabile)
 1. Fonti primarie e accademiche: manuali universitari, articoli peer-reviewed, articoli di rassegna,
@@ -136,8 +136,9 @@ Correggi tutto ciò che trovi.
 
 ## Esecuzione in parallelo (più lezioni insieme)
 
-Quando l'utente chiede più lezioni insieme, l'agente principale (*orchestratore*) lancia un
-sotto-agente per argomento, ciascuno con l'istruzione di seguire questo file. Per evitare conflitti:
+Quando l'utente chiede più lezioni insieme, l'agente principale (*orchestratore*) lancia
+**un sotto-agente per argomento** (es. uno sulla creatina, uno sui mini PC…), ciascuno con
+l'istruzione di seguire questo file. Mai più sotto-agenti sullo stesso argomento. Per evitare conflitti:
 
 - **Ogni sotto-agente** esegue le Fasi 0–5, salva **solo** il proprio file
   `lezioni/<materia>/<slug>.md` e **non** modifica `INDICE.md`, `CLAUDE.md` né altre lezioni,
@@ -146,5 +147,4 @@ sotto-agente per argomento, ciascuno con l'istruzione di seguire questo file. Pe
 - **L'orchestratore**, quando tutti hanno finito, esegue la Fase 6 per tutte le lezioni:
   aggiorna `INDICE.md` e i collegamenti tra lezioni (anche tra quelle appena create),
   poi un unico commit (`Lezioni: <titolo1>, <titolo2>, …`) e push.
-- Un sotto-agente che non può a sua volta lanciare altri agenti fa la ricerca della Fase 3
-  direttamente, capitolo per capitolo.
+- Ogni sotto-agente fa da solo tutta la ricerca della Fase 3 per il proprio argomento.

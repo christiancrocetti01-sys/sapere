@@ -35,8 +35,9 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   ma con spiegazioni che partono dall'intuizione.
 - **Niente esercizi né domande di verifica.**
 - **Autonomia**: la skill lavora dall'inizio alla fine senza chiedere conferme (nemmeno sull'indice).
-  Più lezioni si possono generare in parallelo con un sotto-agente per argomento
-  (regole nella sezione "Esecuzione in parallelo" della skill).
+  Più lezioni si possono generare in parallelo con **un sotto-agente per argomento**
+  (mai più sotto-agenti sullo stesso argomento; regole nella sezione "Esecuzione in parallelo"
+  della skill).
 - **Ricerca**: la skill è ottimizzata per una ricerca il più completa possibile, con verifica
   incrociata dei fatti. Le **fonti vanno solo in fondo** alla lezione (sezione "Fonti"),
   senza richiami nel testo che interrompano la lettura.
