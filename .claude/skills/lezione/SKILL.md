@@ -101,8 +101,19 @@ Segui `modello.md`. Principi didattici:
   es. **entropia** (*entropy*); poi vanno nel glossario.
 - Formule in LaTeX, sempre seguite dal significato di ogni simbolo e da una lettura "a parole".
 - Diagrammi Mermaid quando una struttura, un processo o una cronologia si capiscono meglio visivamente.
-- Riquadri callout per definizioni (`> [!definition]` o `> [!note]`), esempi (`> [!example]`),
-  avvertenze (`> [!warning]`), curiosità (`> [!tip]`).
+- Riquadri callout per definizioni (`> [!note] Definizione`), esempi (`> [!example]`),
+  avvertenze (`> [!warning]`), curiosità (`> [!tip]`). Usa solo i tipi supportati da Quartz
+  (`note`, `abstract`, `info`, `todo`, `tip`, `success`, `question`, `warning`, `failure`, `danger`,
+  `bug`, `example`, `quote`): **non** esiste `[!definition]`.
+- **Informazioni che invecchiano** (prezzi, quote di mercato, normative in corso, prodotti, classifiche,
+  eventi degli ultimi mesi): datale sempre in modo esplicito ("a dicembre 2026", "nel primo semestre
+  2026"), mai "oggi", "attualmente" o "recentemente" senza data. I capitoli dedicati a fatti molto
+  recenti si aprono con un riquadro `> [!warning] Storia recentissima` che avverte che il quadro può
+  cambiare e che le dichiarazioni delle aziende non sono valutazioni indipendenti.
+- **Argomenti di salute** (farmaci, integratori, alimentazione, malattie, sport): subito dopo il riquadro
+  "In sintesi" metti un riquadro `> [!warning] Avvertenza` che dica che la lezione ha scopo
+  informativo e di studio e non sostituisce il parere di un medico o di un altro professionista
+  sanitario. Dosi e protocolli si riportano come descritti dalle fonti, mai come consigli personali.
 - **Nessun richiamo alle fonti nel testo** (niente note a piè di pagina, niente "[1]"): le fonti
   stanno tutte nella sezione finale. Fanno eccezione solo le citazioni testuali, che vanno attribuite.
 - **Niente esercizi né domande di verifica.**
@@ -117,13 +128,18 @@ Prima di salvare, rileggi tutta la lezione come un revisore severo:
 - Le formule sono corrette e i simboli spiegati? Il Mermaid ha una sintassi valida?
 - Ci sono contraddizioni interne? Ripetizioni? Parti troppo sbrigative rispetto all'indice stabilito nella Fase 2?
 - Le fonti in fondo sono complete e corrispondono a ciò che hai effettivamente usato?
+- Il `title` è breve e c'è la `description`? I riquadri usano solo tipi supportati da Quartz?
+- Le informazioni che invecchiano sono tutte datate? Se l'argomento riguarda la salute, c'è l'avvertenza?
 
 Correggi tutto ciò che trovi.
 
 ## Fase 6 — Salvataggio
 
 1. Salva in `lezioni/<materia>/<slug>.md`. Il file **non** ha un titolo `# ...` nel corpo: il titolo
-   è il `title` del frontmatter (il sito lo mostra già). Se la cartella della materia è nuova,
+   è il `title` del frontmatter (il sito lo mostra già). Il `title` è **breve**: il nome
+   dell'argomento in poche parole, senza due punti né sottotitolo (es. `"Caffeina"`, `"Mini PC"`,
+   `"Storia degli LLM"`). Il sottotitolo va nel campo `description`: una frase che dice cosa copre la
+   lezione (Quartz la usa per anteprime e motori di ricerca). Se la cartella della materia è nuova,
    crea anche `lezioni/<materia>/index.md` con `title: <Materia con l'iniziale maiuscola>`
    (dà il nome alla cartella nel sito), copiando lo stile delle altre materie.
 2. Aggiungi la lezione a `index.md` (la home del sito) sotto la materia giusta (sezione `### <Materia>`,
@@ -131,7 +147,12 @@ Correggi tutto ciò che trovi.
 3. Se esistono lezioni correlate, aggiungi in esse un wikilink verso la nuova lezione nella
    sezione "Lezioni correlate" (così il grafo resta connesso).
 4. Aggiorna la sezione "Stato dei lavori" di `CLAUDE.md` se pertinente.
-5. Commit git: `git add -A && git commit -m "Lezione: <titolo>"`. Se esiste un remote, fai anche `git push`.
+5. Commit git aggiungendo **solo i file che hai creato o modificato** (mai `git add -A`, che
+   salverebbe anche file estranei presenti nella cartella), es.
+   `git add lezioni/<materia>/<slug>.md index.md && git commit -m "Lezione: <titolo>"`, più
+   l'eventuale `lezioni/<materia>/index.md`, le lezioni correlate toccate e `CLAUDE.md`.
+   Controlla con `git status` che non resti nulla di tuo fuori dal commit. Se esiste un remote,
+   fai anche `git push`.
 6. Riferisci all'utente: percorso del file, indice finale dei capitoli, numero di fonti usate,
    eventuali punti segnalati "da verificare", eventuali lezioni successive suggerite.
 
@@ -149,5 +170,6 @@ l'istruzione di seguire questo file. Mai più sotto-agenti sullo stesso argoment
   descrizione per l'indice, lezioni correlate da collegare, punti "da verificare".
 - **L'orchestratore**, quando tutti hanno finito, esegue la Fase 6 per tutte le lezioni:
   aggiorna `index.md` e i collegamenti tra lezioni (anche tra quelle appena create),
-  poi un unico commit (`Lezioni: <titolo1>, <titolo2>, …`) e push.
+  poi un unico commit (`Lezioni: <titolo1>, <titolo2>, …`), aggiungendo solo i file delle lezioni
+  e quelli modificati in Fase 6, e push.
 - Ogni sotto-agente fa da solo tutta la ricerca della Fase 3 per il proprio argomento.

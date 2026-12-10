@@ -1,5 +1,6 @@
 ---
-title: "Temu: modello di business, crescita e controversie del marketplace di PDD Holdings"
+title: "Temu"
+description: "Modello di business, crescita e controversie del marketplace di PDD Holdings (gruppo Pinduoduo)."
 materia: economia
 tags: [e-commerce, marketplace, piattaforme-digitali, cina, pdd-holdings, digital-services-act, commercio-internazionale, tutela-dei-consumatori]
 livello: intermedio

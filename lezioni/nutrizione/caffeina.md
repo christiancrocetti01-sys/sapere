@@ -1,5 +1,6 @@
 ---
 title: "Caffeina"
+description: "Chimica, storia, farmacologia, effetti su sonno, sport e salute e sicurezza della caffeina."
 materia: nutrizione
 tags: [farmacologia, neuroscienze, integrazione, caffè, sonno, sport]
 livello: intermedio
@@ -10,6 +11,10 @@ prerequisiti: []
 
 > [!abstract] In sintesi
 > La caffeina (1,3,7-trimetilxantina) è la sostanza psicoattiva più consumata al mondo. Le piante la producono per difendersi dagli erbivori, e alcune la mettono anche nel nettare per "fidelizzare" gli impollinatori. Nell'uomo agisce soprattutto in un modo: occupa i recettori dell'**adenosina**, una molecola che si accumula durante la veglia e segnala stanchezza, e così impedisce all'adenosina di frenare il cervello. Da questo meccanismo derivano quasi tutti i suoi effetti: più vigilanza, sonno peggiore, prestazioni fisiche migliori, tolleranza e astinenza. La lezione segue la caffeina dalla chimica alla storia, dalla pianta alla tazzina, dal fegato al cervello, fino alle evidenze più recenti (dati fino al 2026) su sport, salute e tossicità.
+
+> [!warning] Avvertenza
+> Questa lezione ha scopo informativo e di studio e non sostituisce il parere di un medico o di un
+> altro professionista sanitario. Dosi e protocolli sono riportati come descritti dalle fonti, non come consigli personali.
 
 ## Perché è importante
 

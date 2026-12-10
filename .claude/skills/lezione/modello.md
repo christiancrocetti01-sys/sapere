@@ -1,5 +1,6 @@
 ---
-title: "<Titolo della lezione>"
+title: "<Titolo breve, senza sottotitolo: es. Caffeina>"
+description: "<Una frase su cosa copre la lezione: è il sottotitolo>"
 materia: <materia>
 tags: [<tag1>, <tag2>, <tag3>]
 livello: <introduttivo | intermedio | avanzato>
@@ -12,6 +13,11 @@ prerequisiti: ["[[<slug-lezione>]]"]
 
 > [!abstract] In sintesi
 > 3–5 righe: di cosa parla la lezione, l'idea centrale, perché è importante.
+
+<!-- Solo per argomenti di salute (farmaci, integratori, alimentazione, malattie, sport): -->
+> [!warning] Avvertenza
+> Questa lezione ha scopo informativo e di studio e non sostituisce il parere di un medico o di un
+> altro professionista sanitario.
 
 ## Perché è importante
 

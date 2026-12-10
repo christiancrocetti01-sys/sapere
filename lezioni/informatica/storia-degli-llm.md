@@ -1,5 +1,6 @@
 ---
-title: "Storia dei grandi modelli linguistici (LLM)"
+title: "Storia degli LLM"
+description: "Storia dei grandi modelli linguistici, da Shannon e gli n-grammi al Transformer, ChatGPT e ai modelli del 2026."
 materia: informatica
 tags: [intelligenza-artificiale, nlp, storia-della-tecnologia, apprendimento-automatico, reti-neurali]
 livello: intermedio

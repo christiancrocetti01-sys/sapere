@@ -1,5 +1,6 @@
 ---
 title: "Creatina"
+description: "Chimica, bioenergetica, metabolismo, integrazione, effetti dimostrati e smentiti, sicurezza e normativa della creatina."
 materia: nutrizione
 tags: [biochimica, fisiologia, integrazione, sport, nutrizione-clinica]
 livello: intermedio
@@ -10,6 +11,10 @@ prerequisiti: []
 
 > [!abstract] In sintesi
 > La creatina è una piccola molecola azotata, prodotta dal nostro corpo e assunta con carne e pesce, che nel muscolo e nel cervello funziona da "batteria di riserva" per l'ATP: legata a un fosfato (fosfocreatina) permette di rigenerare ATP in pochi millisecondi. Dal 1992, quando si è dimostrato che l'integrazione orale aumenta davvero la creatina muscolare, è diventata l'integratore sportivo più studiato al mondo: migliora le prestazioni negli sforzi brevi e ripetuti e, con l'allenamento contro resistenza, l'aumento di forza e massa magra. La lezione ne spiega chimica, storia, bioenergetica, metabolismo, malattie da deficit, integrazione, effetti dimostrati e non dimostrati, sicurezza e normativa, separando con cura ciò che è consolidato da ciò che è promettente o smentito.
+
+> [!warning] Avvertenza
+> Questa lezione ha scopo informativo e di studio e non sostituisce il parere di un medico o di un
+> altro professionista sanitario. Dosi e protocolli sono riportati come descritti dalle fonti, non come consigli personali.
 
 ## Perché è importante
 

@@ -1,5 +1,6 @@
 ---
-title: "Mini PC: architettura, fisica e usi dei computer compatti"
+title: "Mini PC"
+description: "Architettura, fisica del raffreddamento, consumi e usi dei computer compatti."
 materia: informatica
 tags: [hardware, mini-pc, architettura-dei-calcolatori, raffreddamento, efficienza-energetica, homelab]
 livello: intermedio

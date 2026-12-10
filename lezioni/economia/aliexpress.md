@@ -1,5 +1,6 @@
 ---
-title: "AliExpress: modello di business, logistica e regole europee del marketplace cross-border cinese"
+title: "AliExpress"
+description: "Modello di business, logistica e regole europee del marketplace cross-border cinese del gruppo Alibaba."
 materia: economia
 tags: [aliexpress, alibaba, e-commerce, commercio-internazionale, marketplace, digital-services-act, dogane, iva, piattaforme-digitali]
 livello: intermedio

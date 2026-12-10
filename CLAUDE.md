@@ -52,6 +52,13 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - **File**: `lezioni/<materia>/<slug>.md`, nomi in minuscolo, kebab-case, senza accenti
   (es. `lezioni/fisica/entropia.md`). Materie in minuscolo senza accenti (es. `filosofia`, `economia`).
 - **Titolo**: solo nel `title` del frontmatter, **nessun `# Titolo`** nel corpo (Quartz lo mostra già).
+  Il `title` è breve (es. "Caffeina", "Mini PC"); il sottotitolo va nel campo `description`.
+- **Informazioni che invecchiano** (prezzi, mercato, normative, eventi recenti): sempre datate
+  ("a dicembre 2026"), mai "oggi" o "attualmente".
+- **Salute**: le lezioni su farmaci, integratori, alimentazione e simili hanno in cima un riquadro
+  di avvertenza ("non sostituisce il parere di un medico").
+- **Riquadri**: solo i tipi supportati da Quartz (`note`, `tip`, `warning`, `example`, ...);
+  `[!definition]` non esiste.
 - **Collegamenti tra lezioni**: wikilink stile Obsidian/Quartz, es. `[[entropia]]` o
   `[[entropia|testo del link]]`. I link a lezioni non ancora scritte sono ammessi (promemoria).
 - **Formule** in LaTeX (`$...$`, `$$...$$`), **diagrammi** in Mermaid, **riquadri** con la sintassi
@@ -86,4 +93,6 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   aliexpress, temu, mini-pc, storia-degli-llm, caffeina, creatina
 - [x] Creare repo GitHub (pubblico) e fare push (2026-12-10)
 - [x] Sito Quartz su GitHub Pages (2026-12-10)
-- [ ] Rileggere le prime lezioni e rivedere la skill in base al risultato
+- [x] Rilette le prime lezioni (verifiche a campione: fatti corretti) e rivista la skill:
+  titoli brevi + `description`, informazioni datate, avvertenza salute, tipi di riquadro,
+  commit solo dei file toccati (2026-12-10)
