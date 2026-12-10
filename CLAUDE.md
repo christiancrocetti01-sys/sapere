@@ -98,3 +98,5 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   commit solo dei file toccati (2026-12-10)
 - [x] Lezioni Vinted, Honda CBR600RR (nuova materia `motori`) e Red Bull, in parallelo (2026-12-10)
 - [x] Lezione Epicondilite ed epitrocleite, con focus sulla riabilitazione (nuova materia `medicina`) (2026-12-10)
+- [x] Lezioni Calisthenics endurance (nuova materia `sport`), Fryderyk Chopin (nuova materia `musica`),
+  Claude Code e S&P 500, in parallelo con 4 sotto-agenti (2026-12-10)

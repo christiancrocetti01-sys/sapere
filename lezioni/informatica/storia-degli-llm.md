@@ -1417,6 +1417,8 @@ rilevante per il diritto d'autore. Le due cose convivono.
 
 - [[mini-pc]]: l'hardware personale su cui si fanno girare in locale i modelli a pesi aperti
   (memoria, banda e AI locale).
+- [[claude-code]]: lo strumento di programmazione agentica di Anthropic, un esempio concreto degli
+  agenti di cui parla il capitolo sui modelli di ragionamento e gli agenti.
 
 Lezioni che sarebbe naturale collegare in futuro:
 

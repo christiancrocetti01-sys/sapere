@@ -633,6 +633,7 @@ Le ricadute sono uno dei problemi principali dell'epicondilite. I deficit di for
 
 - [[tendinopatia]]: lezione ancora da scrivere sulla biologia generale dei tendini e delle tendinopatie (rotulea, achillea, cuffia dei rotatori), di cui l'epicondilite è un caso particolare.
 - [[dolore-cronico]]: lezione ancora da scrivere su sensibilizzazione centrale e meccanismi del dolore persistente.
+- [[calisthenics-endurance]]: l'allenamento a corpo libero ad alte ripetizioni, dove i grandi volumi di trazioni possono sovraccaricare i tendini del gomito.
 
 ## Per approfondire
 

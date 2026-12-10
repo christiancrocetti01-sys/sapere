@@ -548,6 +548,7 @@ La creatina **non è inclusa** nella Lista delle sostanze e dei metodi proibiti 
 ## Lezioni correlate
 
 - [[caffeina]]: l'altro grande integratore ergogenico con prove solide; utile il confronto tra meccanismi (energetico per la creatina, sul sistema nervoso per la caffeina) e tra normative.
+- [[calisthenics-endurance]]: la resistenza muscolare a corpo libero, dove il sistema della fosfocreatina conta nei primi secondi di ogni serie.
 
 Lezioni future suggerite: bioenergetica dell'esercizio e sistemi energetici; metabolismo dei gruppi metile (SAM, omocisteina, folati); funzione renale e marcatori (creatinina, cistatina C); integratori sportivi e normativa europea sui claim; sarcopenia.
 

@@ -755,6 +755,7 @@ Lo stato delle conoscenze si riassume così: l'interazione negativa è **plausib
 
 - [[creatina]]: l'altro integratore sportivo con prove solide di efficacia. La possibile interazione tra caffeina e creatina durante la fase di carico è discussa nel §14.3.
 - [[red-bull]]: la bevanda energetica più venduta, con 80 mg di caffeina per lattina da 250 ml; storia, marketing e regole sulla vendita ai minori.
+- [[calisthenics-endurance]]: la resistenza muscolare a corpo libero, su cui la caffeina ha un piccolo effetto ergogenico.
 
 ## Per approfondire
 
