@@ -835,6 +835,7 @@ locali e marchi, ed è quindi meno dipendente dal singolo pacco spedito dalla Ci
 ## Lezioni correlate
 
 - [[temu]]: il concorrente diretto, con un modello interamente gestito dalla piattaforma.
+- [[vinted]]: un marketplace europeo di tutt'altro tipo, dedicato all'usato tra privati.
 
 Possibili lezioni future con cui collegare questa:
 

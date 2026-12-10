@@ -787,6 +787,7 @@ descritta nel capitolo 9.
 - [[aliexpress]]: il marketplace concorrente del gruppo Alibaba; contiene il quadro normativo generale
   sull'e-commerce extra-UE (IVA e IOSS, soglia di 150 euro, riforma doganale, DSA, GPSR) qui solo
   richiamato.
+- [[vinted]]: il marketplace europeo dell'usato tra privati, un modello opposto a quello del nuovo a basso prezzo.
 
 ## Per approfondire
 

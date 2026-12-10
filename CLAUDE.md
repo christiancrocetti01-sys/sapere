@@ -96,3 +96,4 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - [x] Rilette le prime lezioni (verifiche a campione: fatti corretti) e rivista la skill:
   titoli brevi + `description`, informazioni datate, avvertenza salute, tipi di riquadro,
   commit solo dei file toccati (2026-12-10)
+- [x] Lezioni Vinted, Honda CBR600RR (nuova materia `motori`) e Red Bull, in parallelo (2026-12-10)
