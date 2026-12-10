@@ -74,6 +74,10 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - Repo GitHub **pubblico**: https://github.com/christiancrocetti01-sys/sapere (branch `main`).
 - Sito gratuito su **GitHub Pages**: https://christiancrocetti01-sys.github.io/sapere/
 - Analytics disattivati.
+- **Immagini nelle lezioni: per ora no** (2026-12-10). Idea discussa e rinviata: se un giorno si
+  aggiungono, solo poche e mirate, con licenza libera (Wikimedia Commons, pubblico dominio),
+  scaricate nel repo, con didascalia, autore e licenza; niente immagini generate dall'AI per
+  contenuti tecnici.
 
 ## Stato dei lavori
 
