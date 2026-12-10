@@ -97,3 +97,4 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   titoli brevi + `description`, informazioni datate, avvertenza salute, tipi di riquadro,
   commit solo dei file toccati (2026-12-10)
 - [x] Lezioni Vinted, Honda CBR600RR (nuova materia `motori`) e Red Bull, in parallelo (2026-12-10)
+- [x] Lezione Epicondilite ed epitrocleite, con focus sulla riabilitazione (nuova materia `medicina`) (2026-12-10)
