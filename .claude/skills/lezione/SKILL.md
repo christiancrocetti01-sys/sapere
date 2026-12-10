@@ -115,7 +115,7 @@ Prima di salvare, rileggi tutta la lezione come un revisore severo:
 - Ogni affermazione fattuale è supportata dalla ricerca? Ci sono dati scritti "a memoria" non verificati?
 - La sequenza è logica? Ci sono concetti usati prima di essere spiegati?
 - Le formule sono corrette e i simboli spiegati? Il Mermaid ha una sintassi valida?
-- Ci sono contraddizioni interne? Ripetizioni? Parti troppo sbrigative rispetto all'indice approvato?
+- Ci sono contraddizioni interne? Ripetizioni? Parti troppo sbrigative rispetto all'indice stabilito nella Fase 2?
 - Le fonti in fondo sono complete e corrispondono a ciò che hai effettivamente usato?
 
 Correggi tutto ciò che trovi.
