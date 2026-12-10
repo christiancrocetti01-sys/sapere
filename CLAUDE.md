@@ -48,12 +48,14 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 ## Decisioni prese
 
 - Sito statico con **Quartz** (grafo dei collegamenti, backlink, ricerca), da fare **dopo**
-  aver provato la prima lezione. Pubblicazione prevista su GitHub Pages.
-- Repo git locale + repo **GitHub** (account `gh` già autenticato).
+  aver provato la prima lezione.
+- Repo GitHub **privato**: https://github.com/christiancrocetti01-sys/sapere (branch `main`).
+  Poiché è privato, GitHub Pages richiederebbe un piano a pagamento: per il sito valutare
+  Netlify o Cloudflare Pages (gratuiti con repo privati).
 
 ## Stato dei lavori
 
 - [x] Struttura del progetto, memoria, skill `lezione` e modello (2026-12-10)
 - [ ] Prima lezione di prova → rivedere la skill in base al risultato
-- [ ] Creare repo GitHub e fare push
+- [x] Creare repo GitHub privato e fare push (2026-12-10)
 - [ ] Impostare il sito Quartz e pubblicarlo
