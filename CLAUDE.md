@@ -59,6 +59,8 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 ## Stato dei lavori
 
 - [x] Struttura del progetto, memoria, skill `lezione` e modello (2026-12-10)
-- [ ] Prima lezione di prova → rivedere la skill in base al risultato
+- [x] Prime 6 lezioni generate in parallelo, un sotto-agente per argomento (2026-12-10):
+  aliexpress, temu, mini-pc, storia-degli-llm, caffeina, creatina
+- [ ] Rileggere le prime lezioni e rivedere la skill in base al risultato
 - [x] Creare repo GitHub (pubblico) e fare push (2026-12-10)
 - [ ] Impostare il sito Quartz e pubblicarlo
