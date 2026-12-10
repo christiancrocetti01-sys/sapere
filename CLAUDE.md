@@ -100,3 +100,4 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - [x] Lezione Epicondilite ed epitrocleite, con focus sulla riabilitazione (nuova materia `medicina`) (2026-12-10)
 - [x] Lezioni Calisthenics endurance (nuova materia `sport`), Fryderyk Chopin (nuova materia `musica`),
   Claude Code e S&P 500, in parallelo con 4 sotto-agenti (2026-12-10)
+- [x] Lezione Pusheen (nuova materia `cultura-pop`) (2026-12-10)

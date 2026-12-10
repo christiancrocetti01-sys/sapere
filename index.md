@@ -11,6 +11,10 @@ Usa la **ricerca** in alto, l'**esplora** a sinistra o il **grafo** per muoverti
 
 <!-- Formato: - [[slug|Titolo breve]]: descrizione in una riga -->
 
+### Cultura pop
+
+- [[pusheen|Pusheen]]: la gatta grigia dei fumetti web e degli sticker. Origini (Everyday Cute, 2010, nome dall'irlandese puisín), Tumblr e GIF, boom degli sticker di Facebook (2013), design e Kindchenschema, kawaii e teoria del "carino", universo dei personaggi, licensing di Pusheen Corp (oltre 100 licenziatari), libri, Fall Guys, collaborazione con Ado e ingresso in Giappone (2026).
+
 ### Economia
 
 - [[aliexpress|AliExpress]]: il marketplace cross-border di Alibaba. Storia, modello di business (Choice), perché costa poco, regole UE su IVA e dogane (IOSS, dazio di 3 €, tassa di 2 €), multa DSA da 550 milioni (2026), concorrenza con Temu e Shein.
