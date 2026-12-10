@@ -16,12 +16,16 @@ Leggi prima `CLAUDE.md` (convenzioni del progetto) e usa `modello.md` (in questa
 
 ## Fase 0 — Inquadramento
 
+La skill lavora **in completa autonomia**, dall'inizio alla fine, senza fermarsi a chiedere conferme
+all'utente (così può girare anche come sotto-agente, più lezioni in parallelo).
+
 1. Leggi `INDICE.md`: esiste già una lezione sull'argomento o su argomenti vicini?
-   - Se esiste già, chiedi all'utente se vuole aggiornarla/ampliarla o farne una nuova più specifica.
+   - Se esiste già, **non sovrascriverla**: crea una lezione più specifica su un aspetto non coperto,
+     oppure, se la richiesta è chiaramente di ampliarla, ampliala. Spiegalo nel resoconto finale.
    - Annota le lezioni esistenti collegabili (prerequisiti, correlate): le citerai con wikilink.
 2. Definisci con precisione **cosa copre e cosa non copre** la lezione. Se l'argomento è troppo
-   vasto per una sola lezione (es. "la fisica quantistica"), proponi all'utente di dividerlo in più
-   lezioni e partire dalla prima.
+   vasto per una sola lezione (es. "la fisica quantistica"), scegli tu un primo blocco coerente,
+   scrivi quello e nel resoconto finale proponi le lezioni successive.
 3. Scegli la **materia** (cartella) e lo **slug** del file secondo le convenzioni di `CLAUDE.md`.
 
 ## Fase 1 — Mappatura dell'argomento (ricerca esplorativa)
@@ -35,11 +39,12 @@ Prima di scrivere l'indice, capisci com'è fatto il campo:
 - Fai ricerche **sia in italiano sia in inglese** (in inglese le fonti accademiche sono molto più
   numerose).
 
-## Fase 2 — Indice da approvare
+## Fase 2 — Indice dei capitoli
 
-Proponi all'utente l'**indice dei capitoli** (con 1 riga di descrizione per capitolo) e il perimetro.
-**Aspetta la sua approvazione** o le sue modifiche prima di proseguire. È l'unico momento in cui
-fermarsi: dopo l'approvazione procedi fino alla fine senza chiedere altro.
+Stabilisci tu l'**indice dei capitoli** e il perimetro, sulla base della mappatura: deve coprire
+l'argomento come lo coprirebbe un buon manuale (storia, fondamenti, meccanismi, applicazioni,
+questioni aperte, fraintendimenti). **Non fermarti a chiedere approvazione**: procedi subito.
+L'indice finale va riportato nel resoconto (Fase 6).
 
 ## Fase 3 — Ricerca approfondita
 
@@ -125,4 +130,21 @@ Correggi tutto ciò che trovi.
 4. Aggiorna la sezione "Stato dei lavori" di `CLAUDE.md` se pertinente.
 5. Commit git: `git add -A && git commit -m "Lezione: <titolo>"`. Se esiste un remote, fai anche `git push`.
 6. Riferisci all'utente: percorso del file, indice finale dei capitoli, numero di fonti usate,
-   eventuali punti segnalati "da verificare".
+   eventuali punti segnalati "da verificare", eventuali lezioni successive suggerite.
+
+---
+
+## Esecuzione in parallelo (più lezioni insieme)
+
+Quando l'utente chiede più lezioni insieme, l'agente principale (*orchestratore*) lancia un
+sotto-agente per argomento, ciascuno con l'istruzione di seguire questo file. Per evitare conflitti:
+
+- **Ogni sotto-agente** esegue le Fasi 0–5, salva **solo** il proprio file
+  `lezioni/<materia>/<slug>.md` e **non** modifica `INDICE.md`, `CLAUDE.md` né altre lezioni,
+  e **non** fa commit né push. Restituisce all'orchestratore: percorso del file, una riga di
+  descrizione per l'indice, lezioni correlate da collegare, punti "da verificare".
+- **L'orchestratore**, quando tutti hanno finito, esegue la Fase 6 per tutte le lezioni:
+  aggiorna `INDICE.md` e i collegamenti tra lezioni (anche tra quelle appena create),
+  poi un unico commit (`Lezioni: <titolo1>, <titolo2>, …`) e push.
+- Un sotto-agente che non può a sua volta lanciare altri agenti fa la ricerca della Fase 3
+  direttamente, capitolo per capitolo.
