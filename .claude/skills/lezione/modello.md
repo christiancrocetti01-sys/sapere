@@ -8,7 +8,7 @@ aggiornata: <AAAA-MM-GG>
 prerequisiti: ["[[<slug-lezione>]]"]
 ---
 
-# <Titolo della lezione>
+<!-- Niente titolo "# ..." qui: il sito mostra già il title del frontmatter. -->
 
 > [!abstract] In sintesi
 > 3–5 righe: di cosa parla la lezione, l'idea centrale, perché è importante.

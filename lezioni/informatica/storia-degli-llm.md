@@ -8,8 +8,6 @@ aggiornata: 2026-12-10
 prerequisiti: []
 ---
 
-# Storia dei grandi modelli linguistici (LLM)
-
 > [!abstract] In sintesi
 > Un grande modello linguistico (*large language model*, LLM) è, nella sua essenza, una macchina che
 > stima quale pezzo di testo viene dopo. L'idea risale a Shannon (1948). Ci sono voluti settant'anni

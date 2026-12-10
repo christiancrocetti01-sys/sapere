@@ -8,8 +8,6 @@ aggiornata: 2026-12-10
 prerequisiti: []
 ---
 
-# Creatina
-
 > [!abstract] In sintesi
 > La creatina è una piccola molecola azotata, prodotta dal nostro corpo e assunta con carne e pesce, che nel muscolo e nel cervello funziona da "batteria di riserva" per l'ATP: legata a un fosfato (fosfocreatina) permette di rigenerare ATP in pochi millisecondi. Dal 1992, quando si è dimostrato che l'integrazione orale aumenta davvero la creatina muscolare, è diventata l'integratore sportivo più studiato al mondo: migliora le prestazioni negli sforzi brevi e ripetuti e, con l'allenamento contro resistenza, l'aumento di forza e massa magra. La lezione ne spiega chimica, storia, bioenergetica, metabolismo, malattie da deficit, integrazione, effetti dimostrati e non dimostrati, sicurezza e normativa, separando con cura ciò che è consolidato da ciò che è promettente o smentito.
 

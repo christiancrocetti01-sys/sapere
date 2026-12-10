@@ -8,8 +8,6 @@ aggiornata: 2026-12-10
 prerequisiti: []
 ---
 
-# Temu: modello di business, crescita e controversie del marketplace di PDD Holdings
-
 > [!abstract] In sintesi
 > Temu è un marketplace online lanciato negli Stati Uniti nel settembre 2022 da PDD Holdings, il gruppo
 > che controlla anche la piattaforma cinese Pinduoduo. Vende quasi di tutto a prezzi molto bassi grazie a

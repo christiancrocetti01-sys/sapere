@@ -8,8 +8,6 @@ aggiornata: 2026-12-10
 prerequisiti: []
 ---
 
-# AliExpress: modello di business, logistica e regole europee del marketplace cross-border cinese
-
 > [!abstract] In sintesi
 > AliExpress è il marketplace internazionale al dettaglio del gruppo cinese Alibaba: dal 2010 mette in contatto
 > produttori e commercianti, soprattutto cinesi, con consumatori di tutto il mondo. I prezzi sono bassi per la

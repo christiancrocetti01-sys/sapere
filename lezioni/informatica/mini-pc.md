@@ -8,8 +8,6 @@ aggiornata: 2026-12-10
 prerequisiti: []
 ---
 
-# Mini PC: architettura, fisica e usi dei computer compatti
-
 > [!abstract] In sintesi
 > Un mini PC è un computer completo racchiuso in un volume di pochi litri o meno, costruito quasi sempre
 > con componenti nati per i portatili. La sua storia va dai primi "cubi" del 2001 al Mac mini (2005),

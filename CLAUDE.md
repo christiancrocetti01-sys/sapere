@@ -7,19 +7,26 @@
 
 Database personale di **lezioni accademiche** su argomenti che interessano all'utente, scritte come
 capitoli di un libro di testo: complete, didattiche, verificate su fonti. Serve a non dimenticare
-ciò che si impara chiedendo spiegazioni all'AI. In futuro verrà pubblicato come sito web con Quartz.
+ciò che si impara chiedendo spiegazioni all'AI. È pubblicato come sito web con Quartz:
+**https://christiancrocetti01-sys.github.io/sapere/**
 
 ## Struttura
 
 ```
 sapere/
-├── CLAUDE.md                    ← questa memoria
-├── AGENTS.md                    ← puntatore per altri agenti (Codex, Cursor, ecc.)
-├── INDICE.md                    ← catalogo di tutte le lezioni, per materia
+├── CLAUDE.md                     ← questa memoria (escluso dal sito)
+├── AGENTS.md                     ← puntatore per altri agenti (escluso dal sito)
+├── index.md                      ← home del sito + catalogo di tutte le lezioni, per materia
+├── quartz.config.yaml            ← configurazione del sito Quartz (extends: default)
+├── .github/workflows/deploy.yml  ← build e pubblicazione su GitHub Pages a ogni push su main
 ├── .claude/skills/lezione/
-│   ├── SKILL.md                 ← procedura per creare una lezione
-│   └── modello.md               ← modello (template) di una lezione
-└── lezioni/<materia>/<slug>.md  ← le lezioni
+│   ├── SKILL.md                  ← procedura per creare una lezione
+│   └── modello.md                ← modello (template) di una lezione
+└── lezioni/
+    ├── index.md                  ← pagina della cartella "Lezioni"
+    └── <materia>/
+        ├── index.md              ← dà il nome alla materia nel sito (title: Economia, ...)
+        └── <slug>.md             ← le lezioni
 ```
 
 ## Come si crea una lezione
@@ -37,30 +44,42 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - **Autonomia**: la skill lavora dall'inizio alla fine senza chiedere conferme (nemmeno sull'indice).
   Più lezioni si possono generare in parallelo con **un sotto-agente per argomento**
   (mai più sotto-agenti sullo stesso argomento; regole nella sezione "Esecuzione in parallelo"
-  della skill).
+  della skill). Per lanci grandi meglio 3–4 lezioni alla volta (6 in parallelo hanno esaurito
+  il limite di utilizzo; i sotto-agenti interrotti si riprendono con SendMessage).
 - **Ricerca**: la skill è ottimizzata per una ricerca il più completa possibile, con verifica
   incrociata dei fatti. Le **fonti vanno solo in fondo** alla lezione (sezione "Fonti"),
   senza richiami nel testo che interrompano la lettura.
 - **File**: `lezioni/<materia>/<slug>.md`, nomi in minuscolo, kebab-case, senza accenti
   (es. `lezioni/fisica/entropia.md`). Materie in minuscolo senza accenti (es. `filosofia`, `economia`).
+- **Titolo**: solo nel `title` del frontmatter, **nessun `# Titolo`** nel corpo (Quartz lo mostra già).
 - **Collegamenti tra lezioni**: wikilink stile Obsidian/Quartz, es. `[[entropia]]` o
-  `[[entropia|testo del link]]`.
+  `[[entropia|testo del link]]`. I link a lezioni non ancora scritte sono ammessi (promemoria).
 - **Formule** in LaTeX (`$...$`, `$$...$$`), **diagrammi** in Mermaid, **riquadri** con la sintassi
   callout di Obsidian/Quartz (`> [!note]`, `> [!warning]`, `> [!example]`, ecc.).
-- Ogni nuova lezione va aggiunta a `INDICE.md` e salvata con un commit git.
+- Ogni nuova lezione va aggiunta a `index.md` nel formato `- [[slug|Titolo breve]]: descrizione`
+  e salvata con un commit git + push (il push pubblica il sito).
+
+## Sito web (Quartz 5)
+
+- Costruito dalla **GitHub Action ufficiale** `quartz-community/action@v1` (nessuna copia di Quartz
+  nel repo), con `directory: .`; pubblicato su GitHub Pages (Source: GitHub Actions).
+- `quartz.config.yaml` esclude dal sito `.claude`, `.github`, `CLAUDE.md`, `AGENTS.md`.
+- Prova in locale: clonare `jackyzha0/quartz` in una cartella temporanea, `npm ci`, poi
+  `npx quartz build -d <percorso di sapere> --config <percorso di sapere>/quartz.config.yaml -o <out>`
+  e servire `<out>` (es. `npx http-server`). In locale l'Esplora punta a `/sapere/...` e dà 404: è normale.
+- Documentazione: https://quartz.jzhao.xyz/
 
 ## Decisioni prese
 
-- Sito statico con **Quartz** (grafo dei collegamenti, backlink, ricerca), da fare **dopo**
-  aver provato la prima lezione.
 - Repo GitHub **pubblico**: https://github.com/christiancrocetti01-sys/sapere (branch `main`).
-  Il sito verrà pubblicato gratis su **GitHub Pages**.
+- Sito gratuito su **GitHub Pages**: https://christiancrocetti01-sys.github.io/sapere/
+- Analytics disattivati.
 
 ## Stato dei lavori
 
 - [x] Struttura del progetto, memoria, skill `lezione` e modello (2026-12-10)
 - [x] Prime 6 lezioni generate in parallelo, un sotto-agente per argomento (2026-12-10):
   aliexpress, temu, mini-pc, storia-degli-llm, caffeina, creatina
-- [ ] Rileggere le prime lezioni e rivedere la skill in base al risultato
 - [x] Creare repo GitHub (pubblico) e fare push (2026-12-10)
-- [ ] Impostare il sito Quartz e pubblicarlo
+- [x] Sito Quartz su GitHub Pages (2026-12-10)
+- [ ] Rileggere le prime lezioni e rivedere la skill in base al risultato

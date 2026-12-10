@@ -1,0 +1,23 @@
+# Configurazione del sito Quartz (https://quartz.jzhao.xyz/configuration).
+# Parte dai default di Quartz 5 e cambia solo ciò che serve.
+# Il sito viene costruito dalla GitHub Action in .github/workflows/deploy.yml.
+extends: default
+configuration:
+  pageTitle: Sapere
+  locale: it-IT
+  baseUrl: christiancrocetti01-sys.github.io/sapere
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - .claude
+    - .github
+    - CLAUDE.md
+    - AGENTS.md
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/christiancrocetti01-sys/sapere
+        Discord Community: null

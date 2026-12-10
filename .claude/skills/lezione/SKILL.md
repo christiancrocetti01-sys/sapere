@@ -19,7 +19,7 @@ Leggi prima `CLAUDE.md` (convenzioni del progetto) e usa `modello.md` (in questa
 La skill lavora **in completa autonomia**, dall'inizio alla fine, senza fermarsi a chiedere conferme
 all'utente (così può girare anche come sotto-agente, più lezioni in parallelo).
 
-1. Leggi `INDICE.md`: esiste già una lezione sull'argomento o su argomenti vicini?
+1. Leggi `index.md`: esiste già una lezione sull'argomento o su argomenti vicini?
    - Se esiste già, **non sovrascriverla**: crea una lezione più specifica su un aspetto non coperto,
      oppure, se la richiesta è chiaramente di ampliarla, ampliala. Spiegalo nel resoconto finale.
    - Annota le lezioni esistenti collegabili (prerequisiti, correlate): le citerai con wikilink.
@@ -122,9 +122,12 @@ Correggi tutto ciò che trovi.
 
 ## Fase 6 — Salvataggio
 
-1. Salva in `lezioni/<materia>/<slug>.md`.
-2. Aggiungi la lezione a `INDICE.md` sotto la materia giusta (crea la sezione se manca), con
-   una riga di descrizione.
+1. Salva in `lezioni/<materia>/<slug>.md`. Il file **non** ha un titolo `# ...` nel corpo: il titolo
+   è il `title` del frontmatter (il sito lo mostra già). Se la cartella della materia è nuova,
+   crea anche `lezioni/<materia>/index.md` con `title: <Materia con l'iniziale maiuscola>`
+   (dà il nome alla cartella nel sito), copiando lo stile delle altre materie.
+2. Aggiungi la lezione a `index.md` (la home del sito) sotto la materia giusta (sezione `### <Materia>`,
+   creala se manca, in ordine alfabetico), nel formato `- [[slug|Titolo breve]]: descrizione in una riga`.
 3. Se esistono lezioni correlate, aggiungi in esse un wikilink verso la nuova lezione nella
    sezione "Lezioni correlate" (così il grafo resta connesso).
 4. Aggiorna la sezione "Stato dei lavori" di `CLAUDE.md` se pertinente.
@@ -141,10 +144,10 @@ Quando l'utente chiede più lezioni insieme, l'agente principale (*orchestratore
 l'istruzione di seguire questo file. Mai più sotto-agenti sullo stesso argomento. Per evitare conflitti:
 
 - **Ogni sotto-agente** esegue le Fasi 0–5, salva **solo** il proprio file
-  `lezioni/<materia>/<slug>.md` e **non** modifica `INDICE.md`, `CLAUDE.md` né altre lezioni,
+  `lezioni/<materia>/<slug>.md` e **non** modifica `index.md`, `CLAUDE.md` né altre lezioni,
   e **non** fa commit né push. Restituisce all'orchestratore: percorso del file, una riga di
   descrizione per l'indice, lezioni correlate da collegare, punti "da verificare".
 - **L'orchestratore**, quando tutti hanno finito, esegue la Fase 6 per tutte le lezioni:
-  aggiorna `INDICE.md` e i collegamenti tra lezioni (anche tra quelle appena create),
+  aggiorna `index.md` e i collegamenti tra lezioni (anche tra quelle appena create),
   poi un unico commit (`Lezioni: <titolo1>, <titolo2>, …`) e push.
 - Ogni sotto-agente fa da solo tutta la ricerca della Fase 3 per il proprio argomento.
