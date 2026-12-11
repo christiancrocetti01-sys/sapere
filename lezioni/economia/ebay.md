@@ -924,6 +924,8 @@ aste, che restano il modo migliore di vendere un oggetto di cui non si conosce i
   a quello dell'usato.
 - [[sp-500|S&P 500]]: eBay è una società dell'indice; utile per capire riacquisti di azioni, dividendi e
   attivismo degli azionisti.
+- [[carte-pokemon|Carte Pokémon]]: il collezionismo di carte, uno dei motori di eBay (TCGplayer, Goldin, garanzia di autenticità).
+- [[surugaya|Surugaya]]: la catena giapponese dell'usato, che vende anche tramite un negozio su eBay dal 2025.
 - [[teoria-delle-aste|Teoria delle aste]] (lezione non ancora scritta): Vickrey, equivalenza dei ricavi,
   aste a valore comune, progettazione dei mercati.
 - [[paypal|PayPal]] (lezione non ancora scritta): la storia della "PayPal mafia" e dei pagamenti online.

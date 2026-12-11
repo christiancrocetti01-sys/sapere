@@ -107,3 +107,5 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - [x] Lezioni Israele e Conflitto israelo-palestinese (nuova materia `geopolitica`), Comunità ebraiche
   (nuova materia `religione`) e Israele e le multinazionali (economia), in parallelo con 4 sotto-agenti;
   istruzioni di neutralità, posizioni attribuite e distinzione Stato di Israele / ebrei (2026-12-11)
+- [x] Lezioni Carte Pokémon e Surugaya (economia) e Hikikomori (nuova materia `psicologia`),
+  in parallelo con 3 sotto-agenti (2026-12-11)
