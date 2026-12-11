@@ -834,6 +834,8 @@ locali e marchi, ed è quindi meno dipendente dal singolo pacco spedito dalla Ci
 
 ## Lezioni correlate
 
+- [[amazon]]: il gigante dell'e-commerce occidentale, concorrente sui prodotti economici con Amazon Haul.
+- [[ebay]]: il marketplace storico tra privati e venditori professionali.
 - [[temu]]: il concorrente diretto, con un modello interamente gestito dalla piattaforma.
 - [[vinted]]: un marketplace europeo di tutt'altro tipo, dedicato all'usato tra privati.
 

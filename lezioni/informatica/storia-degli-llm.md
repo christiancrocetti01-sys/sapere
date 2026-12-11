@@ -1415,6 +1415,8 @@ rilevante per il diritto d'autore. Le due cose convivono.
 
 ## Lezioni correlate
 
+- [[agenti-ia]]: gli agenti basati su LLM in profondità: architetture, protocolli, benchmark e sicurezza.
+- [[elon-musk]]: cofondatore di OpenAI e poi fondatore di xAI (Grok).
 - [[mini-pc]]: l'hardware personale su cui si fanno girare in locale i modelli a pesi aperti
   (memoria, banda e AI locale).
 - [[claude-code]]: lo strumento di programmazione agentica di Anthropic, un esempio concreto degli

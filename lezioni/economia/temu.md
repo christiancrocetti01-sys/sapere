@@ -784,6 +784,8 @@ descritta nel capitolo 9.
 
 ## Lezioni correlate
 
+- [[amazon|Amazon]]: il marketplace dominante in Occidente, che ha risposto a Temu con Amazon Haul.
+- [[ebay|eBay]]: il marketplace delle aste e dell'usato, modello opposto a quello del nuovo a basso prezzo.
 - [[aliexpress]]: il marketplace concorrente del gruppo Alibaba; contiene il quadro normativo generale
   sull'e-commerce extra-UE (IVA e IOSS, soglia di 150 euro, riforma doganale, DSA, GPSR) qui solo
   richiamato.

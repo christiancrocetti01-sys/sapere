@@ -973,6 +973,8 @@ stato trovato solo otto anni dopo, con la svolta del 2016.
 
 ## Lezioni correlate
 
+- [[ebay|eBay]]: il pioniere dell'usato online, che nel 2026 ha copiato il modello "gratis per chi vende".
+- [[amazon|Amazon]]: il marketplace del nuovo, utile per confrontare la struttura delle commissioni.
 - [[aliexpress|AliExpress]]: marketplace di merce nuova cinese, modello opposto (B2C, professionisti,
   cross-border); utile per confrontare regolazione e struttura dei prezzi.
 - [[temu|Temu]]: marketplace della moda e degli oggetti ultra-economici, collegato al tema della moda

@@ -102,3 +102,5 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   Claude Code e S&P 500, in parallelo con 4 sotto-agenti (2026-12-10)
 - [x] Lezione Pusheen (nuova materia `cultura-pop`) (2026-12-10)
 - [x] Lezione Civiltà greca, quadro d'insieme (nuova materia `storia`) (2026-12-10)
+- [x] Lezioni Agenti IA, Elon Musk, Amazon, FitGirl Repacks ed eBay, in parallelo con 5 sotto-agenti
+  (5 insieme sono andati a buon fine) (2026-12-11)

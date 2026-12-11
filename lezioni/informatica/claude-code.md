@@ -1416,6 +1416,7 @@ dicembre 2026 sono contrastanti e incerte; i numeri più alti vengono da fonti i
 
 ## Lezioni correlate
 
+- [[agenti-ia]]: la teoria generale degli agenti IA, di cui Claude Code è un caso concreto.
 - [[storia-degli-llm]]: la storia dei modelli linguistici su cui Claude Code si appoggia, dal
   Transformer agli agenti e ai modelli del 2026 (Opus, Fable, Mythos).
 - [[mini-pc]]: le macchine usate come server domestici per far girare agenti e modelli in locale.
