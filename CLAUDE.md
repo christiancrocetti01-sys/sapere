@@ -104,3 +104,6 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - [x] Lezione Civiltà greca, quadro d'insieme (nuova materia `storia`) (2026-12-10)
 - [x] Lezioni Agenti IA, Elon Musk, Amazon, FitGirl Repacks ed eBay, in parallelo con 5 sotto-agenti
   (5 insieme sono andati a buon fine) (2026-12-11)
+- [x] Lezioni Israele e Conflitto israelo-palestinese (nuova materia `geopolitica`), Comunità ebraiche
+  (nuova materia `religione`) e Israele e le multinazionali (economia), in parallelo con 4 sotto-agenti;
+  istruzioni di neutralità, posizioni attribuite e distinzione Stato di Israele / ebrei (2026-12-11)

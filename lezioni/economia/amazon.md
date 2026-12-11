@@ -949,6 +949,7 @@ l'infrastruttura in servizi standard vendibili, non per riempire i buchi della c
 - [[temu|Temu]]: il modello "fully managed" di PDD Holdings, concorrente diretto di Amazon Haul.
 - [[vinted|Vinted]]: un marketplace con un modello opposto (usato tra privati, commissione pagata da chi
   compra), utile per confrontare la struttura dei prezzi delle piattaforme.
+- [[israele-e-multinazionali|Israele e le multinazionali]]: AWS, Google e il contratto Project Nimbus con il governo israeliano, e le proteste dei dipendenti.
 - [[sp-500|S&P 500]]: l'indice di cui Amazon è una delle maggiori componenti.
 - [[storia-degli-llm|Storia degli LLM]]: il contesto dell'IA generativa in cui si collocano Anthropic,
   Bedrock e Alexa+.
