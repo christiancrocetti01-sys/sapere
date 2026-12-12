@@ -847,6 +847,7 @@ verificare il metodo di calcolo della quasi totalità.
 - [[claude-code]]: concorrente di Cursor tra gli strumenti di programmazione agentica.
 - [[amazon]]: Jeff Bezos, rivale di Musk per il titolo di uomo più ricco e, con Blue Origin, nello spazio.
 - [[sp-500]]: l'indice in cui Tesla è entrata nel 2020 e da cui SpaceX è rimasta esclusa nel 2026.
+- [[isola-di-epstein]]: il caso Epstein e le email del 2012-2014 con Musk pubblicate nel 2026, con la sua replica.
 
 ## Per approfondire
 

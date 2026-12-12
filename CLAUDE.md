@@ -110,3 +110,7 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - [x] Lezioni Carte Pokémon e Surugaya (economia) e Hikikomori (nuova materia `psicologia`),
   in parallelo con 3 sotto-agenti (2026-12-11)
 - [x] Lezione PRNG, generatori di numeri pseudocasuali (informatica) (2026-12-12)
+- [x] Lezioni Shutter Island (nuova materia `cinema`) e L'isola di Epstein (nuova materia `cronaca`),
+  in parallelo con 2 sotto-agenti; per Epstein regole su livelli di evidenza, repliche e vittime (2026-12-12).
+  Da aggiornare: esito del Transparency Act II (veto entro il 16/12/2026) e indagini britanniche
+  su Andrew Mountbatten-Windsor e Mandelson

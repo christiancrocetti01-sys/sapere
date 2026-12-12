@@ -11,6 +11,14 @@ Usa la **ricerca** in alto, l'**esplora** a sinistra o il **grafo** per muoverti
 
 <!-- Formato: - [[slug|Titolo breve]]: descrizione in una riga -->
 
+### Cinema
+
+- [[shutter-island|Shutter Island]]: il romanzo di Dennis Lehane (2003, in Italia L'isola della paura) e il film di Martin Scorsese (2010). Genesi (isole-istituzione del porto di Boston), produzione (sceneggiatura di Laeta Kalogridis, Medfield State Hospital, Peddocks Island, Dachau ricostruita a Taunton, Ferretti e il piano Kirkbride), colonna sonora di musica preesistente curata da Robbie Robertson (Penderecki, Mahler, Max Richter), trama, costruzione del colpo di scena (narratore inattendibile, indizi, anagrammi, "legge del 4"), finale e battuta "vivere da mostro o morire da uomo per bene" assente nel romanzo, contesto storico (lobotomia di Moniz e Freeman, clorpromazina, MKUltra, maccartismo, Dachau), aspetti psicologici (delirio, meccanismi di difesa, psicodramma e implausibilità clinica del gioco di ruolo), influenze (Laura, Val Lewton, Vertigo, Caligari, Shock Corridor), incassi e critica, teorie dei fan.
+
+### Cronaca
+
+- [[isola-di-epstein|L'isola di Epstein]]: Little Saint James e il caso Jeffrey Epstein dal 1998 a dicembre 2026. Scala delle evidenze (condanna, accusa, causa civile, menzione), Epstein da Dalton e Bear Stearns a Wexner, l'isola (acquisto, il "tempio", Great Saint James, accordo con le Isole Vergini, vendita del 2023), Zorro Ranch e le altre case, registri di volo, accordo di non perseguimento del 2007 e rapporto OPR su Acosta, inchiesta del Miami Herald, arresto e morte in carcere (rapporto dell'Ispettore generale 2023, "minuto mancante"), condanna di Ghislaine Maxwell, cause di Virginia Giuffre e accordi delle banche, memo DOJ-FBI del 2025, Epstein Files Transparency Act e pubblicazioni del 2026, persone note e che cosa è documentato, la "lista dei clienti", teorie del complotto e dimensione politica.
+
 ### Cultura pop
 
 - [[pusheen|Pusheen]]: la gatta grigia dei fumetti web e degli sticker. Origini (Everyday Cute, 2010, nome dall'irlandese puisín), Tumblr e GIF, boom degli sticker di Facebook (2013), design e Kindchenschema, kawaii e teoria del "carino", universo dei personaggi, licensing di Pusheen Corp (oltre 100 licenziatari), libri, Fall Guys, collaborazione con Ado e ingresso in Giappone (2026).
