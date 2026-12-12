@@ -951,6 +951,7 @@ proprio per questo merita di essere discussa con precisione invece che con sloga
   nell'installazione dei repack.
 - [[storia-degli-llm]]: la teoria dell'informazione di Shannon, qui usata per la compressione, è anche
   alla base dei modelli linguistici.
+- [[prng]]: i generatori di numeri pseudocasuali; anche lì l'entropia misura l'imprevedibilità di una sorgente.
 - [[compressione-dei-dati]]: lezione non ancora scritta sulla teoria e gli algoritmi della compressione
   (Huffman, LZ77, codifica aritmetica).
 - [[diritto-d-autore]]: lezione non ancora scritta sul diritto d'autore in Italia e nell'UE.

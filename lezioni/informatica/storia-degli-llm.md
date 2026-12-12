@@ -1421,6 +1421,7 @@ rilevante per il diritto d'autore. Le due cose convivono.
   (memoria, banda e AI locale).
 - [[claude-code]]: lo strumento di programmazione agentica di Anthropic, un esempio concreto degli
   agenti di cui parla il capitolo sui modelli di ragionamento e gli agenti.
+- [[prng]]: i generatori di numeri pseudocasuali con cui si campiona il testo (temperatura, seme).
 
 Lezioni che sarebbe naturale collegare in futuro:
 

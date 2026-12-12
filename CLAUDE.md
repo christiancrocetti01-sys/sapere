@@ -109,3 +109,4 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   istruzioni di neutralità, posizioni attribuite e distinzione Stato di Israele / ebrei (2026-12-11)
 - [x] Lezioni Carte Pokémon e Surugaya (economia) e Hikikomori (nuova materia `psicologia`),
   in parallelo con 3 sotto-agenti (2026-12-11)
+- [x] Lezione PRNG, generatori di numeri pseudocasuali (informatica) (2026-12-12)
