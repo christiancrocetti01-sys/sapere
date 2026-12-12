@@ -114,3 +114,4 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   in parallelo con 2 sotto-agenti; per Epstein regole su livelli di evidenza, repliche e vittime (2026-12-12).
   Da aggiornare: esito del Transparency Act II (veto entro il 16/12/2026) e indagini britanniche
   su Andrew Mountbatten-Windsor e Mandelson
+- [x] Lezioni Interstellar e Tenet (cinema), in parallelo con 2 sotto-agenti (2026-12-12)

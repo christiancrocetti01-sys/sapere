@@ -908,7 +908,10 @@ Oltre al dibattito sul finale (capitolo 5), attorno al film sono nate diverse le
 
 ## Lezioni correlate
 
-Nel database non ci sono ancora lezioni direttamente collegate. Possibili lezioni future (promemoria):
+- [[interstellar|Interstellar]] e [[tenet|Tenet]]: due film di Christopher Nolan analizzati nella loro costruzione
+  narrativa, con strutture temporali non lineari.
+
+Possibili lezioni future (promemoria):
 
 - [[martin-scorsese|Martin Scorsese]]: la carriera del regista e la collaborazione con DiCaprio.
 - [[film-noir|Film noir]]: il genere da cui *Shutter Island* prende personaggi e atmosfere.
