@@ -116,3 +116,7 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   su Andrew Mountbatten-Windsor e Mandelson
 - [x] Lezioni Interstellar e Tenet (cinema), in parallelo con 2 sotto-agenti (2026-12-12)
 - [x] Lezione Vivo, il produttore cinese di smartphone (economia) (2026-12-14)
+- [x] Lezioni Buco nero (nuova materia `fisica`), Kick (economia) ed Emme Team e Bugalalla (cronaca,
+  un'unica lezione su richiesta dell'utente perché le due vicende sono intrecciate), in parallelo con
+  3 sotto-agenti (2026-12-14). Da aggiornare: processo per diffamazione a Bugamelli (udienza 28/01/2027),
+  opposizione Mediaset al blocco del servizio delle Iene, inchiesta francese su Kick (caso Pormanove)

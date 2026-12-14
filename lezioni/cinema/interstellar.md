@@ -982,8 +982,10 @@ pellicola IMAX, gli effetti pratici e la collaborazione con consulenti scientifi
 - [[shutter-island|Shutter Island]]: un altro film del database analizzato nella sua costruzione narrativa;
   utile per confrontare due modi di usare la struttura (il narratore inattendibile, il montaggio alternato
   tra due tempi).
-- Possibili lezioni future (promemoria): [[relativita-generale|Relatività generale]], [[buchi-neri|Buchi
-  neri]], [[onde-gravitazionali|Onde gravitazionali]], [[christopher-nolan|Christopher Nolan]].
+- [[buco-nero|Buco nero]]: la fisica di Gargantua spiegata per intero, dall'orizzonte degli eventi
+  alla dilatazione del tempo e alle immagini dell'Event Horizon Telescope.
+- Possibili lezioni future (promemoria): [[relativita-generale|Relatività generale]],
+  [[onde-gravitazionali|Onde gravitazionali]], [[christopher-nolan|Christopher Nolan]].
 
 ## Per approfondire
 

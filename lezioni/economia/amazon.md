@@ -946,6 +946,7 @@ l'infrastruttura in servizi standard vendibili, non per riempire i buchi della c
 - [[elon-musk|Elon Musk]]: l'altro grande imprenditore della Silicon Valley e dello spazio (SpaceX contro Blue Origin di Bezos).
 - [[aliexpress|AliExpress]]: il marketplace cross-border di Alibaba, concorrente sui prodotti economici;
   spiega in dettaglio IVA, dogane e DSA per l'e-commerce extra-UE.
+- [[kick|Kick]]: la piattaforma di streaming rivale di Twitch, di proprietà di Amazon.
 - [[temu|Temu]]: il modello "fully managed" di PDD Holdings, concorrente diretto di Amazon Haul.
 - [[vinted|Vinted]]: un marketplace con un modello opposto (usato tra privati, commissione pagata da chi
   compra), utile per confrontare la struttura dei prezzi delle piattaforme.

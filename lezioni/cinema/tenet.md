@@ -991,6 +991,7 @@ ottenuto. Per questo la domanda "*Tenet* è stato un flop?" non ha una risposta 
 
 - [[entropia]]: il concetto fisico alla base dell'inversione, la seconda legge e la freccia del tempo
   (lezione da scrivere).
+- [[buco-nero|Buco nero]]: entropia dei buchi neri, secondo principio generalizzato e paradosso dell'informazione.
 - [[interstellar|Interstellar]]: l'altro film "scientifico" di Nolan, con la consulenza di Kip Thorne e la
   dilatazione temporale della relatività.
 - [[shutter-island|Shutter Island]]: un altro film costruito su un colpo di scena da rileggere alla seconda

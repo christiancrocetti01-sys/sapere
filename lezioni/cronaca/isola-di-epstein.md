@@ -929,6 +929,8 @@ timeline
   "Mossad" e come distinguerli dalla critica documentata.
 - [[israele-e-multinazionali]]: un altro caso di studio sul metodo per separare accuse documentate e teorie
   del complotto.
+- [[emme-team-e-bugalalla|Emme Team e Bugalalla]]: lo stesso metodo (scala delle evidenze, accuse
+  attribuite, repliche) applicato a una vicenda italiana di true crime e diffamazione.
 
 ## Per approfondire
 

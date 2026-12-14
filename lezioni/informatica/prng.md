@@ -904,6 +904,7 @@ statistica e imprevedibilità.
   distribuzione, con un PRNG; il seme rende riproducibili le risposte.
 - [[fitgirl-repacks]]: tratta l'entropia nel senso della compressione dei dati, concetto collegato a
   quello di entropia della sorgente casuale.
+- [[kick|Kick]]: lo streaming di slot online, i cui esiti dipendono da generatori di numeri casuali.
 - [[entropia]]: il concetto di entropia in fisica e in teoria dell'informazione (lezione non ancora scritta).
 - [[metodo-monte-carlo]]: la principale applicazione scientifica dei PRNG (lezione non ancora scritta).
 - [[crittografia]]: cifrari, hash e firme digitali su cui si basano i CSPRNG (lezione non ancora scritta).
