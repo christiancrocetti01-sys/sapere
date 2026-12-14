@@ -460,7 +460,9 @@ Due conseguenze sono cruciali per il film.
 > **Buco nero** (*black hole*): regione dello spaziotempo in cui la gravità è così intensa che nulla, nemmeno
 > la luce, può uscirne. Il suo confine è l'**orizzonte degli eventi** (*event horizon*). Un buco nero non
 > rotante ha un orizzonte sferico di raggio pari al **raggio di Schwarzschild**:
+>
 > $$r_s = \frac{2GM}{c^2}$$
+>
 > dove $G$ è la costante di gravitazione universale, $M$ la massa e $c$ la velocità della luce. A parole:
 > il raggio dell'orizzonte cresce in proporzione alla massa.
 
@@ -530,7 +532,9 @@ $$\frac{dt}{d\tau} \approx \frac{4}{\sqrt{3}\,\delta}$$
 
 > [!example] Esempio svolto: dove si trova il pianeta di Miller
 > Imponiamo $dt/d\tau \approx 60\,000$:
+>
 > $$\delta \approx \frac{4}{\sqrt{3} \times 60\,000} \approx 3{,}9 \times 10^{-5}$$
+>
 > Il pianeta deve orbitare a circa **quattro centomillesimi** del raggio gravitazionale fuori dall'orizzonte.
 > Ma un'orbita così vicina è stabile solo se anche l'ISCO è più interna, cosa che richiede uno spin
 > spaventosamente vicino al massimo: i calcoli riportati nel libro di Thorne (e ripresi dall'astrofisico

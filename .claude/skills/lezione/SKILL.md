@@ -100,6 +100,9 @@ Segui `modello.md`. Principi didattici:
 - Termini tecnici: alla prima occorrenza in **grassetto**, con l'inglese tra parentesi in corsivo,
   es. **entropia** (*entropy*); poi vanno nel glossario.
 - Formule in LaTeX, sempre seguite dal significato di ogni simbolo e da una lettura "a parole".
+  Le formule in blocco (`$$...$$`) vanno sempre separate dal testo da una riga vuota, anche dentro i
+  riquadri (riga `>` vuota prima e dopo): attaccate al testo finiscono dentro il paragrafo e su mobile
+  spezzano le righe.
 - Diagrammi Mermaid quando una struttura, un processo o una cronologia si capiscono meglio visivamente.
 - Riquadri callout per definizioni (`> [!note] Definizione`), esempi (`> [!example]`),
   avvertenze (`> [!warning]`), curiosità (`> [!tip]`). Usa solo i tipi supportati da Quartz

@@ -376,7 +376,9 @@ l'offerta vincente era di 13,3 milioni e il prezzo totale di 16,492 milioni: la 
 > [!example] Esempio: quanto ha reso la Pikachu Illustrator?
 > Il **tasso di crescita annuo composto** (*compound annual growth rate*, CAGR) di un bene comprato a
 > $P_0$ e venduto a $P_T$ dopo $T$ anni è
+>
 > $$r = \left(\frac{P_T}{P_0}\right)^{1/T} - 1$$
+>
 > dove $r$ è il rendimento medio annuo che, applicato ogni anno, porta da $P_0$ a $P_T$.
 >
 > Tra il 22 luglio 2021 e il 16 febbraio 2026 passano circa $T = 4{,}57$ anni.
@@ -479,10 +481,14 @@ totale del grading (tariffa, spedizioni, assicurazione, tempo).
 > Una carta moderna vale 40 € non certificata. Si stima: probabilità di PSA 10 = 40%, di PSA 9 = 45%,
 > di 8 o meno = 15%. Prezzi: PSA 10 = 150 €, PSA 9 = 55 €, PSA 8 = 35 €. Costo del grading con
 > spedizioni: 30 €.
+>
 > $$\mathbb{E}[\Pi] = 0{,}40 \cdot 150 + 0{,}45 \cdot 55 + 0{,}15 \cdot 35 - 40 - 30 = 90 - 70 = +20 \text{ €}$$
+>
 > Conviene, in media. Ma se migliaia di persone fanno lo stesso calcolo e inviano la stessa carta, la
 > popolazione dei 10 esplode e il prezzo del PSA 10 scende, per esempio a 90 €:
+>
 > $$0{,}40 \cdot 90 + 0{,}45 \cdot 55 + 0{,}15 \cdot 35 - 70 = 66 - 70 = -4 \text{ €}$$
+>
 > Il guadagno sparisce. È un meccanismo di **equilibrio**: i profitti facili del grading tendono ad
 > annullarsi man mano che tutti li sfruttano.
 

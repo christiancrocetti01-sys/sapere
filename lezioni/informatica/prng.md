@@ -246,7 +246,9 @@ teoria dei generatori **crittograficamente sicuri** (capitolo 7).
 
 > [!note] Definizione
 > Un **generatore congruenziale lineare** (*linear congruential generator*, LCG) produce la sequenza
+>
 > $$x_{n+1} = (a\,x_n + c) \bmod m$$
+>
 > dove $m > 0$ è il **modulo**, $0 < a < m$ il **moltiplicatore**, $0 \le c < m$ l'**incremento** e
 > $x_0$ il seme. Se $c = 0$ si parla di generatore **moltiplicativo** (*multiplicative congruential
 > generator*, MCG) o di **generatore di Lehmer**.
@@ -292,7 +294,9 @@ modulo $m$ (un numero le cui potenze producono tutti i resti non nulli).
 ### 3.3 Il "minimo standard" di Park e Miller
 
 Il generatore proposto da Park e Miller nel 1988 è moltiplicativo con
+
 $$m = 2^{31} - 1 = 2\,147\,483\,647, \qquad a = 7^5 = 16\,807.$$
+
 Il modulo è un numero primo (un primo di Mersenne, cioè della forma $2^p - 1$) e $16\,807$ è una
 radice primitiva, quindi il periodo è $m - 1 = 2\,147\,483\,646$. Il generatore, noto come
 **MINSTD**, fu criticato in seguito (per esempio da Marsaglia e Sullivan nel 1993) ma è ancora
@@ -310,13 +314,19 @@ giacciono su un **reticolo** (*lattice*), cioè su un insieme di iperpiani paral
 numero massimo è circa $(d! \, m)^{1/d}$, che cresce molto lentamente.
 
 Il caso più famoso è **RANDU**, usato sui mainframe IBM negli anni Sessanta e Settanta:
+
 $$x_{n+1} = 65\,539 \, x_n \bmod 2^{31}.$$
+
 Il moltiplicatore era stato scelto perché $65\,539 = 2^{16} + 3$, il che rendeva la moltiplicazione
 rapida sulle macchine dell'epoca. Ma proprio questa scelta è fatale. Calcoliamo $a^2$:
+
 $$a^2 = (2^{16}+3)^2 = 2^{32} + 6 \cdot 2^{16} + 9 \equiv 6 \cdot 2^{16} + 9 = 6(2^{16}+3) - 9 = 6a - 9 \pmod{2^{31}}$$
+
 (il termine $2^{32}$ sparisce perché è un multiplo di $2^{31}$). Quindi, applicando due volte la
 formula,
+
 $$x_{n+2} \equiv 6\,x_{n+1} - 9\,x_n \pmod{2^{31}}.$$
+
 Ogni terzo numero è una combinazione fissa dei due precedenti! Passando ai reali in $[0,1)$, questo
 significa che $9u_n - 6u_{n+1} + u_{n+2}$ è sempre un numero intero, e siccome è compreso tra $-6$ e
 $10$ può assumere pochissimi valori: tutte le terne cadono su **appena 15 piani**. Un generatore che
@@ -358,7 +368,9 @@ dei bit, operazioni velocissime per un processore. Matematicamente, lo XOR è l'
 $1 \oplus 1 = 0$, come $1 + 1 = 2 \equiv 0$. L'insieme $\{0, 1\}$ con queste operazioni si chiama
 **campo di Galois a due elementi**, $\mathbb{F}_2$ o GF(2). Un generatore in cui il nuovo stato è
 ottenuto dal vecchio solo con XOR e scorrimenti è **lineare su $\mathbb{F}_2$**: si può scrivere come
+
 $$\mathbf{x}_{n+1} = A\,\mathbf{x}_n,$$
+
 dove $\mathbf{x}_n$ è il vettore dei $k$ bit dello stato e $A$ una matrice $k \times k$ di zeri e
 uni, con le operazioni fatte modulo 2.
 
@@ -473,7 +485,9 @@ calcolare (o saltare) i precedenti. Su una GPU con migliaia di thread questo è 
 John Salmon, Mark Moraes, Ron Dror e David Shaw (D. E. Shaw Research) proposero, in un articolo dal
 titolo *Parallel Random Numbers: As Easy as 1, 2, 3* premiato come migliore articolo alla conferenza
 SC11, di rovesciare la prospettiva: il numero $n$-esimo si calcola **direttamente** come
+
 $$u_n = h_k(n),$$
+
 dove $n$ è un semplice **contatore** e $h_k$ una funzione di mescolamento forte che dipende da una
 chiave $k$. Lo stato è solo il contatore: ogni thread usa la propria chiave o il proprio intervallo
 di contatori, e non c'è nulla da sincronizzare. I loro generatori **Philox** (basato su
@@ -508,7 +522,9 @@ indica un fallimento.
 > [!example] Esempio svolto: il test del chi quadrato su un dado
 > Simuliamo 600 lanci di un dado. Ci aspettiamo $E = 100$ uscite per faccia. Otteniamo
 > $O = (95, 108, 92, 110, 97, 98)$. La statistica del **chi quadrato** è
+>
 > $$\chi^2 = \sum_{i=1}^{6} \frac{(O_i - E)^2}{E} = \frac{25 + 64 + 64 + 100 + 9 + 4}{100} = 2{,}66.$$
+>
 > $O_i$ è il numero di uscite osservate per la faccia $i$, $E$ quello atteso. Con 6 categorie i
 > **gradi di libertà** sono $6 - 1 = 5$, e per 5 gradi di libertà un valore superiore a circa 11,07
 > si avrebbe per caso solo nel 5% dei casi. 2,66 è del tutto normale: il test non trova anomalie.
@@ -581,7 +597,9 @@ mescolamento.
 
 Un numero in virgola mobile a doppia precisione ha 53 bit di mantissa. Il modo standard per ottenere
 un reale uniforme in $[0,1)$ da un intero $x$ a 64 bit è tenere i 53 bit alti e scalarli:
+
 $$u = \lfloor x / 2^{11} \rfloor \cdot 2^{-53}.$$
+
 Così $u$ assume $2^{53}$ valori equispaziati. Dividere semplicemente per $2^{64}$ può invece produrre,
 per arrotondamento, il valore 1, che molti programmi non si aspettano.
 
@@ -593,14 +611,18 @@ Dall'uniforme si ottiene qualunque distribuzione.
 distribuzione voluta e $U$ è uniforme in $(0,1)$, allora $X = F^{-1}(U)$ ha distribuzione $F$.
 Esempio: per la distribuzione **esponenziale** di parametro $\lambda$ (tempi di attesa tra eventi
 casuali, come i decadimenti radioattivi) si ha $F(x) = 1 - e^{-\lambda x}$, quindi
+
 $$X = -\frac{\ln(1 - U)}{\lambda}.$$
+
 A parole: si prende il logaritmo di un numero uniforme, lo si cambia di segno e lo si divide per il
 tasso $\lambda$.
 
 **Trasformazione di Box-Muller** (Box e Muller, *Annals of Mathematical Statistics*, 1958). Da due
 uniformi indipendenti $U_1, U_2$ in $(0,1)$ si ottengono due variabili **normali standard**
 indipendenti:
+
 $$Z_0 = \sqrt{-2 \ln U_1}\,\cos(2\pi U_2), \qquad Z_1 = \sqrt{-2 \ln U_1}\,\sin(2\pi U_2).$$
+
 L'idea geometrica: $\sqrt{-2\ln U_1}$ fissa una distanza dall'origine con la distribuzione giusta,
 $2\pi U_2$ un angolo uniforme. Le librerie moderne preferiscono spesso metodi più veloci (il metodo
 polare di Marsaglia, l'algoritmo *ziggurat*), ma il principio è lo stesso.
@@ -650,7 +672,9 @@ parte di qualunque test efficiente: non solo i test di una batteria, ma *ogni* t
 
 Il generatore **Blum Blum Shub** (Lenore Blum, Manuel Blum e Michael Shub, *SIAM Journal on
 Computing*, 1986) è l'esempio da manuale di un generatore "dimostrabilmente" sicuro:
+
 $$x_{n+1} = x_n^2 \bmod N, \qquad N = p\,q,$$
+
 con $p$ e $q$ primi grandi segreti; a ogni passo si emette il bit meno significativo di $x_n$.
 Prevederlo è difficile quanto fattorizzare $N$, un problema ritenuto intrattabile. Ma è lentissimo,
 e nella pratica non si usa.

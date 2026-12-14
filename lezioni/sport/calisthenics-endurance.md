@@ -86,7 +86,9 @@ dove il denominatore è la ripetizione massima "totale" (corpo più zavorra mass
 
 > [!example] Esempio svolto: perché diventare più forti aumenta le ripetizioni
 > Un atleta di 75 kg riesce a fare una trazione con 37,5 kg di zavorra. Il suo massimale totale è $75 + 37{,}5 = 112{,}5$ kg, e una trazione a corpo libero vale
+>
 > $$I = \frac{75}{112{,}5} \approx 0{,}67 \quad (67\%).$$
+>
 > Dopo un ciclo di forza, il suo massimale sale a 50 kg di zavorra: ora $I = 75/125 = 0{,}60$ (60%). Senza aver fatto nulla di "specifico per la resistenza", ogni trazione a corpo libero è diventata relativamente più leggera, e il numero massimo di ripetizioni tende a crescere. Se invece indossa un giubbotto di 15 kg, l'intensità sale a $90/112{,}5 = 80\%$ e le ripetizioni crollano.
 
 Questo esempio non è inventato a caso: in uno studio su 82 uomini allenati, il massimale nella trazione (corpo più zavorra) era in media circa **1,5 volte il peso corporeo**, il che significa che la trazione a corpo libero cadeva in media intorno al **67% del massimale**.

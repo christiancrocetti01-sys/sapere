@@ -244,7 +244,9 @@ Nel 2025 il gruppo era presente in **178 paesi** e aveva **21.924 dipendenti** (
 > **Ricavo medio per lattina.** Nel 2025: $12{,}196 \text{ mld €} / 13{,}969 \text{ mld lattine} \approx 0{,}87$ € per lattina. È il ricavo dell'azienda, non il prezzo pagato dal consumatore, che comprende anche i margini di distributori e negozianti e le imposte. Inoltre il fatturato del gruppo include altre attività (media, sport), quindi è una stima per eccesso del ricavo della sola bevanda.
 >
 > **Crescita media annua.** Il **tasso di crescita annuo composto** (*compound annual growth rate*, CAGR) misura la crescita media annua "come se" fosse stata costante:
+>
 > $$\text{CAGR} = \left(\frac{V_{\text{fine}}}{V_{\text{inizio}}}\right)^{1/n} - 1$$
+>
 > dove $V_{\text{inizio}}$ e $V_{\text{fine}}$ sono i valori al primo e all'ultimo anno e $n$ il numero di anni trascorsi. Per le lattine dal 2022 al 2025: $(13{,}969/11{,}582)^{1/3} - 1 \approx 1{,}206^{0{,}333} - 1 \approx 6{,}4\%$ all'anno. Per il fatturato: $(12{,}196/9{,}684)^{1/3} - 1 \approx 8{,}0\%$ all'anno. Il fatturato cresce più delle lattine: segno che il ricavo medio per lattina aumenta, per effetto di aumenti di prezzo, formati più grandi e mercati più ricchi.
 
 ---

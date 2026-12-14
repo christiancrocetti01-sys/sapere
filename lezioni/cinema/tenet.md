@@ -658,6 +658,7 @@ in cui le cose possono essere "fatte dentro" pur sembrando uguali da fuori.
 > [!note] Definizione
 > **Seconda legge della termodinamica** (*second law of thermodynamics*): in un sistema isolato
 > l'entropia non diminuisce mai; aumenta, o al massimo resta costante.
+>
 > $$\Delta S \geq 0$$
 
 Perché? Non perché una forza spinga verso il disordine, ma per pura **probabilità**: gli stati ad alta

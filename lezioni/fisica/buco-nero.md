@@ -75,7 +75,9 @@ che vedremo nel capitolo 4.
 
 > [!example] Esempio: quanto bisognerebbe comprimere il Sole e la Terra
 > Il Sole ha massa $M_\odot \approx 1{,}989 \times 10^{30}$ kg. Inserendo i numeri:
+>
 > $$r = \frac{2 \times 6{,}674\times10^{-11} \times 1{,}989\times10^{30}}{(2{,}998\times10^{8})^2} \approx 2{,}95\ \text{km}$$
+>
 > Per diventare un buco nero il Sole, oggi largo circa 1,4 milioni di chilometri, dovrebbe essere
 > compresso in una sfera di circa 3 km di raggio. La Terra ($5{,}97 \times 10^{24}$ kg) in una sfera
 > di circa **9 millimetri**: una biglia.
@@ -327,7 +329,9 @@ prima (al buio).
 > [!note] Definizione
 > **Raggio di Schwarzschild** (*Schwarzschild radius*): il raggio dell'orizzonte degli eventi di un buco
 > nero non rotante di massa $M$,
+>
 > $$r_s = \frac{2GM}{c^2} \approx 2{,}95\ \text{km} \times \frac{M}{M_\odot}$$
+>
 > È proporzionale alla massa: raddoppiando la massa raddoppia il raggio.
 
 ### 4.2 Qualche numero
