@@ -44,8 +44,8 @@ nodi centrali dell'Ottocento europeo:
 
 Non servono conoscenze tecniche particolari: i termini musicali (tonalità, accordo, cromatismo,
 forma sonata) vengono spiegati quando compaiono. Aiuta avere un'idea generale del romanticismo
-musicale e dello strumento: lezioni future come [[romanticismo-musicale]], [[pianoforte]] e
-[[forma-sonata]] potranno fare da sfondo. Il consiglio pratico più utile è ascoltare i brani citati
+musicale e dello strumento: lezioni future come [[romanticismo-musicale|Romanticismo musicale]], [[pianoforte|Pianoforte]] e
+[[forma-sonata|Forma sonata]] potranno fare da sfondo. Il consiglio pratico più utile è ascoltare i brani citati
 mentre si legge: questa lezione è pensata come una guida all'ascolto oltre che come una biografia.
 
 ## 1. Il contesto storico: una Polonia senza Stato
@@ -852,14 +852,14 @@ post mortem.
 
 ## Lezioni correlate
 
-- [[romanticismo-musicale]]: il quadro generale in cui Chopin si colloca (da scrivere).
-- [[franz-liszt]]: l'amico e rivale, l'altro grande pianista-compositore della Parigi romantica
+- [[romanticismo-musicale|Romanticismo musicale]]: il quadro generale in cui Chopin si colloca (da scrivere).
+- [[franz-liszt|Franz Liszt]]: l'amico e rivale, l'altro grande pianista-compositore della Parigi romantica
   (da scrivere).
-- [[pianoforte]]: storia e meccanica dello strumento, dai Pleyel ed Érard al pianoforte moderno
+- [[pianoforte|Pianoforte]]: storia e meccanica dello strumento, dai Pleyel ed Érard al pianoforte moderno
   (da scrivere).
-- [[forma-sonata]]: la forma classica rispetto alla quale le grandi forme di Chopin si definiscono
+- [[forma-sonata|Forma sonata]]: la forma classica rispetto alla quale le grandi forme di Chopin si definiscono
   (da scrivere).
-- [[storia-della-polonia]]: spartizioni, insurrezioni ed emigrazione (da scrivere).
+- [[storia-della-polonia|Storia della Polonia]]: spartizioni, insurrezioni ed emigrazione (da scrivere).
 
 ## Per approfondire
 

@@ -900,13 +900,13 @@ spartani e da "tradizioni inventate" di epoca successiva.
 
 ## Lezioni correlate
 
-- [[democrazia-ateniese]]: le istituzioni di Atene in dettaglio (lezione non ancora scritta).
-- [[guerre-persiane]] e [[guerra-del-peloponneso]]: i due grandi conflitti del V secolo (lezioni non
+- [[democrazia-ateniese|Democrazia ateniese]]: le istituzioni di Atene in dettaglio (lezione non ancora scritta).
+- [[guerre-persiane|Guerre persiane]] e [[guerra-del-peloponneso|Guerra del Peloponneso]]: i due grandi conflitti del V secolo (lezioni non
   ancora scritte).
-- [[alessandro-magno]]: la vita e le conquiste di Alessandro (lezione non ancora scritta).
-- [[filosofia-greca]]: dai presocratici agli stoici (lezione non ancora scritta).
-- [[mitologia-greca]]: dèi, eroi e miti (lezione non ancora scritta).
-- [[roma-antica]]: la civiltà che conquistò e assorbì il mondo greco (lezione non ancora scritta).
+- [[alessandro-magno|Alessandro Magno]]: la vita e le conquiste di Alessandro (lezione non ancora scritta).
+- [[filosofia-greca|Filosofia greca]]: dai presocratici agli stoici (lezione non ancora scritta).
+- [[mitologia-greca|Mitologia greca]]: dèi, eroi e miti (lezione non ancora scritta).
+- [[roma-antica|Roma antica]]: la civiltà che conquistò e assorbì il mondo greco (lezione non ancora scritta).
 
 ## Per approfondire
 

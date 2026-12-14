@@ -45,7 +45,7 @@ Non servono conoscenze specifiche. Aiuta sapere a grandi linee come funziona un 
 tempi** (aspirazione, compressione, scoppio, scarico) e avere un'idea di grandezze fisiche come
 forza, coppia, potenza e velocità angolare: dove servono vengono richiamate nel testo. Una lezione
 dedicata al motore a combustione interna, non ancora scritta, sarebbe il prerequisito naturale:
-[[motore-a-quattro-tempi]].
+[[motore-a-quattro-tempi|Motore a quattro tempi]].
 
 ## 1. La classe supersport e le origini
 
@@ -911,13 +911,13 @@ al traffico decise dai comuni per i veicoli più vecchi.
 
 ## Lezioni correlate
 
-- [[motore-a-quattro-tempi]]: il funzionamento del motore a combustione interna, prerequisito per il
+- [[motore-a-quattro-tempi|Motore a quattro tempi]]: il funzionamento del motore a combustione interna, prerequisito per il
   capitolo 3 (lezione non ancora scritta).
-- [[dinamica-della-motocicletta]]: piega, avancorsa, trasferimenti di carico, perché una moto curva
+- [[dinamica-della-motocicletta|Dinamica della motocicletta]]: piega, avancorsa, trasferimenti di carico, perché una moto curva
   (lezione non ancora scritta).
-- [[motogp]]: la storia del Motomondiale e delle moto da Gran Premio come la RC211V (lezione non ancora
+- [[motogp|MotoGP]]: la storia del Motomondiale e delle moto da Gran Premio come la RC211V (lezione non ancora
   scritta).
-- [[honda-cbr1000rr-fireblade]]: la sorella maggiore, con cui la CBR600RR condivide tecnologie come HESD,
+- [[honda-cbr1000rr-fireblade|Honda CBR1000RR Fireblade]]: la sorella maggiore, con cui la CBR600RR condivide tecnologie come HESD,
   C-ABS e pinze Nissin (lezione non ancora scritta).
 
 ## Per approfondire

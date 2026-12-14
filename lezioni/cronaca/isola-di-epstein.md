@@ -49,8 +49,8 @@ una condanna da un'accusa, un'accusa da una menzione, una menzione da una voce.
 
 Non servono conoscenze specifiche. Il capitolo 1 spiega i concetti di procedura penale statunitense
 necessari (differenza tra giustizia federale e statale, patteggiamento, cause civili). Per il contesto di
-alcune figure citate si vedano le lezioni [[elon-musk]] e, per le teorie del complotto antisemite che si
-sono innestate sul caso, [[comunita-ebraiche]].
+alcune figure citate si vedano le lezioni [[elon-musk|Elon Musk]] e, per le teorie del complotto antisemite che si
+sono innestate sul caso, [[comunita-ebraiche|Comunità ebraiche]].
 
 ## 1. Gli strumenti per leggere il caso
 
@@ -781,7 +781,7 @@ lavorasse per il Mossad: si tratta di smentite di parte, ma nessun documento pub
 > La teoria del "Mossad" si innesta spesso su un pregiudizio antico: l'idea di un complotto ebraico che
 > controlla potenti e governi. Che Epstein fosse ebreo, o che frequentasse un ex primo ministro israeliano,
 > non dice nulla su un presunto ruolo di Israele o degli ebrei. Sulla distinzione tra critica
-> documentata e stereotipi antisemiti si veda [[comunita-ebraiche]].
+> documentata e stereotipi antisemiti si veda [[comunita-ebraiche|Comunità ebraiche]].
 
 ### 14.3 Liste inventate, immagini false e nomi sbagliati
 
@@ -924,10 +924,10 @@ timeline
 
 ## Lezioni correlate
 
-- [[elon-musk]]: le email del 2012-2014 con Epstein pubblicate nel 2026 e la replica di Musk.
-- [[comunita-ebraiche]]: gli stereotipi antisemiti su cui si innesta la teoria del complotto del
+- [[elon-musk|Elon Musk]]: le email del 2012-2014 con Epstein pubblicate nel 2026 e la replica di Musk.
+- [[comunita-ebraiche|Comunità ebraiche]]: gli stereotipi antisemiti su cui si innesta la teoria del complotto del
   "Mossad" e come distinguerli dalla critica documentata.
-- [[israele-e-multinazionali]]: un altro caso di studio sul metodo per separare accuse documentate e teorie
+- [[israele-e-multinazionali|Israele e le multinazionali]]: un altro caso di studio sul metodo per separare accuse documentate e teorie
   del complotto.
 - [[emme-team-e-bugalalla|Emme Team e Bugalalla]]: lo stesso metodo (scala delle evidenze, accuse
   attribuite, repliche) applicato a una vicenda italiana di true crime e diffamazione.

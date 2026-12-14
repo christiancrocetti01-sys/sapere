@@ -32,7 +32,7 @@ La lezione è autosufficiente. Aiutano alcune nozioni, spiegate comunque quando 
 - **abbonamento** (*subscription*, in gergo *sub*): un pagamento mensile con cui uno spettatore sostiene un canale e ottiene vantaggi (emote, distintivi, niente pubblicità);
 - **ore guardate** (*hours watched*): la somma del tempo passato da tutti gli spettatori davanti alle dirette in un periodo; è la misura più usata per confrontare le piattaforme. Gli **spettatori medi** (*average viewers*) sono le ore guardate divise per le ore del periodo; il **picco** (*peak viewers*) è il massimo di spettatori contemporanei.
 
-Per il contesto di Twitch, che appartiene ad Amazon, si può vedere la lezione [[amazon]]; per il funzionamento dei generatori di numeri casuali su cui si basano le slot online, [[prng]].
+Per il contesto di Twitch, che appartiene ad Amazon, si può vedere la lezione [[amazon|Amazon]]; per il funzionamento dei generatori di numeri casuali su cui si basano le slot online, [[prng|PRNG]].
 
 ---
 
@@ -256,7 +256,7 @@ Il 27 febbraio 2026 **Bloomberg Businessweek** ha pubblicato un'inchiesta sulle 
 **Stake ha respinto le conclusioni** come "categoricamente errate": ha sostenuto che il concetto di "grande vincita" è un parametro arbitrario, che confrontare giochi con matematiche diverse non ha senso, e che gli influencer non ricevono probabilità di vincita migliori degli altri giocatori. Stake non ha però fornito dati propri sui pagamenti. Si tratta quindi di un'analisi statistica giornalistica contestata dall'azienda, non di un accertamento giudiziario.
 
 > [!tip] Perché la statistica qui è delicata
-> Le slot sono progettate con una **volatilità** molto diversa da gioco a gioco: alcune pagano poco e spesso, altre raramente ma moltissimo. Un tasso di grandi vincite più alto su certi giochi può dipendere dalla loro struttura, ed è l'argomento di Stake. Bloomberg ha provato a controllarlo confrontando lo stesso streamer su giochi diversi e streamer diversi sugli stessi giochi. Senza i dati interni del casinò, la questione non si può chiudere in modo definitivo. Sul funzionamento dei generatori casuali delle slot si veda [[prng]].
+> Le slot sono progettate con una **volatilità** molto diversa da gioco a gioco: alcune pagano poco e spesso, altre raramente ma moltissimo. Un tasso di grandi vincite più alto su certi giochi può dipendere dalla loro struttura, ed è l'argomento di Stake. Bloomberg ha provato a controllarlo confrontando lo stesso streamer su giochi diversi e streamer diversi sugli stessi giochi. Senza i dati interni del casinò, la questione non si può chiudere in modo definitivo. Sul funzionamento dei generatori casuali delle slot si veda [[prng|PRNG]].
 
 ### 5.4 Stake negli Stati Uniti e le cause
 
@@ -381,10 +381,10 @@ In Italia Kick è rimasta a lungo marginale rispetto a Twitch, che ha una commun
 
 ## Lezioni correlate
 
-- [[amazon]]: proprietaria di Twitch, la principale rivale di Kick.
-- [[prng]]: i generatori di numeri pseudocasuali su cui si basano le slot online e i giochi da casinò.
-- [[elon-musk]]: un altro caso di piattaforma (X) al centro del dibattito su moderazione e libertà di espressione.
-- [[storia-degli-llm]]: l'inchiesta di Bloomberg del 2026 ha usato anche un modello linguistico per analizzare le ore di dirette.
+- [[amazon|Amazon]]: proprietaria di Twitch, la principale rivale di Kick.
+- [[prng|PRNG]]: i generatori di numeri pseudocasuali su cui si basano le slot online e i giochi da casinò.
+- [[elon-musk|Elon Musk]]: un altro caso di piattaforma (X) al centro del dibattito su moderazione e libertà di espressione.
+- [[storia-degli-llm|Storia degli LLM]]: l'inchiesta di Bloomberg del 2026 ha usato anche un modello linguistico per analizzare le ore di dirette.
 
 ## Per approfondire
 

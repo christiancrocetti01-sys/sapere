@@ -499,7 +499,7 @@ Fino al 2003 la caffeina era nella lista delle sostanze **proibite** del CIO e d
 
 ### 10.6 Caffeina e creatina
 
-Sulla possibile interazione con la [[creatina]], vedi il capitolo 14.
+Sulla possibile interazione con la [[creatina|Creatina]], vedi il capitolo 14.
 
 ---
 
@@ -666,7 +666,7 @@ L'indicazione prudente resta: la caffeina **non fa passare la sbornia** e non re
 
 ### 14.3 Con la creatina
 
-Caffeina e [[creatina]] sono i due integratori sportivi con le prove di efficacia più solide, ed è naturale chiedersi se si possano combinare. Il dubbio nasce da uno studio del 1996 (Vandenberghe e colleghi, *Journal of Applied Physiology*). Su nove uomini sani, l'assunzione quotidiana di caffeina (5 mg/kg) durante la fase di carico della creatina **annullava** il miglioramento della forza dinamica prodotto dalla creatina, pur senza impedire l'aumento della fosfocreatina nel muscolo. Si ipotizzò un effetto opposto delle due sostanze sulla gestione del calcio e sui tempi di rilasciamento muscolare.
+Caffeina e [[creatina|Creatina]] sono i due integratori sportivi con le prove di efficacia più solide, ed è naturale chiedersi se si possano combinare. Il dubbio nasce da uno studio del 1996 (Vandenberghe e colleghi, *Journal of Applied Physiology*). Su nove uomini sani, l'assunzione quotidiana di caffeina (5 mg/kg) durante la fase di carico della creatina **annullava** il miglioramento della forza dinamica prodotto dalla creatina, pur senza impedire l'aumento della fosfocreatina nel muscolo. Si ipotizzò un effetto opposto delle due sostanze sulla gestione del calcio e sui tempi di rilasciamento muscolare.
 
 Gli studi successivi hanno dato risultati **contrastanti**. Diversi non hanno trovato alcun effetto di blocco, e alcuni un effetto additivo; l'eventuale interferenza emerge soprattutto con protocolli di carico e dosi elevate di caffeina. Non sono note interazioni farmacocinetiche. Un'ipotesi alternativa è che a pesare siano i disturbi gastrointestinali quando le due sostanze si prendono insieme. La posizione ISSN (2021) conclude che:
 
@@ -753,9 +753,9 @@ Lo stato delle conoscenze si riassume così: l'interazione negativa è **plausib
 
 ## Lezioni correlate
 
-- [[creatina]]: l'altro integratore sportivo con prove solide di efficacia. La possibile interazione tra caffeina e creatina durante la fase di carico è discussa nel §14.3.
-- [[red-bull]]: la bevanda energetica più venduta, con 80 mg di caffeina per lattina da 250 ml; storia, marketing e regole sulla vendita ai minori.
-- [[calisthenics-endurance]]: la resistenza muscolare a corpo libero, su cui la caffeina ha un piccolo effetto ergogenico.
+- [[creatina|Creatina]]: l'altro integratore sportivo con prove solide di efficacia. La possibile interazione tra caffeina e creatina durante la fase di carico è discussa nel §14.3.
+- [[red-bull|Red Bull]]: la bevanda energetica più venduta, con 80 mg di caffeina per lattina da 250 ml; storia, marketing e regole sulla vendita ai minori.
+- [[calisthenics-endurance|Calisthenics endurance]]: la resistenza muscolare a corpo libero, su cui la caffeina ha un piccolo effetto ergogenico.
 
 ## Per approfondire
 

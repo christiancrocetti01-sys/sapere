@@ -25,7 +25,7 @@ La resistenza a corpo libero non è solo una curiosità da parco attrezzato. È 
 
 Non servono conoscenze specifiche. Aiutano alcune nozioni di base, che la lezione comunque richiama:
 
-- **ATP e fosfocreatina**: la "moneta" energetica del muscolo e la sua riserva rapida; sono spiegate a fondo nella lezione [[creatina]].
+- **ATP e fosfocreatina**: la "moneta" energetica del muscolo e la sua riserva rapida; sono spiegate a fondo nella lezione [[creatina|Creatina]].
 - **Ripetizione massima (1RM)**: il carico più alto che si riesce a sollevare una sola volta in un esercizio; i carichi di allenamento si esprimono spesso come percentuale di 1RM (per esempio "60% 1RM").
 - **Serie e ripetizioni**: una *ripetizione* è un'esecuzione completa del movimento; una *serie* è un gruppo di ripetizioni consecutive senza pausa.
 
@@ -156,7 +156,7 @@ timeline
 
 Ogni contrazione consuma **ATP** (adenosina trifosfato). Il muscolo ne contiene pochissimo e deve rigenerarlo di continuo attraverso tre vie che lavorano **sempre insieme**, con pesi diversi a seconda della durata e dell'intensità dello sforzo:
 
-1. il sistema della **fosfocreatina** (*phosphocreatine*), immediato ma con riserve che bastano per pochi secondi di sforzo massimale (vedi [[creatina]]);
+1. il sistema della **fosfocreatina** (*phosphocreatine*), immediato ma con riserve che bastano per pochi secondi di sforzo massimale (vedi [[creatina|Creatina]]);
 2. la **glicolisi** (*glycolysis*), che scinde il glucosio e il glicogeno senza bisogno di ossigeno, veloce ma con produzione di ioni idrogeno e altri metaboliti;
 3. il **metabolismo ossidativo** (*oxidative metabolism*) nei mitocondri, lento ad avviarsi ma praticamente illimitato, che richiede ossigeno portato dal sangue.
 
@@ -402,7 +402,7 @@ Gli studi epidemiologici sul calisthenics di tipo street workout sono ancora poc
 - in un'indagine su 93 praticanti di street workout (2021), il **62%** riferiva un infortunio nei 12 mesi precedenti; la diagnosi più frequente era la **tendinopatia**, le sedi più colpite **spalla** e schiena (parte alta e media), e la causa percepita più comune il **sovrallenamento**; un infortunio precedente e un'attività fisica molto intensa aumentavano il rischio;
 - in un'indagine su 181 atleti olandesi (2025), il **59%** si era infortunato nell'ultimo anno, soprattutto a **spalle** (32%), **polsi** (15%), **gomiti** (10%) e schiena (10%); erano più a rischio, tra gli altri, coloro che facevano più sedute nello stesso giorno.
 
-Il volume molto alto di trazioni, tipico della preparazione alla resistenza, sollecita ripetutamente i tendini dei muscoli dell'avambraccio, e il dolore all'epicondilo mediale o laterale del gomito è comune tra chi si allena alla sbarra: le tendinopatie del gomito e la loro riabilitazione sono trattate nella lezione [[epicondilite-epitrocleite]]. Il principio generale, valido per tutte le tendinopatie, è la **gestione del carico**: aumenti graduali di volume, alternanza di prese, giorni di recupero.
+Il volume molto alto di trazioni, tipico della preparazione alla resistenza, sollecita ripetutamente i tendini dei muscoli dell'avambraccio, e il dolore all'epicondilo mediale o laterale del gomito è comune tra chi si allena alla sbarra: le tendinopatie del gomito e la loro riabilitazione sono trattate nella lezione [[epicondilite-epitrocleite|Epicondilite ed epitrocleite]]. Il principio generale, valido per tutte le tendinopatie, è la **gestione del carico**: aumenti graduali di volume, alternanza di prese, giorni di recupero.
 
 ### 8.2 Rabdomiolisi da sforzo
 
@@ -419,8 +419,8 @@ Il messaggio pratico è semplice: le "sfide" a volume altissimo (centinaia di ri
 
 La resistenza muscolare si costruisce sommando molte sedute, quindi il recupero tra una seduta e l'altra conta quanto la seduta. Per gli integratori, due sostanze hanno prove pertinenti:
 
-- la **caffeina** migliora la resistenza muscolare in modo piccolo ma misurabile: una meta-analisi sulle donne (2021) ha trovato un effetto significativo sulla resistenza muscolare, soprattutto nella parte superiore del corpo, e uno studio controllato del 2024 (3 mg per kg di peso) ha osservato più ripetizioni alla panca al 75% di 1RM rispetto al placebo. Dosi, effetti e limiti sono trattati nella lezione [[caffeina]];
-- la **creatina** aumenta le riserve di fosfocreatina e favorisce il lavoro ripetuto ad alta intensità, quindi soprattutto lo sviluppo della forza e le serie ripetute: vedi [[creatina]]. Aumentando leggermente il peso corporeo (acqua), in teoria può pesare un poco negli esercizi in cui si solleva il proprio corpo; l'effetto netto va valutato caso per caso.
+- la **caffeina** migliora la resistenza muscolare in modo piccolo ma misurabile: una meta-analisi sulle donne (2021) ha trovato un effetto significativo sulla resistenza muscolare, soprattutto nella parte superiore del corpo, e uno studio controllato del 2024 (3 mg per kg di peso) ha osservato più ripetizioni alla panca al 75% di 1RM rispetto al placebo. Dosi, effetti e limiti sono trattati nella lezione [[caffeina|Caffeina]];
+- la **creatina** aumenta le riserve di fosfocreatina e favorisce il lavoro ripetuto ad alta intensità, quindi soprattutto lo sviluppo della forza e le serie ripetute: vedi [[creatina|Creatina]]. Aumentando leggermente il peso corporeo (acqua), in teoria può pesare un poco negli esercizi in cui si solleva il proprio corpo; l'effetto netto va valutato caso per caso.
 
 ## Fraintendimenti comuni
 
@@ -486,9 +486,9 @@ La resistenza muscolare si costruisce sommando molte sedute, quindi il recupero 
 
 ## Lezioni correlate
 
-- [[creatina]]: il sistema della fosfocreatina, prima fonte di energia di ogni serie, e l'integratore che lo potenzia.
-- [[caffeina]]: l'integratore con le prove più solide di un piccolo effetto sulla resistenza muscolare.
-- [[epicondilite-epitrocleite]]: le tendinopatie del gomito, frequenti con alti volumi di trazioni, e la loro riabilitazione.
+- [[creatina|Creatina]]: il sistema della fosfocreatina, prima fonte di energia di ogni serie, e l'integratore che lo potenzia.
+- [[caffeina|Caffeina]]: l'integratore con le prove più solide di un piccolo effetto sulla resistenza muscolare.
+- [[epicondilite-epitrocleite|Epicondilite ed epitrocleite]]: le tendinopatie del gomito, frequenti con alti volumi di trazioni, e la loro riabilitazione.
 
 ## Per approfondire
 

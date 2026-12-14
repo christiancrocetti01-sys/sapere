@@ -530,12 +530,12 @@ Il rischio comune a molte rappresentazioni è far coincidere l'hikikomori con il
 
 Non ci sono ancora lezioni direttamente collegate nel database. Possibili lezioni future (promemoria):
 
-- [[depressione]]: il disturbo più spesso associato al ritiro.
-- [[ansia-sociale]]: il "parente" più vicino dell'hikikomori, e la differenza tra i due.
-- [[autismo]]: lo spettro autistico e il ritiro come forma di protezione.
-- [[dipendenza-da-internet]]: il disturbo da gioco su internet e il rapporto bidirezionale con il ritiro.
-- [[solitudine]]: solitudine e isolamento sociale come problema di salute pubblica.
-- [[giappone-contemporaneo]]: società, scuola e lavoro nel Giappone dopo la bolla.
+- [[depressione|Depressione]]: il disturbo più spesso associato al ritiro.
+- [[ansia-sociale|Ansia sociale]]: il "parente" più vicino dell'hikikomori, e la differenza tra i due.
+- [[autismo|Autismo]]: lo spettro autistico e il ritiro come forma di protezione.
+- [[dipendenza-da-internet|Dipendenza da internet]]: il disturbo da gioco su internet e il rapporto bidirezionale con il ritiro.
+- [[solitudine|Solitudine]]: solitudine e isolamento sociale come problema di salute pubblica.
+- [[giappone-contemporaneo|Giappone contemporaneo]]: società, scuola e lavoro nel Giappone dopo la bolla.
 
 ## Per approfondire
 

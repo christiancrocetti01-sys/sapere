@@ -493,10 +493,10 @@ timeline
 
 ## Lezioni correlate
 
-- [[kawaii]]: l'estetica giapponese della carineria (lezione non ancora scritta).
-- [[gatti-di-internet]]: lolcat, Grumpy Cat, Lil Bub e la storia dei gatti online (lezione non ancora
+- [[kawaii|Kawaii]]: l'estetica giapponese della carineria (lezione non ancora scritta).
+- [[gatti-di-internet|Gatti di internet]]: lolcat, Grumpy Cat, Lil Bub e la storia dei gatti online (lezione non ancora
   scritta).
-- [[hello-kitty]]: l'altro grande personaggio "carino" costruito sul licensing (lezione non ancora
+- [[hello-kitty|Hello Kitty]]: l'altro grande personaggio "carino" costruito sul licensing (lezione non ancora
   scritta).
 - [[storia-degli-llm|Storia degli LLM]]: per un'altra storia di tecnologie di comunicazione su internet.
 

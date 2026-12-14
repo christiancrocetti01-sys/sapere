@@ -46,7 +46,7 @@ Non servono conoscenze specialistiche. È utile sapere che cos'è un **marketpla
 marketplace*), cioè una piattaforma su cui venditori terzi offrono prodotti ai consumatori, e avere
 un'idea di cosa siano dazi e IVA all'importazione. Il quadro normativo generale sull'e-commerce
 extra-UE (IVA e regime IOSS, soglia doganale di 150 euro, riforma doganale europea, *Digital Services Act*,
-regolamento sulla sicurezza generale dei prodotti) è spiegato in dettaglio nella lezione [[aliexpress]].
+regolamento sulla sicurezza generale dei prodotti) è spiegato in dettaglio nella lezione [[aliexpress|AliExpress]].
 Qui lo si richiama solo per quanto serve a capire Temu.
 
 ## 1. Che cos'è Temu e chi lo possiede
@@ -412,7 +412,7 @@ Alcune differenze meritano un commento.
 - **Con AliExpress** Temu condivide il catalogo e l'origine cinese delle merci. La differenza principale
   sta nel controllo: su AliExpress i venditori sono imprese autonome che fissano i prezzi e spediscono,
   mentre su Temu, nel modello originario, la piattaforma decide quasi tutto. Per approfondire
-  AliExpress e il quadro normativo comune si veda [[aliexpress]].
+  AliExpress e il quadro normativo comune si veda [[aliexpress|AliExpress]].
 - **Con Shein** la confusione è frequente, ma i modelli sono diversi. Shein è nato come marchio di moda
   che progetta capi propri e li fa produrre in piccoli lotti di prova, riordinando quelli che vendono
   (*test and reorder*), con una rete di fornitori relativamente ristretta e molto integrata. Temu è un
@@ -545,7 +545,7 @@ Il *Digital Services Act* (DSA) impone alle piattaforme designate come VLOP obbl
 valutare ogni anno i "rischi sistemici" del servizio (per esempio la diffusione di prodotti illegali),
 adottare misure per attenuarli, rendere trasparenti i sistemi di raccomandazione, garantire l'accesso ai
 dati ai ricercatori. Le sanzioni possono arrivare al 6% del fatturato mondiale annuo. Il funzionamento
-generale del DSA è spiegato in [[aliexpress]]; qui interessa la sequenza dei passaggi su Temu.
+generale del DSA è spiegato in [[aliexpress|AliExpress]]; qui interessa la sequenza dei passaggi su Temu.
 
 1. **31 maggio 2024**: designazione come VLOP.
 2. **31 ottobre 2024**: la Commissione apre un **procedimento formale** su quattro filoni:
@@ -559,7 +559,7 @@ generale del DSA è spiegato in [[aliexpress]]; qui interessa la sequenza dei pa
    come giocattoli per bambini e piccola elettronica.
 4. **28 maggio 2026**: **decisione di non conformità e multa di 200 milioni di euro**, la più alta
    inflitta fino ad allora in base al DSA (la precedente era quella di 120 milioni a X nel dicembre 2025;
-   nel luglio 2026 sarà superata dai 550 milioni inflitti ad AliExpress, vedi [[aliexpress]]).
+   nel luglio 2026 sarà superata dai 550 milioni inflitti ad AliExpress, vedi [[aliexpress|AliExpress]]).
    La Commissione ha concluso che la valutazione dei rischi presentata da Temu per il 2024 era generica,
    basata su informazioni sul settore e non su dati del proprio servizio. Sottovalutava gravemente la
    probabilità che i consumatori UE incontrassero prodotti illegali e non esaminava come il design del
@@ -636,7 +636,7 @@ cambiato, più vicino a quello di un marketplace con magazzini locali.
 In Europa la svolta è arrivata un anno dopo. Dal **1° luglio 2026** l'UE applica, in attesa della riforma
 complessiva dell'Unione doganale, un dazio fisso temporaneo di **3 euro** per ciascuna categoria di
 articoli contenuta nei pacchi di valore inferiore a 150 euro spediti da paesi extra-UE, fino al luglio
-2028. I dettagli di questa misura e degli altri oneri sui piccoli pacchi sono trattati in [[aliexpress]].
+2028. I dettagli di questa misura e degli altri oneri sui piccoli pacchi sono trattati in [[aliexpress|AliExpress]].
 
 Su un ordine medio di pochi euro, 3 euro sono un aumento proporzionalmente enorme. Le prime stime sono
 eloquenti: secondo la mappa dei marketplace 2026 di Yocabe, basata sul traffico web, le visite a Temu
@@ -786,11 +786,11 @@ descritta nel capitolo 9.
 
 - [[amazon|Amazon]]: il marketplace dominante in Occidente, che ha risposto a Temu con Amazon Haul.
 - [[ebay|eBay]]: il marketplace delle aste e dell'usato, modello opposto a quello del nuovo a basso prezzo.
-- [[aliexpress]]: il marketplace concorrente del gruppo Alibaba; contiene il quadro normativo generale
+- [[aliexpress|AliExpress]]: il marketplace concorrente del gruppo Alibaba; contiene il quadro normativo generale
   sull'e-commerce extra-UE (IVA e IOSS, soglia di 150 euro, riforma doganale, DSA, GPSR) qui solo
   richiamato.
-- [[vinted]]: il marketplace europeo dell'usato tra privati, un modello opposto a quello del nuovo a basso prezzo.
-- [[vivo]]: un'altra impresa cinese che si espande all'estero, nella produzione di smartphone.
+- [[vinted|Vinted]]: il marketplace europeo dell'usato tra privati, un modello opposto a quello del nuovo a basso prezzo.
+- [[vivo|Vivo]]: un'altra impresa cinese che si espande all'estero, nella produzione di smartphone.
 
 ## Per approfondire
 

@@ -149,6 +149,9 @@ Correggi tutto ciò che trovi.
    creala se manca, in ordine alfabetico), nel formato `- [[slug|Titolo breve]]: descrizione in una riga`.
 3. Se esistono lezioni correlate, aggiungi in esse un wikilink verso la nuova lezione nella
    sezione "Lezioni correlate" (così il grafo resta connesso).
+   Ogni wikilink, nella nuova lezione e in quelle correlate, ha **sempre il testo**:
+   `[[slug|Titolo]]`, mai `[[slug]]` nudo (sul sito mostrerebbe lo slug grezzo). Dentro le tabelle
+   Markdown la barra va scritta `\|`, es. `[[temu\|Temu]]`.
 4. Aggiorna la sezione "Stato dei lavori" di `CLAUDE.md` se pertinente.
 5. Commit git aggiungendo **solo i file che hai creato o modificato** (mai `git add -A`, che
    salverebbe anche file estranei presenti nella cartella), es.

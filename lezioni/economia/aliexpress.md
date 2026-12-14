@@ -834,18 +834,18 @@ locali e marchi, ed è quindi meno dipendente dal singolo pacco spedito dalla Ci
 
 ## Lezioni correlate
 
-- [[amazon]]: il gigante dell'e-commerce occidentale, concorrente sui prodotti economici con Amazon Haul.
-- [[ebay]]: il marketplace storico tra privati e venditori professionali.
-- [[temu]]: il concorrente diretto, con un modello interamente gestito dalla piattaforma.
-- [[vinted]]: un marketplace europeo di tutt'altro tipo, dedicato all'usato tra privati.
-- [[vivo]]: un produttore cinese di smartphone e la sua espansione internazionale.
+- [[amazon|Amazon]]: il gigante dell'e-commerce occidentale, concorrente sui prodotti economici con Amazon Haul.
+- [[ebay|eBay]]: il marketplace storico tra privati e venditori professionali.
+- [[temu|Temu]]: il concorrente diretto, con un modello interamente gestito dalla piattaforma.
+- [[vinted|Vinted]]: un marketplace europeo di tutt'altro tipo, dedicato all'usato tra privati.
+- [[vivo|Vivo]]: un produttore cinese di smartphone e la sua espansione internazionale.
 
 Possibili lezioni future con cui collegare questa:
 
-- [[digital-services-act]]: la legge europea sulle piattaforme, qui vista solo nel caso AliExpress.
-- [[unione-doganale-europea]]: dazi, codice doganale e riforma del 2026 in generale.
-- [[piattaforme-a-due-versanti]]: la teoria economica dei mercati a due versanti e degli effetti di rete.
-- [[iva]]: funzionamento dell'IVA e regole per l'e-commerce.
+- [[digital-services-act|Digital Services Act]]: la legge europea sulle piattaforme, qui vista solo nel caso AliExpress.
+- [[unione-doganale-europea|Unione doganale europea]]: dazi, codice doganale e riforma del 2026 in generale.
+- [[piattaforme-a-due-versanti|Piattaforme a due versanti]]: la teoria economica dei mercati a due versanti e degli effetti di rete.
+- [[iva|IVA]]: funzionamento dell'IVA e regole per l'e-commerce.
 
 ## Per approfondire
 

@@ -42,8 +42,8 @@ l'informazione che vi cade dentro.
 Bastano la meccanica di base (velocità, energia, gravità newtoniana) e qualche nozione di relatività
 ristretta (la velocità della luce è la stessa per tutti e nulla la supera; il tempo scorre in modo
 diverso per osservatori in moto relativo). Le idee di relatività generale necessarie sono spiegate nel
-capitolo 3. Per il concetto di **entropia**, usato nel capitolo 11, è utile la lezione [[tenet]], che
-discute il secondo principio della termodinamica e la freccia del tempo. La lezione [[interstellar]]
+capitolo 3. Per il concetto di **entropia**, usato nel capitolo 11, è utile la lezione [[tenet|Tenet]], che
+discute il secondo principio della termodinamica e la freccia del tempo. La lezione [[interstellar|Interstellar]]
 racconta come un buco nero rotante (Gargantua) sia stato rappresentato in un film con criteri scientifici.
 
 ## 1. L'intuizione: una gravità da cui non si scappa
@@ -383,7 +383,7 @@ affievolirsi fino a sparire, senza mai vederla "attraversare" l'orizzonte.
 > circa 61.000. Con la formula di Schwarzschild servirebbe stare fermi pericolosamente vicini
 > all'orizzonte, e un'orbita stabile lì non esiste. Il film giustifica il numero con la rotazione
 > quasi massima di Gargantua, che permette orbite stabili molto più vicine all'orizzonte (paragrafo 6.4).
-> La discussione dettagliata è nella lezione [[interstellar]].
+> La discussione dettagliata è nella lezione [[interstellar|Interstellar]].
 
 ### 4.4 Le orbite: la sfera fotonica e l'ultima orbita stabile
 
@@ -955,7 +955,7 @@ di 1,3 millimetri, alla quale il gas attorno al buco nero è abbastanza traspare
 > sembra passare sopra e sotto il buco nero (è il retro del disco, deviato dalla gravità). Le immagini
 > dell'EHT sono molto meno spettacolari per due motivi: la risoluzione è appena sufficiente a distinguere
 > l'anello, e il gas attorno a M87\* e Sgr A\* non è un disco sottile ma un flusso caldo e rarefatto. Il
-> confronto è discusso nella lezione [[interstellar]].
+> confronto è discusso nella lezione [[interstellar|Interstellar]].
 
 ## 11. La termodinamica dei buchi neri e la radiazione di Hawking
 
@@ -978,7 +978,7 @@ dall'universo, e il secondo principio sarebbe violato. Per salvarlo, il buco ner
 un'entropia, che cresce quando inghiotte qualcosa: l'area dell'orizzonte era la candidata naturale.
 Bekenstein propose una **seconda legge generalizzata** (*generalized second law*): la somma dell'entropia
 ordinaria e dell'entropia dei buchi neri non diminuisce mai. (Per il significato di entropia e del secondo
-principio si veda la lezione [[tenet]].)
+principio si veda la lezione [[tenet|Tenet]].)
 
 Nel 1973 Bardeen, Carter e Hawking formularono le **quattro leggi della meccanica dei buchi neri**, che
 ricalcano quelle della termodinamica con la **gravità superficiale** $\kappa$ (l'accelerazione,
@@ -1320,14 +1320,14 @@ la luce in un quadro newtoniano: un'idea notevole e con lo stesso raggio critico
 
 ## Lezioni correlate
 
-- [[interstellar]]: Gargantua, il buco nero rotante del film, la dilatazione del tempo sul pianeta di
+- [[interstellar|Interstellar]]: Gargantua, il buco nero rotante del film, la dilatazione del tempo sul pianeta di
   Miller, il renderer DNGR e il confronto con le immagini dell'EHT.
-- [[tenet]]: l'entropia e il secondo principio della termodinamica, alla base della termodinamica dei buchi
+- [[tenet|Tenet]]: l'entropia e il secondo principio della termodinamica, alla base della termodinamica dei buchi
   neri (capitolo 11).
-- [[relativita-generale]]: lezione non ancora scritta, che svilupperebbe in dettaglio i fondamenti del
+- [[relativita-generale|Relatività generale]]: lezione non ancora scritta, che svilupperebbe in dettaglio i fondamenti del
   capitolo 3.
-- [[onde-gravitazionali]]: lezione non ancora scritta, sulla fisica e la tecnologia dei rivelatori.
-- [[stelle-di-neutroni]]: lezione non ancora scritta, sull'altro possibile resto del collasso stellare.
+- [[onde-gravitazionali|Onde gravitazionali]]: lezione non ancora scritta, sulla fisica e la tecnologia dei rivelatori.
+- [[stelle-di-neutroni|Stelle di neutroni]]: lezione non ancora scritta, sull'altro possibile resto del collasso stellare.
 
 ## Per approfondire
 

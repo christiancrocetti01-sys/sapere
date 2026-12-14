@@ -25,7 +25,7 @@ Il problema o la domanda da cui nasce l'argomento, il contesto, a cosa serve cap
 
 ## Prerequisiti
 
-Cosa bisogna già sapere, con wikilink alle lezioni esistenti (es. [[<slug>]]) o una breve
+Cosa bisogna già sapere, con wikilink alle lezioni esistenti (es. [[<slug>|Titolo]]) o una breve
 spiegazione se la lezione non esiste ancora.
 
 ## 1. <Primo capitolo>
@@ -62,7 +62,7 @@ I punti chiave della lezione, in ordine, in forma compatta.
 
 ## Lezioni correlate
 
-- [[<slug>]]: perché è collegata.
+- [[<slug>|Titolo]]: perché è collegata.
 
 ## Per approfondire
 

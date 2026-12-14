@@ -1048,16 +1048,16 @@ prodotti di altri marchi.
 
 ## Lezioni correlate
 
-- [[storia-degli-llm]]: da dove vengono i modelli linguistici che oggi si fanno girare in locale sui mini PC
+- [[storia-degli-llm|Storia degli LLM]]: da dove vengono i modelli linguistici che oggi si fanno girare in locale sui mini PC
   (capitolo sui casi d'uso: AI locale).
 
 Lezioni che sarebbe naturale scrivere in seguito:
 
-- [[architettura-dei-calcolatori]]: CPU, gerarchia di memoria, bus; il quadro generale in cui si inserisce il SoC.
-- [[raffreddamento-dei-componenti-elettronici]]: la trasmissione del calore applicata all'elettronica, in profondità.
-- [[homelab-e-virtualizzazione]]: ipervisori, container, Proxmox, cluster domestici.
-- [[modelli-linguistici-in-locale]]: quantizzazione, memoria e banda nell'esecuzione degli LLM su hardware personale.
-- [[raspberry-pi]]: i single-board computer, la loro storia e i loro usi.
+- [[architettura-dei-calcolatori|Architettura dei calcolatori]]: CPU, gerarchia di memoria, bus; il quadro generale in cui si inserisce il SoC.
+- [[raffreddamento-dei-componenti-elettronici|Raffreddamento dei componenti elettronici]]: la trasmissione del calore applicata all'elettronica, in profondità.
+- [[homelab-e-virtualizzazione|Homelab e virtualizzazione]]: ipervisori, container, Proxmox, cluster domestici.
+- [[modelli-linguistici-in-locale|Modelli linguistici in locale]]: quantizzazione, memoria e banda nell'esecuzione degli LLM su hardware personale.
+- [[raspberry-pi|Raspberry Pi]]: i single-board computer, la loro storia e i loro usi.
 
 ## Per approfondire
 

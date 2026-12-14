@@ -947,16 +947,16 @@ proprio per questo merita di essere discussa con precisione invece che con sloga
 
 ## Lezioni correlate
 
-- [[mini-pc]]: l'hardware su cui girano i giochi; utile per capire CPU, memoria e dischi coinvolti
+- [[mini-pc|Mini PC]]: l'hardware su cui girano i giochi; utile per capire CPU, memoria e dischi coinvolti
   nell'installazione dei repack.
-- [[storia-degli-llm]]: la teoria dell'informazione di Shannon, qui usata per la compressione, è anche
+- [[storia-degli-llm|Storia degli LLM]]: la teoria dell'informazione di Shannon, qui usata per la compressione, è anche
   alla base dei modelli linguistici.
-- [[prng]]: i generatori di numeri pseudocasuali; anche lì l'entropia misura l'imprevedibilità di una sorgente.
-- [[compressione-dei-dati]]: lezione non ancora scritta sulla teoria e gli algoritmi della compressione
+- [[prng|PRNG]]: i generatori di numeri pseudocasuali; anche lì l'entropia misura l'imprevedibilità di una sorgente.
+- [[compressione-dei-dati|Compressione dei dati]]: lezione non ancora scritta sulla teoria e gli algoritmi della compressione
   (Huffman, LZ77, codifica aritmetica).
-- [[diritto-d-autore]]: lezione non ancora scritta sul diritto d'autore in Italia e nell'UE.
-- [[drm]]: lezione non ancora scritta sulla storia e la tecnica delle misure anti-copia.
-- [[bittorrent]]: lezione non ancora scritta sul funzionamento del protocollo peer-to-peer.
+- [[diritto-d-autore|Diritto d'autore]]: lezione non ancora scritta sul diritto d'autore in Italia e nell'UE.
+- [[drm|DRM]]: lezione non ancora scritta sulla storia e la tecnica delle misure anti-copia.
+- [[bittorrent|BitTorrent]]: lezione non ancora scritta sul funzionamento del protocollo peer-to-peer.
 
 ## Per approfondire
 

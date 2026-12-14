@@ -59,8 +59,10 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   di avvertenza ("non sostituisce il parere di un medico").
 - **Riquadri**: solo i tipi supportati da Quartz (`note`, `tip`, `warning`, `example`, ...);
   `[!definition]` non esiste.
-- **Collegamenti tra lezioni**: wikilink stile Obsidian/Quartz, es. `[[entropia]]` o
-  `[[entropia|testo del link]]`. I link a lezioni non ancora scritte sono ammessi (promemoria).
+- **Collegamenti tra lezioni**: wikilink stile Obsidian/Quartz **sempre con il testo**, es.
+  `[[relativita-generale|Relatività generale]]`: un `[[slug]]` nudo sul sito mostra lo slug grezzo
+  ("relativita-generale"). Dentro le tabelle la barra va scritta `\|`. I link a lezioni non ancora
+  scritte sono ammessi (promemoria): appaiono sbiaditi e non cliccabili.
 - **Formule** in LaTeX (`$...$`, `$$...$$`), **diagrammi** in Mermaid, **riquadri** con la sintassi
   callout di Obsidian/Quartz (`> [!note]`, `> [!warning]`, `> [!example]`, ecc.).
 - Ogni nuova lezione va aggiunta a `index.md` nel formato `- [[slug|Titolo breve]]: descrizione`

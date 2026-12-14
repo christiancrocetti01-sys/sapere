@@ -50,7 +50,7 @@ la storia si ricompone come un meccanismo a orologeria. Studiarlo serve a più c
 Nessuno in senso stretto: tutti i concetti sono spiegati nel testo. Aiuta sapere che cos'è
 l'**entropia** (*entropy*), cioè, in prima approssimazione, una misura del "disordine" di un sistema,
 e che la **seconda legge della termodinamica** dice che in un sistema isolato l'entropia non diminuisce.
-Se ne parla per esteso nel capitolo 9 e nella lezione [[entropia]]. Conoscere a grandi linee il cinema
+Se ne parla per esteso nel capitolo 9 e nella lezione [[entropia|Entropia]]. Conoscere a grandi linee il cinema
 di Nolan, in particolare *Memento* e [[interstellar|Interstellar]], aiuta a riconoscere temi ricorrenti.
 
 ## 1. Christopher Nolan e l'ossessione per il tempo
@@ -990,14 +990,14 @@ ottenuto. Per questo la domanda "*Tenet* è stato un flop?" non ha una risposta 
 
 ## Lezioni correlate
 
-- [[entropia]]: il concetto fisico alla base dell'inversione, la seconda legge e la freccia del tempo
+- [[entropia|Entropia]]: il concetto fisico alla base dell'inversione, la seconda legge e la freccia del tempo
   (lezione da scrivere).
 - [[buco-nero|Buco nero]]: entropia dei buchi neri, secondo principio generalizzato e paradosso dell'informazione.
 - [[interstellar|Interstellar]]: l'altro film "scientifico" di Nolan, con la consulenza di Kip Thorne e la
   dilatazione temporale della relatività.
 - [[shutter-island|Shutter Island]]: un altro film costruito su un colpo di scena da rileggere alla seconda
   visione.
-- [[oppenheimer]]: il film successivo di Nolan, che sviluppa il tema della scienza come arma evocato in
+- [[oppenheimer|Oppenheimer]]: il film successivo di Nolan, che sviluppa il tema della scienza come arma evocato in
   *Tenet* (lezione da scrivere).
 
 ## Per approfondire

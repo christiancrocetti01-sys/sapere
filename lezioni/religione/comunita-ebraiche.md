@@ -25,7 +25,7 @@ prerequisiti: []
 > propri, di cui sono cittadini anche circa due milioni di arabi. Attribuire agli ebrei della diaspora le
 > scelte del governo israeliano è un errore logico e, come si vedrà, uno dei meccanismi tipici
 > dell'antisemitismo. Questa lezione parla degli ebrei e delle loro comunità; lo Stato di Israele e il
-> conflitto con i palestinesi sono trattati altrove ([[israele]], [[conflitto-israelo-palestinese]]).
+> conflitto con i palestinesi sono trattati altrove ([[israele|Israele]], [[conflitto-israelo-palestinese|Conflitto israelo-palestinese]]).
 
 ## Perché è importante
 
@@ -47,7 +47,7 @@ ininterrottamente da oltre duemila anni.
 ## Prerequisiti
 
 Nessuno. È utile, ma non necessario, avere un'idea generale della storia antica del Mediterraneo
-(vedi [[civilta-greca]] per il mondo ellenistico in cui nasce la diaspora) e della storia europea moderna.
+(vedi [[civilta-greca|Civiltà greca]] per il mondo ellenistico in cui nasce la diaspora) e della storia europea moderna.
 
 ## 1. Chi è ebreo
 
@@ -1004,10 +1004,10 @@ storici come Gemma Volli, Willehad Paul Eckert e Iginio Rogger.
 
 ## Lezioni correlate
 
-- [[israele]]: lo Stato di Israele, distinto dagli ebrei della diaspora.
-- [[conflitto-israelo-palestinese]]: il conflitto che oggi condiziona il rapporto tra diaspora, Israele e antisemitismo.
-- [[israele-e-multinazionali]]: le aziende e lo Stato di Israele, con la distinzione tra critiche documentate e teorie del complotto antisemite (capitolo 15).
-- [[civilta-greca]]: il mondo ellenistico in cui si formò la prima grande diaspora (Alessandria) e il termine stesso "diaspora".
+- [[israele|Israele]]: lo Stato di Israele, distinto dagli ebrei della diaspora.
+- [[conflitto-israelo-palestinese|Conflitto israelo-palestinese]]: il conflitto che oggi condiziona il rapporto tra diaspora, Israele e antisemitismo.
+- [[israele-e-multinazionali|Israele e le multinazionali]]: le aziende e lo Stato di Israele, con la distinzione tra critiche documentate e teorie del complotto antisemite (capitolo 15).
+- [[civilta-greca|Civiltà greca]]: il mondo ellenistico in cui si formò la prima grande diaspora (Alessandria) e il termine stesso "diaspora".
 
 ## Per approfondire
 

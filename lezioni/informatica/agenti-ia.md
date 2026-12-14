@@ -41,15 +41,15 @@ usata (e abusata) dell'industria dell'IA. Capire gli agenti serve a:
 - **leggere il dibattito** su lavoro, produttività e sicurezza dell'IA, che dal 2025 ruota in gran parte
   attorno agli agenti.
 
-Questa lezione è il quadro generale. Lo sviluppo storico dei modelli linguistici è in [[storia-degli-llm]];
+Questa lezione è il quadro generale. Lo sviluppo storico dei modelli linguistici è in [[storia-degli-llm|Storia degli LLM]];
 un caso concreto e dettagliato di agente (con permessi, memoria, sotto-agenti, hook e MCP visti da vicino)
-è in [[claude-code]]. Qui si cerca ciò che vale per tutti gli agenti.
+è in [[claude-code|Claude Code]]. Qui si cerca ciò che vale per tutti gli agenti.
 
 ## Prerequisiti
 
 - **Modello linguistico** (*large language model*, LLM): un sistema addestrato a prevedere il token
   successivo di un testo, poi adattato a seguire istruzioni. Basta l'idea intuitiva; i dettagli sono in
-  [[storia-degli-llm]], in particolare i capitoli sul Transformer, sull'allineamento, sui modelli di
+  [[storia-degli-llm|Storia degli LLM]], in particolare i capitoli sul Transformer, sull'allineamento, sui modelli di
   ragionamento e sugli strumenti.
 - **Token** e **finestra di contesto** (*context window*): il testo che il modello "vede" in una chiamata
   è limitato a un certo numero di token; tutto ciò che non sta lì dentro, per il modello, non esiste.
@@ -246,7 +246,7 @@ problema (§4.1).
 
 Due scoperte prepararono il terreno. La prima fu che i modelli linguistici ragionano meglio se scrivono i
 passaggi intermedi: la **catena di pensiero** (*chain of thought*, 2022), raccontata in
-[[storia-degli-llm]]. La seconda fu che un modello può imparare a **chiamare strumenti esterni** quando gli
+[[storia-degli-llm|Storia degli LLM]]. La seconda fu che un modello può imparare a **chiamare strumenti esterni** quando gli
 servono. WebGPT di OpenAI (dicembre 2021) navigava il web con comandi testuali per rispondere a domande;
 **Toolformer** di Meta (febbraio 2023) mostrò che un modello poteva imparare in modo auto-supervisionato,
 con poche dimostrazioni, quando e come chiamare una calcolatrice, un sistema di domande e risposte, due
@@ -329,7 +329,7 @@ Il 2025 fu annunciato da molti come l'anno degli agenti, e in parte lo fu.
   dell'utente.
 - **Febbraio**: OpenAI lanciò **Deep Research**, agente che svolge ricerche di decine di minuti sul web e
   produce rapporti con citazioni; seguirono prodotti analoghi di Google, Anthropic e altri. Anthropic
-  presentò in anteprima **Claude Code** (24 febbraio), si veda [[claude-code]].
+  presentò in anteprima **Claude Code** (24 febbraio), si veda [[claude-code|Claude Code]].
 - **Marzo-aprile**: OpenAI annunciò il supporto a MCP, rendendolo uno standard di fatto; Google presentò il
   protocollo **A2A** per la comunicazione tra agenti (§5.4).
 - **Maggio**: OpenAI presentò l'agente di programmazione **Codex**; Claude Code divenne disponibile a tutti.
@@ -341,7 +341,7 @@ Il 2025 fu annunciato da molti come l'anno degli agenti, e in parte lo fu.
   molto discussa, parlò di "decennio degli agenti" più che di "anno degli agenti" (§11.4).
 - **Novembre**: Anthropic riferì di aver interrotto una campagna di spionaggio informatico attribuita a un
   gruppo sponsorizzato dallo Stato cinese (GTG-1002) che aveva usato Claude Code e strumenti MCP come motore
-  di intrusione in gran parte autonomo (dettagli in [[claude-code]]).
+  di intrusione in gran parte autonomo (dettagli in [[claude-code|Claude Code]]).
 - **Dicembre**: la Linux Foundation fondò l'**Agentic AI Foundation** (9 dicembre) a cui furono donati MCP,
   AGENTS.md e goose (§5.5); OpenAI ammise che l'iniezione di istruzioni nei browser agentici "probabilmente
   non sarà mai risolta del tutto" (§9.3).
@@ -396,7 +396,7 @@ $$a_t = M(c_t), \qquad o_t = E(a_t), \qquad c_{t+1} = c_t \oplus a_t \oplus o_t$
 dove $a_t$ è l'azione (la risposta del modello), $o_t$ l'osservazione (il risultato dello strumento) e
 $\oplus$ l'accodamento al contesto. È esattamente la funzione agente di Russell e Norvig: la sequenza di
 percetti è $c_t$, e il modello sceglie l'azione guardandola tutta. La stessa formalizzazione, applicata a
-Claude Code, è in [[claude-code]].
+Claude Code, è in [[claude-code|Claude Code]].
 
 ```mermaid
 flowchart TD
@@ -581,7 +581,7 @@ sotto-compito (per esempio "cerca nel codice dove viene gestita l'autenticazione
 un **contesto separato e pulito**. Il sotto-agente può leggere decine di file; all'agente principale torna
 solo un riassunto. Il vantaggio è soprattutto di **igiene del contesto**: l'agente principale non si
 "sporca" con migliaia di token irrilevanti. È, per esempio, il modo in cui è stata prodotta questa lezione
-(un sotto-agente per argomento); i dettagli di un'implementazione concreta sono in [[claude-code]].
+(un sotto-agente per argomento); i dettagli di un'implementazione concreta sono in [[claude-code|Claude Code]].
 
 ### 4.4 L'uomo nel ciclo
 
@@ -591,7 +591,7 @@ rispondere a una domanda quando l'agente è incerto. Il problema è calibrare: t
 **fatica da approvazione** (si approva tutto senza leggere), troppo poche lasciano passare errori gravi. Nel
 2026 la soluzione prevalente è graduata: operazioni di sola lettura approvate automaticamente, scritture e
 azioni esterne con conferma o con un classificatore automatico che filtra quelle rischiose (un caso studiato
-in dettaglio è la modalità automatica di Claude Code, in [[claude-code]]).
+in dettaglio è la modalità automatica di Claude Code, in [[claude-code|Claude Code]]).
 
 ---
 
@@ -807,7 +807,7 @@ stesso fornitore:
 
 Il funzionamento interno di un agente di questo tipo (strumenti, permessi, sandbox, file di istruzioni come
 CLAUDE.md e AGENTS.md, skill, sotto-agenti, hook) è descritto in dettaglio, sul caso di Claude Code, in
-[[claude-code]]; lo stesso schema vale con poche differenze per gli strumenti concorrenti. Sempre lì si
+[[claude-code|Claude Code]]; lo stesso schema vale con poche differenze per gli strumenti concorrenti. Sempre lì si
 trovano i dati disponibili sulla produttività reale, che restano meno netti delle promesse.
 
 ### 7.3 Agenti di ricerca
@@ -952,7 +952,7 @@ $1/2$) e $\beta > 0$ la ripidità della curva. A parole: più il compito è lung
 probabile che l'agente ci riesca; l'orizzonte è il punto in cui le probabilità si equivalgono.
 
 All'inizio del 2025 l'orizzonte dei modelli migliori era di circa 50 minuti e raddoppiava all'incirca ogni
-sette mesi dal 2019 (la storia di questa misura è in [[storia-degli-llm]]). L'aggiornamento del METR del 20
+sette mesi dal 2019 (la storia di questa misura è in [[storia-degli-llm|Storia degli LLM]]). L'aggiornamento del METR del 20
 novembre 2026 riporta:
 
 - sull'insieme combinato delle sue suite di compiti, un orizzonte al 50% stimato di circa **40 ore** per GPT-6
@@ -1113,10 +1113,10 @@ alle tracce di esecuzione, non solo come numeri.
 
 Gli agenti amplificano anche le capacità di chi vuole fare danni: automazione di intrusioni informatiche,
 truffe personalizzate su larga scala, ricerca di vulnerabilità. Il caso GTG-1002 (2025), descritto in
-[[claude-code]], è stato presentato come la prima campagna di spionaggio informatico documentata condotta in
+[[claude-code|Claude Code]], è stato presentato come la prima campagna di spionaggio informatico documentata condotta in
 gran parte da un agente. Nel 2026 la preoccupazione per le capacità offensive informatiche ha portato i
 principali laboratori a rilasciare i modelli più capaci prima a difensori selezionati (si veda
-[[storia-degli-llm]]).
+[[storia-degli-llm|Storia degli LLM]]).
 
 ---
 
@@ -1213,9 +1213,9 @@ scelta di casi d'uso sbagliati e da aspettative irrealistiche più che dalla tec
 
 L'effetto degli agenti sul lavoro è il tema più dibattuto e meno misurato. Le prove disponibili a dicembre
 2026 riguardano soprattutto lo sviluppo software: studi controllati con risultati contrastanti sulla
-produttività degli sviluppatori esperti (discussi in [[claude-code]]) e dati che indicano un calo
+produttività degli sviluppatori esperti (discussi in [[claude-code|Claude Code]]) e dati che indicano un calo
 dell'occupazione dei programmatori più giovani negli Stati Uniti, a fronte della crescita di quelli più
-esperti (in [[storia-degli-llm]]). L'ipotesi più discussa è che gli agenti sostituiscano prima i **compiti**
+esperti (in [[storia-degli-llm|Storia degli LLM]]). L'ipotesi più discussa è che gli agenti sostituiscano prima i **compiti**
 delimitati e verificabili tipici delle posizioni junior, mettendo in difficoltà il percorso con cui si
 diventa esperti. Le previsioni sul lungo periodo vanno da una trasformazione graduale simile a quella di
 altre ondate di automazione a scenari di sostituzione rapida: non c'è consenso.
@@ -1240,7 +1240,7 @@ contro la manipolazione non è risolta.
 
 Chi risponde se un agente sbaglia? La risposta prevalente, nelle linee guida delle autorità e nei contratti,
 è che **risponde chi lo impiega**, come per qualunque altro strumento. Il Regolamento europeo sull'IA (*AI
-Act*, descritto in [[storia-degli-llm]]) non ha una categoria specifica per gli agenti: si applicano gli
+Act*, descritto in [[storia-degli-llm|Storia degli LLM]]) non ha una categoria specifica per gli agenti: si applicano gli
 obblighi per i modelli di uso generale e quelli legati all'uso (per esempio, se un agente prende decisioni in
 un ambito ad alto rischio come la selezione del personale). Restano aperte questioni nuove: l'**identità**
 degli agenti (come fa un sito a sapere se sta parlando con un agente e per conto di chi?), i **pagamenti**
@@ -1363,13 +1363,13 @@ riesce circa la metà delle volte, con intervalli di incertezza molto ampi.
 
 ## Lezioni correlate
 
-- [[storia-degli-llm]]: la storia dei modelli linguistici che stanno dentro gli agenti, dal Transformer ai
+- [[storia-degli-llm|Storia degli LLM]]: la storia dei modelli linguistici che stanno dentro gli agenti, dal Transformer ai
   modelli di ragionamento, con i rilasci del 2026, la regolamentazione e i dibattiti generali.
-- [[claude-code]]: un agente di programmazione visto da vicino; ciclo agentico, permessi, sandbox, modalità
+- [[claude-code|Claude Code]]: un agente di programmazione visto da vicino; ciclo agentico, permessi, sandbox, modalità
   automatica, CLAUDE.md, skill, sotto-agenti, hook, MCP, dati sulla produttività.
-- [[mini-pc]]: per chi vuole far girare modelli e agenti in locale.
-- Lezioni non ancora scritte che approfondirebbero questa: [[apprendimento-per-rinforzo]],
-  [[prompt-injection]], [[model-context-protocol]].
+- [[mini-pc|Mini PC]]: per chi vuole far girare modelli e agenti in locale.
+- Lezioni non ancora scritte che approfondirebbero questa: [[apprendimento-per-rinforzo|Apprendimento per rinforzo]],
+  [[prompt-injection|Prompt injection]], [[model-context-protocol|Model Context Protocol]].
 
 ## Per approfondire
 

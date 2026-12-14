@@ -1415,24 +1415,24 @@ rilevante per il diritto d'autore. Le due cose convivono.
 
 ## Lezioni correlate
 
-- [[agenti-ia]]: gli agenti basati su LLM in profondità: architetture, protocolli, benchmark e sicurezza.
-- [[elon-musk]]: cofondatore di OpenAI e poi fondatore di xAI (Grok).
-- [[mini-pc]]: l'hardware personale su cui si fanno girare in locale i modelli a pesi aperti
+- [[agenti-ia|Agenti IA]]: gli agenti basati su LLM in profondità: architetture, protocolli, benchmark e sicurezza.
+- [[elon-musk|Elon Musk]]: cofondatore di OpenAI e poi fondatore di xAI (Grok).
+- [[mini-pc|Mini PC]]: l'hardware personale su cui si fanno girare in locale i modelli a pesi aperti
   (memoria, banda e AI locale).
-- [[claude-code]]: lo strumento di programmazione agentica di Anthropic, un esempio concreto degli
+- [[claude-code|Claude Code]]: lo strumento di programmazione agentica di Anthropic, un esempio concreto degli
   agenti di cui parla il capitolo sui modelli di ragionamento e gli agenti.
-- [[prng]]: i generatori di numeri pseudocasuali con cui si campiona il testo (temperatura, seme).
+- [[prng|PRNG]]: i generatori di numeri pseudocasuali con cui si campiona il testo (temperatura, seme).
 
 Lezioni che sarebbe naturale collegare in futuro:
 
-- [[reti-neurali]] (non ancora scritta): i fondamenti di neuroni artificiali, discesa del gradiente e
+- [[reti-neurali|Reti neurali]] (non ancora scritta): i fondamenti di neuroni artificiali, discesa del gradiente e
   retropropagazione, prerequisito tecnico di questa lezione.
-- [[transformer]] (non ancora scritta): l'architettura spiegata in profondità, con varianti e dettagli
+- [[transformer|Transformer]] (non ancora scritta): l'architettura spiegata in profondità, con varianti e dettagli
   matematici.
-- [[teoria-dell-informazione]] (non ancora scritta): Shannon, entropia, entropia incrociata.
-- [[storia-dell-intelligenza-artificiale]] (non ancora scritta): il quadro più ampio, dai sistemi simbolici
+- [[teoria-dell-informazione|Teoria dell'informazione]] (non ancora scritta): Shannon, entropia, entropia incrociata.
+- [[storia-dell-intelligenza-artificiale|Storia dell'intelligenza artificiale]] (non ancora scritta): il quadro più ampio, dai sistemi simbolici
   agli inverni dell'IA.
-- [[ai-act]] (non ancora scritta): la regolamentazione europea in dettaglio.
+- [[ai-act|AI Act]] (non ancora scritta): la regolamentazione europea in dettaglio.
 
 ---
 

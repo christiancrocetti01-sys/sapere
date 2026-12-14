@@ -20,3 +20,11 @@
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+// Link a lezioni non ancora scritte (promemoria): restano visibili ma sbiaditi e non portano
+// a una pagina 404.
+a.internal.broken {
+  pointer-events: none;
+  cursor: default;
+  text-decoration: none;
+}

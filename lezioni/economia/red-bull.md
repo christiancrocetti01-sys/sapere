@@ -28,7 +28,7 @@ Red Bull è anche un caso istruttivo per altri temi:
 
 ## Prerequisiti
 
-La lezione è autosufficiente. Per la parte sulla caffeina (meccanismo d'azione, dosi, rischi) rimanda alla lezione [[caffeina]], che è bene avere letto o avere a portata di mano: qui non si ripete la farmacologia. Aiuta avere un'idea di questi concetti economici, che verranno comunque spiegati:
+La lezione è autosufficiente. Per la parte sulla caffeina (meccanismo d'azione, dosi, rischi) rimanda alla lezione [[caffeina|Caffeina]], che è bene avere letto o avere a portata di mano: qui non si ripete la farmacologia. Aiuta avere un'idea di questi concetti economici, che verranno comunque spiegati:
 
 - **fatturato** (*revenue, turnover*): il valore totale delle vendite in un periodo, prima di togliere i costi;
 - **margine** e **utile operativo** (*operating profit*): ciò che resta del fatturato dopo i costi della gestione;
@@ -124,7 +124,7 @@ Secondo le informazioni pubblicate dall'azienda, una lattina classica da **250 m
 
 Il resto è acqua, anidride carbonica, regolatori di acidità, aromi e coloranti (caramello). Le quantità di vitamine variano un po' da un mercato all'altro, perché le etichette seguono le regole dei diversi paesi. Le formule più vecchie elencavano anche il **glucuronolattone** (*glucuronolactone*), una sostanza prodotta normalmente dal metabolismo del glucosio, che non compare nell'elenco degli ingredienti pubblicato dall'azienda a dicembre 2026.
 
-**Quanta caffeina è davvero?** 80 mg sono più o meno la caffeina di un espresso medio o di una tazza piccola di caffè filtro (per i confronti dettagliati si veda la tabella del §4.1 di [[caffeina]]). Quello che rende "forte" un energy drink non è la singola lattina ma la facilità con cui se ne bevono diverse di seguito, fredde, gassate e dolci, magari con alcol. Sopra i 150 mg di caffeina per litro le norme europee impongono la dicitura "Tenore elevato di caffeina": Red Bull, con 320 mg/l, la porta in etichetta.
+**Quanta caffeina è davvero?** 80 mg sono più o meno la caffeina di un espresso medio o di una tazza piccola di caffè filtro (per i confronti dettagliati si veda la tabella del §4.1 di [[caffeina|Caffeina]]). Quello che rende "forte" un energy drink non è la singola lattina ma la facilità con cui se ne bevono diverse di seguito, fredde, gassate e dolci, magari con alcol. Sopra i 150 mg di caffeina per litro le norme europee impongono la dicitura "Tenore elevato di caffeina": Red Bull, con 320 mg/l, la porta in etichetta.
 
 **Lo zucchero.** I 27 g di zucchero di una lattina corrispondono a circa 5–6 cucchiaini e sono una parte importante del limite che l'OMS raccomanda per gli zuccheri liberi (meno del 10% delle calorie, cioè circa 50 g al giorno per un adulto, e idealmente meno del 5%). Le calorie della bevanda vengono tutte dallo zucchero: la caffeina non ne contiene.
 
@@ -159,7 +159,7 @@ Red Bull **non ammise alcuna responsabilità** ma nel 2014 accettò una **transa
 
 ## 3. Salute e regole: gli energy drink sotto osservazione
 
-La farmacologia della caffeina, le dosi considerate sicure e i rischi (sonno, cuore, gravidanza, interazioni) sono trattati in dettaglio in [[caffeina]]. Qui interessa ciò che è specifico delle bevande energetiche e delle regole che le riguardano.
+La farmacologia della caffeina, le dosi considerate sicure e i rischi (sonno, cuore, gravidanza, interazioni) sono trattati in dettaglio in [[caffeina|Caffeina]]. Qui interessa ciò che è specifico delle bevande energetiche e delle regole che le riguardano.
 
 ### 3.1 Il quadro dell'EFSA
 
@@ -173,7 +173,7 @@ Un'indagine commissionata dall'EFSA e pubblicata nel 2013, su oltre 52.000 perso
 
 ### 3.2 Alcol ed energy drink
 
-Il mix con l'alcol, tipico della "vodka-Red Bull", preoccupa perché la caffeina può ridurre la sensazione di ubriachezza senza ridurre l'intossicazione reale: il cosiddetto "ubriaco sveglio" (*wide-awake drunk*). Le evidenze di laboratorio sono più sfumate del timore, come spiega [[caffeina]] nel capitolo sull'alcol, ma le autorità sanitarie sconsigliano l'abbinamento, soprattutto in grandi quantità.
+Il mix con l'alcol, tipico della "vodka-Red Bull", preoccupa perché la caffeina può ridurre la sensazione di ubriachezza senza ridurre l'intossicazione reale: il cosiddetto "ubriaco sveglio" (*wide-awake drunk*). Le evidenze di laboratorio sono più sfumate del timore, come spiega [[caffeina|Caffeina]] nel capitolo sull'alcol, ma le autorità sanitarie sconsigliano l'abbinamento, soprattutto in grandi quantità.
 
 ### 3.3 Gli adolescenti e i divieti di vendita
 
@@ -426,7 +426,7 @@ Dopo il successo di Red Bull, la categoria delle bevande energetiche è diventat
 
 **"Red Bull ha perso una causa perché non mette le ali."** Falso. La class action americana del 2013 riguardava le presunte promesse di prestazioni superiori a quelle di un caffè. Red Bull ha accettato una transazione da circa 13 milioni di dollari senza ammettere responsabilità.
 
-**"Una lattina di Red Bull contiene una quantità enorme di caffeina."** Una lattina da 250 ml ne contiene 80 mg, più o meno quanto un espresso medio. I problemi nascono con più lattine di seguito, con formati più grandi, con l'alcol o in persone sensibili (si veda [[caffeina]]).
+**"Una lattina di Red Bull contiene una quantità enorme di caffeina."** Una lattina da 250 ml ne contiene 80 mg, più o meno quanto un espresso medio. I problemi nascono con più lattine di seguito, con formati più grandi, con l'alcol o in persone sensibili (si veda [[caffeina|Caffeina]]).
 
 **"Red Bull è un'azienda austriaca."** Lo è per sede, direzione e storia, ma la maggioranza delle quote (51% contando il 2%) fa capo, direttamente o tramite fiduciaria, alla famiglia thailandese Yoovidhya.
 
@@ -469,17 +469,17 @@ Dopo il successo di Red Bull, la categoria delle bevande energetiche è diventat
 
 ## Lezioni correlate
 
-- [[caffeina]]: farmacologia, dosi, effetti su sonno e salute, energy drink e alcol; è il complemento "biologico" di questa lezione.
-- [[temu]] e [[aliexpress]]: altri casi di modelli di business globali, con strategie di prezzo opposte (prezzo bassissimo contro prezzo premium).
-- [[marketing-esperienziale]]: lezione non ancora scritta (promemoria).
-- [[multiproprieta-nel-calcio]]: lezione non ancora scritta (promemoria).
+- [[caffeina|Caffeina]]: farmacologia, dosi, effetti su sonno e salute, energy drink e alcol; è il complemento "biologico" di questa lezione.
+- [[temu|Temu]] e [[aliexpress|AliExpress]]: altri casi di modelli di business globali, con strategie di prezzo opposte (prezzo bassissimo contro prezzo premium).
+- [[marketing-esperienziale|Marketing esperienziale]]: lezione non ancora scritta (promemoria).
+- [[multiproprieta-nel-calcio|Multiproprietà nel calcio]]: lezione non ancora scritta (promemoria).
 
 ## Per approfondire
 
 - Wolfgang Fürweger, *Die Red-Bull-Story. Der unglaubliche Erfolg des Dietrich Mateschitz*, Ueberreuter, 2008 (in tedesco): la biografia più citata dell'azienda e del fondatore, utile per gli anni delle origini.
 - Kevin Lane Keller, *Strategic Brand Management*, Pearson (varie edizioni): manuale di riferimento sulla gestione del marchio, utile per inquadrare concetti come posizionamento e valore del marchio (*brand equity*).
 - Il sito aziendale di Red Bull (sezione "Company"): ogni gennaio pubblica i dati di vendite e fatturato dell'anno precedente.
-- I pareri dell'EFSA sulla caffeina (2015) e sugli ingredienti degli energy drink (2009), per la parte sanitaria, insieme alla lezione [[caffeina]].
+- I pareri dell'EFSA sulla caffeina (2015) e sugli ingredienti degli energy drink (2009), per la parte sanitaria, insieme alla lezione [[caffeina|Caffeina]].
 - Il materiale video ufficiale di Red Bull Stratos, per vedere dall'interno come lavora la Media House.
 
 ## Fonti

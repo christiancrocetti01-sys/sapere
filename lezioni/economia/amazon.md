@@ -53,7 +53,7 @@ transfrontaliero.
 
 Non servono conoscenze specialistiche. Aiuta sapere che cos'è un **marketplace** (*online
 marketplace*), cioè una piattaforma su cui venditori terzi offrono prodotti ai consumatori, concetto
-spiegato nelle lezioni [[aliexpress]] e [[vinted]]. Qualche nozione di bilancio (ricavi, costi,
+spiegato nelle lezioni [[aliexpress|AliExpress]] e [[vinted|Vinted]]. Qualche nozione di bilancio (ricavi, costi,
 utile) è utile per il capitolo 5, ma i termini vengono spiegati quando servono. Per la parte su
 Anthropic e l'intelligenza artificiale si può leggere [[storia-degli-llm|Storia degli LLM]].
 
@@ -771,7 +771,7 @@ In Europa l'azione contro Amazon ha seguito tre strade.
 - **Digital Services Act (DSA).** Amazon Store è stata designata "piattaforma online di dimensioni
   molto grandi" nell'aprile 2023; il ricorso di Amazon contro la designazione è stato respinto dal
   Tribunale dell'Unione europea il 19 novembre 2025. Per il funzionamento del DSA si veda
-  [[aliexpress]].
+  [[aliexpress|AliExpress]].
 
 ### 7.4 Fisco e privacy
 

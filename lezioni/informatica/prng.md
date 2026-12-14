@@ -34,7 +34,7 @@ Oggi i PRNG stanno dappertutto, spesso senza che ce ne accorgiamo:
   clima, il prezzo delle opzioni, l'affidabilità di un ponte);
 - nella **statistica** e nell'**apprendimento automatico**: campionamento, bootstrap, inizializzazione
   dei pesi delle reti neurali, mescolamento dei dati di addestramento, campionamento del testo nei
-  modelli linguistici (vedi [[storia-degli-llm]]);
+  modelli linguistici (vedi [[storia-degli-llm|Storia degli LLM]]);
 - nei **videogiochi**: danni critici, bottini, mappe generate proceduralmente;
 - negli **algoritmi randomizzati**: quicksort con pivot casuale, tabelle hash, test di primalità;
 - nella **crittografia**: chiavi, password temporanee, token di sessione, numeri monouso (*nonce*).
@@ -924,14 +924,14 @@ statistica e imprevedibilità.
 
 ## Lezioni correlate
 
-- [[storia-degli-llm]]: i modelli linguistici scelgono la parola successiva campionando da una
+- [[storia-degli-llm|Storia degli LLM]]: i modelli linguistici scelgono la parola successiva campionando da una
   distribuzione, con un PRNG; il seme rende riproducibili le risposte.
-- [[fitgirl-repacks]]: tratta l'entropia nel senso della compressione dei dati, concetto collegato a
+- [[fitgirl-repacks|FitGirl Repacks]]: tratta l'entropia nel senso della compressione dei dati, concetto collegato a
   quello di entropia della sorgente casuale.
 - [[kick|Kick]]: lo streaming di slot online, i cui esiti dipendono da generatori di numeri casuali.
-- [[entropia]]: il concetto di entropia in fisica e in teoria dell'informazione (lezione non ancora scritta).
-- [[metodo-monte-carlo]]: la principale applicazione scientifica dei PRNG (lezione non ancora scritta).
-- [[crittografia]]: cifrari, hash e firme digitali su cui si basano i CSPRNG (lezione non ancora scritta).
+- [[entropia|Entropia]]: il concetto di entropia in fisica e in teoria dell'informazione (lezione non ancora scritta).
+- [[metodo-monte-carlo|Metodo Monte Carlo]]: la principale applicazione scientifica dei PRNG (lezione non ancora scritta).
+- [[crittografia|Crittografia]]: cifrari, hash e firme digitali su cui si basano i CSPRNG (lezione non ancora scritta).
 
 ## Per approfondire
 

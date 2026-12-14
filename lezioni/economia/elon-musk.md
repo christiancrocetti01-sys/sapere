@@ -42,14 +42,14 @@ si vedono con una nitidezza rara:
 - **la finanza della crescita**: valutazioni di borsa costruite su promesse future (guida autonoma,
   robot, IA), patrimoni "sulla carta" che oscillano di centinaia di miliardi in poche settimane;
 - **la corsa all'intelligenza artificiale**: Musk è stato tra i fondatori di OpenAI, ne è diventato
-  il principale avversario in tribunale e ha creato un concorrente, xAI (vedi [[storia-degli-llm]]).
+  il principale avversario in tribunale e ha creato un concorrente, xAI (vedi [[storia-degli-llm|Storia degli LLM]]).
 
 ## Prerequisiti
 
 Non servono conoscenze particolari. Aiuta avere un'idea di cosa sono una società per azioni, una
 capitalizzazione di borsa e un indice come lo [[sp-500|S&P 500]], perché gran parte della ricchezza
 di Musk è fatta di azioni il cui valore dipende dalle aspettative degli investitori. Per la parte
-sull'intelligenza artificiale è utile la lezione [[storia-degli-llm]].
+sull'intelligenza artificiale è utile la lezione [[storia-degli-llm|Storia degli LLM]].
 
 > [!note] Come leggere questa lezione
 > Su Musk circolano moltissime informazioni false, sia elogiative sia denigratorie. Nel testo si
@@ -435,7 +435,7 @@ dall'IA proposta come alternativa a Wikipedia, che accusa di parzialità.
 Sul piano societario: a **marzo 2025** xAI assorbe X (valutando X 33 miliardi e xAI 80); a **febbraio
 2026** è a sua volta assorbita da SpaceX; ad **agosto 2026** SpaceX completa l'acquisto per circa
 **60 miliardi** di **Cursor**, editor di codice con IA concorrente di strumenti come [[claude-code|Claude Code]]
-(vedi anche [[agenti-ia]]). Nel corso del 2026 tutti i cofondatori originari di xAI hanno lasciato
+(vedi anche [[agenti-ia|Agenti IA]]). Nel corso del 2026 tutti i cofondatori originari di xAI hanno lasciato
 l'azienda, poi riorganizzata come divisione IA di SpaceX.
 
 ## 7. Twitter diventa X
@@ -494,7 +494,7 @@ titoli vincolati non ancora maturati), oltre a quote di Neuralink e The Boring C
 
 | Data | Tappa |
 |---|---|
-| gennaio 2021 | Supera Jeff Bezos (vedi [[amazon]]) e diventa per la prima volta la persona più ricca del mondo |
+| gennaio 2021 | Supera Jeff Bezos (vedi [[amazon\|Amazon]]) e diventa per la prima volta la persona più ricca del mondo |
 | dicembre 2024 | Primo individuo oltre i 400 miliardi (Bloomberg) |
 | ottobre 2025 | Primo oltre i 500 miliardi (Forbes) |
 | giugno 2026 | Con la quotazione di SpaceX supera i 1.000 miliardi: primo "trilionario" della storia secondo Forbes e Bloomberg, con un picco stimato tra 1.300 e 1.450 miliardi |
@@ -842,12 +842,12 @@ verificare il metodo di calcolo della quasi totalità.
 
 ## Lezioni correlate
 
-- [[storia-degli-llm]]: il contesto in cui nascono OpenAI, ChatGPT, xAI e Grok.
-- [[agenti-ia]]: gli strumenti di programmazione con IA come Cursor, acquistato da SpaceX nel 2026.
-- [[claude-code]]: concorrente di Cursor tra gli strumenti di programmazione agentica.
-- [[amazon]]: Jeff Bezos, rivale di Musk per il titolo di uomo più ricco e, con Blue Origin, nello spazio.
-- [[sp-500]]: l'indice in cui Tesla è entrata nel 2020 e da cui SpaceX è rimasta esclusa nel 2026.
-- [[isola-di-epstein]]: il caso Epstein e le email del 2012-2014 con Musk pubblicate nel 2026, con la sua replica.
+- [[storia-degli-llm|Storia degli LLM]]: il contesto in cui nascono OpenAI, ChatGPT, xAI e Grok.
+- [[agenti-ia|Agenti IA]]: gli strumenti di programmazione con IA come Cursor, acquistato da SpaceX nel 2026.
+- [[claude-code|Claude Code]]: concorrente di Cursor tra gli strumenti di programmazione agentica.
+- [[amazon|Amazon]]: Jeff Bezos, rivale di Musk per il titolo di uomo più ricco e, con Blue Origin, nello spazio.
+- [[sp-500|S&P 500]]: l'indice in cui Tesla è entrata nel 2020 e da cui SpaceX è rimasta esclusa nel 2026.
+- [[isola-di-epstein|L'isola di Epstein]]: il caso Epstein e le email del 2012-2014 con Musk pubblicate nel 2026, con la sua replica.
 
 ## Per approfondire
 

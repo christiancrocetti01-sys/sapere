@@ -31,7 +31,7 @@ La lezione è autosufficiente. Aiuta conoscere qualche concetto di base, che com
 - **quota di mercato** (*market share*): la percentuale delle spedizioni di un mercato che va a un marchio;
 - **brevetto essenziale per uno standard** (*standard-essential patent*, SEP): un brevetto che copre una tecnologia indispensabile per rispettare uno standard (per esempio il 4G o il 5G). Chi produce telefoni deve pagarne la licenza al titolare.
 
-Per il contesto del commercio elettronico cinese si possono vedere le lezioni [[aliexpress]] e [[temu]]; per i modelli linguistici di cui si parla nel capitolo sulla tecnologia, [[storia-degli-llm]].
+Per il contesto del commercio elettronico cinese si possono vedere le lezioni [[aliexpress|AliExpress]] e [[temu|Temu]]; per i modelli linguistici di cui si parla nel capitolo sulla tecnologia, [[storia-degli-llm|Storia degli LLM]].
 
 ---
 
@@ -388,10 +388,10 @@ Il 2026 è stato un anno difficile per tutto il settore. La forte domanda di mem
 
 ## Lezioni correlate
 
-- [[aliexpress]] e [[temu]]: altri casi di imprese cinesi che si espandono all'estero, nel commercio elettronico.
-- [[storia-degli-llm]]: il contesto dei modelli linguistici come BlueLM.
-- [[amazon]]: un modello di distribuzione opposto, tutto online.
-- [[oppo]], [[xiaomi]], [[huawei]]: lezioni ancora da scrivere sui principali concorrenti.
+- [[aliexpress|AliExpress]] e [[temu|Temu]]: altri casi di imprese cinesi che si espandono all'estero, nel commercio elettronico.
+- [[storia-degli-llm|Storia degli LLM]]: il contesto dei modelli linguistici come BlueLM.
+- [[amazon|Amazon]]: un modello di distribuzione opposto, tutto online.
+- [[oppo|Oppo]], [[xiaomi|Xiaomi]], [[huawei|Huawei]]: lezioni ancora da scrivere sui principali concorrenti.
 
 ## Per approfondire
 

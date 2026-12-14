@@ -53,7 +53,7 @@ Non serve saper programmare in modo professionale, ma aiuta avere un'idea di:
 
 - **cos'è un modello linguistico** (*large language model*, LLM): un sistema che, dato un testo, ne
   produce la continuazione più plausibile; il testo è spezzato in **token** (pezzi di parola). Vedi
-  [[storia-degli-llm]], in particolare i capitoli sul Transformer, sull'allineamento e sugli agenti;
+  [[storia-degli-llm|Storia degli LLM]], in particolare i capitoli sul Transformer, sull'allineamento e sugli agenti;
 - **terminale e riga di comando**: la finestra in cui si digitano comandi testuali (`ls`, `cd`, `git
   status`) invece di cliccare;
 - **git**: il sistema di controllo di versione che registra la storia delle modifiche di un progetto in
@@ -1070,7 +1070,7 @@ Sull'API di Anthropic, a dicembre 2026, `opus`, `sonnet` e `haiku` corrispondono
 fornitori cloud possono corrispondere a versioni precedenti. **Claude Mythos**, la famiglia più potente,
 è a disponibilità limitata: è riservata a organizzazioni verificate attraverso programmi come quello per
 la sicurezza informatica, per via delle sue capacità di trovare e sfruttare vulnerabilità (vedi
-[[storia-degli-llm]], capitolo 10).
+[[storia-degli-llm|Storia degli LLM]], capitolo 10).
 
 ### 8.3 Sforzo, ragionamento e contesto
 
@@ -1416,10 +1416,10 @@ dicembre 2026 sono contrastanti e incerte; i numeri più alti vengono da fonti i
 
 ## Lezioni correlate
 
-- [[agenti-ia]]: la teoria generale degli agenti IA, di cui Claude Code è un caso concreto.
-- [[storia-degli-llm]]: la storia dei modelli linguistici su cui Claude Code si appoggia, dal
+- [[agenti-ia|Agenti IA]]: la teoria generale degli agenti IA, di cui Claude Code è un caso concreto.
+- [[storia-degli-llm|Storia degli LLM]]: la storia dei modelli linguistici su cui Claude Code si appoggia, dal
   Transformer agli agenti e ai modelli del 2026 (Opus, Fable, Mythos).
-- [[mini-pc]]: le macchine usate come server domestici per far girare agenti e modelli in locale.
+- [[mini-pc|Mini PC]]: le macchine usate come server domestici per far girare agenti e modelli in locale.
 
 ## Per approfondire
 

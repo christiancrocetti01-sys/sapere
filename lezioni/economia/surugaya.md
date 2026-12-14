@@ -71,7 +71,7 @@ principali sono:
 - **figure** e *prize figure*, modellismo (incluse le Gunpla, i modellini Gundam), modelli ferroviari, radiocomandati;
 - **manga**, libri, riviste, **dōjinshi** (fumetti autoprodotti dai fan), anche per adulti;
 - **idol**: CD, foto, gadget di gruppi idol femminili e maschili;
-- **carte collezionabili** (*trading card*: Pokémon, Yu-Gi-Oh!, One Piece e molte altre; vedi [[carte-pokemon]]);
+- **carte collezionabili** (*trading card*: Pokémon, Yu-Gi-Oh!, One Piece e molte altre; vedi [[carte-pokemon|Carte Pokémon]]);
 - CD, DVD e Blu-ray, colonne sonore.
 
 L'idea che lega tutto è il **"pezzo unico usato"**: la maggior parte delle schede del sito corrisponde a uno o pochi
@@ -842,7 +842,7 @@ la merce, ma il **modello del kaitori**: comprare l'usato dai collezionisti amer
 - [[aliexpress|AliExpress]]: le regole UE su IVA, IOSS, dazio di 3 € e tassa di 2 € spiegate nel dettaglio.
 - [[temu|Temu]]: come la fine delle franchigie sui piccoli pacchi ha cambiato il commercio transfrontaliero.
 - [[amazon|Amazon]]: il modello del rivenditore con magazzino proprio, su scala globale.
-- [[carte-pokemon]]: una delle categorie di collezionismo più importanti nel catalogo di Surugaya.
+- [[carte-pokemon|Carte Pokémon]]: una delle categorie di collezionismo più importanti nel catalogo di Surugaya.
 
 ## Per approfondire
 

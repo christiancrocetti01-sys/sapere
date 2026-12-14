@@ -49,8 +49,8 @@ sapere da dove vengono e che cosa dicono, giuridicamente, le istituzioni che le 
 Non servono conoscenze specifiche. Aiutano qualche nozione di storia del Novecento (Prima guerra
 mondiale e fine dell'Impero ottomano, Shoah, decolonizzazione, Guerra fredda) e di diritto
 internazionale (che cosa sono l'ONU, il Consiglio di sicurezza e l'Assemblea generale). Per la storia
-dello Stato di Israele in sé e del mondo ebraico si vedano le lezioni [[israele]] e
-[[comunita-ebraiche]].
+dello Stato di Israele in sé e del mondo ebraico si vedano le lezioni [[israele|Israele]] e
+[[comunita-ebraiche|Comunità ebraiche]].
 
 ---
 
@@ -1117,11 +1117,11 @@ autoctono, non l'origine dei coloni.
 
 ## Lezioni correlate
 
-- [[israele]]: storia, istituzioni e società dello Stato di Israele.
-- [[comunita-ebraiche]]: le comunità ebraiche nel mondo, la diaspora e l'antisemitismo.
-- [[israele-e-multinazionali]]: rapporti economici tra Israele e le multinazionali, boicottaggi e
+- [[israele|Israele]]: storia, istituzioni e società dello Stato di Israele.
+- [[comunita-ebraiche|Comunità ebraiche]]: le comunità ebraiche nel mondo, la diaspora e l'antisemitismo.
+- [[israele-e-multinazionali|Israele e le multinazionali]]: rapporti economici tra Israele e le multinazionali, boicottaggi e
   campagne BDS.
-- [[civilta-greca]]: per il nome "Palestina", che risale a Erodoto (collegamento marginale).
+- [[civilta-greca|Civiltà greca]]: per il nome "Palestina", che risale a Erodoto (collegamento marginale).
 
 ## Per approfondire
 

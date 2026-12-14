@@ -47,9 +47,9 @@ dell'accordo commerciale tra UE e Israele nel 2026.
 
 Non servono conoscenze tecniche. Aiuta avere un'idea generale del conflitto tra Israele e palestinesi
 (guerre del 1948 e del 1967, occupazione della Cisgiordania, Gaza, attacco di Hamas del 7 ottobre 2023 e
-guerra successiva), che sarà oggetto di [[conflitto-israelo-palestinese]], e della storia dello Stato
-([[israele]]). Per la differenza tra ebraismo, popolo ebraico e Stato di Israele si veda
-[[comunita-ebraiche]]. Utili anche le lezioni su [[amazon]] e sull'indice [[sp-500]], per il contesto
+guerra successiva), che sarà oggetto di [[conflitto-israelo-palestinese|Conflitto israelo-palestinese]], e della storia dello Stato
+([[israele|Israele]]). Per la differenza tra ebraismo, popolo ebraico e Stato di Israele si veda
+[[comunita-ebraiche|Comunità ebraiche]]. Utili anche le lezioni su [[amazon|Amazon]] e sull'indice [[sp-500|S&P 500]], per il contesto
 delle grandi aziende tecnologiche americane.
 
 ## 1. Gli strumenti concettuali
@@ -464,7 +464,7 @@ tredici anni, senza ammissione di responsabilità).
 
 Nell'aprile 2021 il governo israeliano ha assegnato a **Google** e **Amazon Web Services** il **Project
 Nimbus**, un contratto da circa **1,2 miliardi di dollari** per fornire servizi cloud e di intelligenza
-artificiale a ministeri ed esercito, con data center in Israele. Sul lato di [[amazon]] il contratto è
+artificiale a ministeri ed esercito, con data center in Israele. Sul lato di [[amazon|Amazon]] il contratto è
 parte del ramo AWS.
 
 Le contestazioni sono venute soprattutto dall'interno delle aziende. Il movimento di dipendenti **No
@@ -714,7 +714,7 @@ americano si è detto "molto turbato".
 Il caso norvegese mostra il dilemma di ogni investitore istituzionale: le linee guida etiche si scontrano
 con il dovere fiduciario di rendimento, con la pressione politica e con il fatto che le grandi aziende
 tecnologiche sono una parte enorme dei mercati (si pensi al peso di Alphabet, Amazon e Microsoft
-nell'[[sp-500]]). Nel 2026 il dibattito si è spostato soprattutto su fondi pensione locali (consigli
+nell'[[sp-500|S&P 500]]). Nel 2026 il dibattito si è spostato soprattutto su fondi pensione locali (consigli
 comunali negli Stati Uniti, fondi pubblici nel Regno Unito e in Svizzera), con mozioni di disinvestimento
 spesso contestate; uno studio dell'ADL e del suo affiliato JLens ha stimato costi elevati per i fondi
 pensione di New York in caso di disinvestimento dalle grandi aziende (stima prodotta da una parte in
@@ -925,7 +925,7 @@ I fatti raccolti nei capitoli precedenti sono essi stessi la confutazione miglio
    boicottaggio degli insediamenti; organizzazioni ebraiche americane sostengono il BDS e altre lo
    combattono; in Israele stesso i riservisti dell'8200 hanno protestato contro la sorveglianza, e
    l'inchiesta sul cloud di Microsoft è stata condotta anche da giornalisti israeliani (+972 Magazine e
-   Local Call). Le opinioni sono plurali come in qualunque comunità (si veda [[comunita-ebraiche]]).
+   Local Call). Le opinioni sono plurali come in qualunque comunità (si veda [[comunita-ebraiche|Comunità ebraiche]]).
 5. **Le accuse documentate vengono da istituzioni, non da "rivelazioni"**: tribunali americani (WhatsApp
    contro NSO, DOJ contro Teva), la Commissione europea, procure italiane, laboratori universitari
    (Citizen Lab), giornali con nomi e cognomi. Il metodo che le rende credibili (prove verificabili,
@@ -1044,15 +1044,15 @@ In pratica, alcuni segnali distinguono una critica fondata da un pregiudizio:
 
 ## Lezioni correlate
 
-- [[israele]]: storia e istituzioni dello Stato di Israele.
-- [[conflitto-israelo-palestinese]]: il contesto storico e politico di insediamenti, occupazione e
+- [[israele|Israele]]: storia e istituzioni dello Stato di Israele.
+- [[conflitto-israelo-palestinese|Conflitto israelo-palestinese]]: il contesto storico e politico di insediamenti, occupazione e
   guerra a Gaza.
-- [[comunita-ebraiche]]: la differenza tra comunità ebraiche, ebraismo e Stato di Israele, e la storia
+- [[comunita-ebraiche|Comunità ebraiche]]: la differenza tra comunità ebraiche, ebraismo e Stato di Israele, e la storia
   dell'antisemitismo.
-- [[amazon]]: AWS e il contratto Project Nimbus nel quadro dell'azienda.
-- [[sp-500]]: il peso delle grandi aziende tecnologiche nei portafogli degli investitori, che spiega il
+- [[amazon|Amazon]]: AWS e il contratto Project Nimbus nel quadro dell'azienda.
+- [[sp-500|S&P 500]]: il peso delle grandi aziende tecnologiche nei portafogli degli investitori, che spiega il
   dilemma dei disinvestimenti.
-- [[agenti-ia]] e [[storia-degli-llm]]: le tecnologie di IA e cloud al centro delle controversie sui
+- [[agenti-ia|Agenti IA]] e [[storia-degli-llm|Storia degli LLM]]: le tecnologie di IA e cloud al centro delle controversie sui
   servizi agli eserciti.
 
 ## Per approfondire

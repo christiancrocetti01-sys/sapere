@@ -43,8 +43,8 @@ d'ufficio.
 Non servono conoscenze specifiche. Aiuta avere un'idea generale della storia europea del Novecento
 (nazionalismi, antisemitismo, Seconda guerra mondiale e Shoah, decolonizzazione). Il conflitto con i
 palestinesi qui è trattato solo nelle linee essenziali: per i dettagli c'è la lezione dedicata,
-[[conflitto-israelo-palestinese]]. La storia degli ebrei nel mondo, fuori da Israele, è oggetto di
-[[comunita-ebraiche]].
+[[conflitto-israelo-palestinese|Conflitto israelo-palestinese]]. La storia degli ebrei nel mondo, fuori da Israele, è oggetto di
+[[comunita-ebraiche|Comunità ebraiche]].
 
 ## 1. Il territorio
 
@@ -396,7 +396,7 @@ ha aperto procedimenti internazionali: il caso per genocidio presentato dal Suda
 internazionale di giustizia** (dicembre 2023, ancora pendente), i mandati di arresto della **Corte
 penale internazionale** contro Netanyahu e l'ex ministro della Difesa Yoav Gallant (novembre 2024), oltre
 a quelli contro dirigenti di Hamas. Israele respinge le accuse e contesta la giurisdizione della CPI.
-Per tutti i dettagli, le cifre e le diverse interpretazioni si rimanda a [[conflitto-israelo-palestinese]].
+Per tutti i dettagli, le cifre e le diverse interpretazioni si rimanda a [[conflitto-israelo-palestinese|Conflitto israelo-palestinese]].
 
 Il conflitto si è allargato alla regione: guerra con **Hezbollah** in Libano (culminata nell'autunno
 2024, con una tregua a fine novembre 2024), attacchi degli **Houthi** dallo Yemen, scambi diretti di
@@ -654,7 +654,7 @@ Alcuni indicatori (dati più recenti disponibili a dicembre 2026):
 - nel 2025 le "exit" (acquisizioni e quotazioni di aziende israeliane) hanno toccato un valore record di
   circa 84 miliardi di dollari, grazie soprattutto all'acquisizione di Wiz da parte di Google;
 - oltre 500 multinazionali hanno centri di ricerca in Israele (Intel, Google, Microsoft, Apple, Nvidia e
-  molte altre): il tema è approfondito in [[israele-e-multinazionali]].
+  molte altre): il tema è approfondito in [[israele-e-multinazionali|Israele e le multinazionali]].
 
 Gli stessi rapporti segnalano però segnali di fragilità: nel 2025 i dipendenti in ricerca e sviluppo sono
 calati per la prima volta in un decennio, e la quota di dipendenti delle aziende tecnologiche che lavorano
@@ -782,7 +782,7 @@ con la **Russia** e la **Turchia** (con cui i rapporti sono peggiorati drasticam
 ## 10. Il conflitto con i palestinesi, in sintesi
 
 Il conflitto israelo-palestinese attraversa tutta la storia di Israele ed è trattato per esteso in
-[[conflitto-israelo-palestinese]]. Qui basta fissare i nodi essenziali:
+[[conflitto-israelo-palestinese|Conflitto israelo-palestinese]]. Qui basta fissare i nodi essenziali:
 
 - **due movimenti nazionali per la stessa terra**: il sionismo e il nazionalismo palestinese rivendicano
   entrambi la terra fra il Giordano e il Mediterraneo, con legami storici, religiosi e identitari profondi;
@@ -877,10 +877,10 @@ Il conflitto israelo-palestinese attraversa tutta la storia di Israele ed è tra
 
 ## Lezioni correlate
 
-- [[conflitto-israelo-palestinese]]: il conflitto con i palestinesi, trattato in dettaglio.
-- [[comunita-ebraiche]]: gli ebrei nel mondo e il loro rapporto con Israele.
-- [[israele-e-multinazionali]]: le multinazionali tecnologiche in Israele e l'ecosistema dell'innovazione.
-- [[civilta-greca]]: per il contesto del mondo antico in cui si colloca anche la storia ebraica (età
+- [[conflitto-israelo-palestinese|Conflitto israelo-palestinese]]: il conflitto con i palestinesi, trattato in dettaglio.
+- [[comunita-ebraiche|Comunità ebraiche]]: gli ebrei nel mondo e il loro rapporto con Israele.
+- [[israele-e-multinazionali|Israele e le multinazionali]]: le multinazionali tecnologiche in Israele e l'ecosistema dell'innovazione.
+- [[civilta-greca|Civiltà greca]]: per il contesto del mondo antico in cui si colloca anche la storia ebraica (età
   ellenistica, Maccabei).
 
 ## Per approfondire
