@@ -1,0 +1,22 @@
+@use "./variables.scss" as *;
+
+// Stili personalizzati del sito Sapere (copiati dalla GitHub Action sopra quelli di Quartz).
+
+// Riquadri (callout): il contenuto è una griglia e si allargava fino alla larghezza della
+// formula o del codice più lungo, che su mobile veniva tagliato. Così resta largo quanto il
+// riquadro e sono le formule a scorrere orizzontalmente.
+.callout-content {
+  grid-template-columns: minmax(0, 1fr);
+
+  & > * {
+    min-width: 0;
+  }
+}
+
+// Formule in blocco: scorrono orizzontalmente invece di uscire dallo schermo.
+.math-block,
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}

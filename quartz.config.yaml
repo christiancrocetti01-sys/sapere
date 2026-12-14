@@ -15,7 +15,13 @@ configuration:
     - .github
     - CLAUDE.md
     - AGENTS.md
+    - quartz
 plugins:
+  # Un a capo singolo nel sorgente diventa uno spazio, non un <br>: le lezioni vanno a capo
+  # ogni ~100 caratteri e con i <br> su mobile le righe si spezzavano a metà frase.
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    options:
+      strictLineBreaks: true
   - source: "@quartz-community/footer"
     options:
       links:

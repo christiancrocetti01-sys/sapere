@@ -70,7 +70,11 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 
 - Costruito dalla **GitHub Action ufficiale** `quartz-community/action@v1` (nessuna copia di Quartz
   nel repo), con `directory: .`; pubblicato su GitHub Pages (Source: GitHub Actions).
-- `quartz.config.yaml` esclude dal sito `.claude`, `.github`, `CLAUDE.md`, `AGENTS.md`.
+- `quartz.config.yaml` esclude dal sito `.claude`, `.github`, `quartz`, `CLAUDE.md`, `AGENTS.md`.
+- `strictLineBreaks: true` (plugin obsidian-flavored-markdown): un a capo singolo nel sorgente è uno spazio,
+  così le righe spezzate a ~100 caratteri non producono `<br>` (su mobile spezzavano le frasi) (2026-12-14).
+- CSS personalizzato in `quartz/styles/custom.scss` (la Action lo copia sopra quello di Quartz): riquadri
+  che non si allargano oltre lo schermo e formule in blocco con scorrimento orizzontale (2026-12-14).
 - Prova in locale: clonare `jackyzha0/quartz` in una cartella temporanea, `npm ci`, poi
   `npx quartz build -d <percorso di sapere> --config <percorso di sapere>/quartz.config.yaml -o <out>`
   e servire `<out>` (es. `npx http-server`). In locale l'Esplora punta a `/sapere/...` e dà 404: è normale.
