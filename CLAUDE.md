@@ -130,3 +130,5 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
 - [x] Lezioni sulla lore di Hollow Knight e Hollow Knight: Silksong (nuova materia `videogiochi`), in parallelo
   con 2 sotto-agenti (2026-12-14). Le wiki dei fan (hollowknight.wiki, Fandom) bloccano la lettura automatica.
   Da aggiornare: lore di Sea of Sorrow (espansione di Silksong uscita l'11/12/2026)
+- [x] Lezione Artificial Analysis, il sito della classifica dei modelli di IA (informatica) (2026-12-14).
+  Da aggiornare: versioni dell'Intelligence Index e classifica (cambiano ogni pochi mesi)

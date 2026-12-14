@@ -1368,6 +1368,8 @@ riesce circa la metà delle volte, con intervalli di incertezza molto ampi.
 - [[claude-code|Claude Code]]: un agente di programmazione visto da vicino; ciclo agentico, permessi, sandbox, modalità
   automatica, CLAUDE.md, skill, sotto-agenti, hook, MCP, dati sulla produttività.
 - [[mini-pc|Mini PC]]: per chi vuole far girare modelli e agenti in locale.
+- [[artificial-analysis|Artificial Analysis]]: la classifica indipendente dei modelli, il cui indice a fine 2026 è fatto
+  soprattutto di benchmark agentici.
 - Lezioni non ancora scritte che approfondirebbero questa: [[apprendimento-per-rinforzo|Apprendimento per rinforzo]],
   [[prompt-injection|Prompt injection]], [[model-context-protocol|Model Context Protocol]].
 

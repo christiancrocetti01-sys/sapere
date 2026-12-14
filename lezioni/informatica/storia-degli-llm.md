@@ -1422,6 +1422,8 @@ rilevante per il diritto d'autore. Le due cose convivono.
 - [[claude-code|Claude Code]]: lo strumento di programmazione agentica di Anthropic, un esempio concreto degli
   agenti di cui parla il capitolo sui modelli di ragionamento e gli agenti.
 - [[prng|PRNG]]: i generatori di numeri pseudocasuali con cui si campiona il testo (temperatura, seme).
+- [[artificial-analysis|Artificial Analysis]]: il sito indipendente che misura e classifica i modelli (Intelligence Index,
+  prezzi, velocità) e i limiti dei benchmark.
 
 Lezioni che sarebbe naturale collegare in futuro:
 
