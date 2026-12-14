@@ -124,3 +124,7 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   un'unica lezione su richiesta dell'utente perché le due vicende sono intrecciate), in parallelo con
   3 sotto-agenti (2026-12-14). Da aggiornare: processo per diffamazione a Bugamelli (udienza 28/01/2027),
   opposizione Mediaset al blocco del servizio delle Iene, inchiesta francese su Kick (caso Pormanove)
+- [x] Controllo del sito da mobile e correzioni (a capo, riquadri, formule in blocco) (2026-12-14)
+- [x] Lezioni sulla lore di Hollow Knight e Hollow Knight: Silksong (nuova materia `videogiochi`), in parallelo
+  con 2 sotto-agenti (2026-12-14). Le wiki dei fan (hollowknight.wiki, Fandom) bloccano la lettura automatica.
+  Da aggiornare: lore di Sea of Sorrow (espansione di Silksong uscita l'11/12/2026)
