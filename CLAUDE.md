@@ -115,3 +115,4 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   Da aggiornare: esito del Transparency Act II (veto entro il 16/12/2026) e indagini britanniche
   su Andrew Mountbatten-Windsor e Mandelson
 - [x] Lezioni Interstellar e Tenet (cinema), in parallelo con 2 sotto-agenti (2026-12-12)
+- [x] Lezione Vivo, il produttore cinese di smartphone (economia) (2026-12-14)

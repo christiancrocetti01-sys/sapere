@@ -838,6 +838,7 @@ locali e marchi, ed è quindi meno dipendente dal singolo pacco spedito dalla Ci
 - [[ebay]]: il marketplace storico tra privati e venditori professionali.
 - [[temu]]: il concorrente diretto, con un modello interamente gestito dalla piattaforma.
 - [[vinted]]: un marketplace europeo di tutt'altro tipo, dedicato all'usato tra privati.
+- [[vivo]]: un produttore cinese di smartphone e la sua espansione internazionale.
 
 Possibili lezioni future con cui collegare questa:
 
