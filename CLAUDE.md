@@ -79,7 +79,7 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   che non si allargano oltre lo schermo e formule in blocco con scorrimento orizzontale (2026-12-14).
 - Frecce su/giù da PC: tenendole premute la pagina scorre a velocità di lettura costante, senza accelerazione
   (richiesta dell'utente: tenere premuto mentre legge). Plugin locale in `quartz/static/scorrimento/`
-  (la Action copia `quartz/static/`); la velocità è `VELOCITA` in `dist/index.js`, 30 px/s (raddoppiata da 15 su richiesta, 2026-12-15).
+  (la Action copia `quartz/static/`); la velocità è `VELOCITA` in `dist/index.js`, 60 px/s (scelta dall'utente, 2026-12-15).
 - Prova in locale: clonare `jackyzha0/quartz` in una cartella temporanea, `npm ci`, copiarci
   sopra `quartz/static/` e `quartz/styles/custom.scss`, `npx quartz plugin install --config <config>`, poi
   `npx quartz build -d <percorso di sapere> --config <percorso di sapere>/quartz.config.yaml -o <out>` (cancellare il `quartz.lock.json` che crea nel repo)

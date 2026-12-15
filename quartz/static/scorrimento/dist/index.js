@@ -3,8 +3,8 @@
 // Sta in quartz/static/ perché è la cartella che la GitHub Action copia dentro Quartz.
 
 // Velocità in pixel al secondo: è l'unico valore da cambiare per regolarla. Nelle lezioni una
-// parola occupa in media 2,7 px di altezza (schermo da 1440 px): 30 px/s = circa 660 parole al minuto.
-const VELOCITA = 30
+// parola occupa in media 2,7 px di altezza (schermo da 1440 px): 60 px/s = circa 1300 parole al minuto.
+const VELOCITA = 60
 
 // Eseguita nel browser (viene inserita nella pagina come testo).
 function scorrimento(velocita) {
