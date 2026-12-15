@@ -27,3 +27,7 @@ plugins:
       links:
         GitHub: https://github.com/christiancrocetti01-sys/sapere
         Discord Community: null
+  # Frecce su/giù: scorrimento a velocità di lettura. Il percorso è relativo alla cartella di
+  # Quartz, dove la GitHub Action copia il nostro quartz/static/.
+  - source: ./quartz/static/scorrimento
+    enabled: true

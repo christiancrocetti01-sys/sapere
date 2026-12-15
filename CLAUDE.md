@@ -77,8 +77,12 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   così le righe spezzate a ~100 caratteri non producono `<br>` (su mobile spezzavano le frasi) (2026-12-14).
 - CSS personalizzato in `quartz/styles/custom.scss` (la Action lo copia sopra quello di Quartz): riquadri
   che non si allargano oltre lo schermo e formule in blocco con scorrimento orizzontale (2026-12-14).
-- Prova in locale: clonare `jackyzha0/quartz` in una cartella temporanea, `npm ci`, poi
-  `npx quartz build -d <percorso di sapere> --config <percorso di sapere>/quartz.config.yaml -o <out>`
+- Frecce su/giù da PC: tenendole premute la pagina scorre a velocità di lettura costante, senza accelerazione
+  (richiesta dell'utente: tenere premuto mentre legge). Plugin locale in `quartz/static/scorrimento/`
+  (la Action copia `quartz/static/`); la velocità è `VELOCITA` in `dist/index.js`, 15 px/s (2026-12-15).
+- Prova in locale: clonare `jackyzha0/quartz` in una cartella temporanea, `npm ci`, copiarci
+  sopra `quartz/static/` e `quartz/styles/custom.scss`, `npx quartz plugin install --config <config>`, poi
+  `npx quartz build -d <percorso di sapere> --config <percorso di sapere>/quartz.config.yaml -o <out>` (cancellare il `quartz.lock.json` che crea nel repo)
   e servire `<out>` (es. `npx http-server`). In locale l'Esplora punta a `/sapere/...` e dà 404: è normale.
 - Documentazione: https://quartz.jzhao.xyz/
 

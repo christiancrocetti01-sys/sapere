@@ -1,0 +1,11 @@
+{
+  "name": "scorrimento",
+  "version": "1.0.0",
+  "description": "Scorrimento a velocità di lettura tenendo premute le frecce su e giù",
+  "type": "module",
+  "exports": { ".": "./dist/index.js" },
+  "quartz": {
+    "name": "scorrimento",
+    "category": "transformer"
+  }
+}
