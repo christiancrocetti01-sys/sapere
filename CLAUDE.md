@@ -136,3 +136,6 @@ Qualsiasi agente che non supporta le skill deve comunque leggere e seguire quel 
   Da aggiornare: lore di Sea of Sorrow (espansione di Silksong uscita l'11/12/2026)
 - [x] Lezione Artificial Analysis, il sito della classifica dei modelli di IA (informatica) (2026-12-14).
   Da aggiornare: versioni dell'Intelligence Index e classifica (cambiano ogni pochi mesi)
+- [x] Lezione Marvel prima di Doomsday (cinema): ripasso del MCU senza spoiler del nuovo film (2026-12-16). Metodo anti-spoiler:
+  Wikipedia via API con la revisione precedente a una data limite (`rvstart`), articoli da web.archive.org, filtro sulle frasi
+  che nominano il film. Non aggiungere la trama di Doomsday a questa lezione: semmai farne una separata

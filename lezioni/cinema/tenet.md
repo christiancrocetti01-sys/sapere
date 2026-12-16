@@ -995,6 +995,8 @@ ottenuto. Per questo la domanda "*Tenet* è stato un flop?" non ha una risposta 
 - [[buco-nero|Buco nero]]: entropia dei buchi neri, secondo principio generalizzato e paradosso dell'informazione.
 - [[interstellar|Interstellar]]: l'altro film "scientifico" di Nolan, con la consulenza di Kip Thorne e la
   dilatazione temporale della relatività.
+- [[marvel-prima-di-doomsday|Marvel prima di Doomsday]]: un viaggio nel tempo con regole opposte, in cui cambiare il passato
+  crea un universo alternativo.
 - [[shutter-island|Shutter Island]]: un altro film costruito su un colpo di scena da rileggere alla seconda
   visione.
 - [[oppenheimer|Oppenheimer]]: il film successivo di Nolan, che sviluppa il tema della scienza come arma evocato in
